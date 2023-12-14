@@ -82,5 +82,7 @@ https://www.amazon.com/Dremel-4000-2-Performance-Attachments-Accessories/dp/B002
 
 # Cutting and Mounting Hot Mirrors
 
-# 
+## Synchronization
+
+https://omlab.notion.site/How-to-do-Synchronized-Capture-with-FLIR-Spinnaker-cameras-e038556eb8994d0798742c726f61aa11
 
