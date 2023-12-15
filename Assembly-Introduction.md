@@ -1,3 +1,14 @@
+# Assembly Introduction
+
+Below this section is a list of all the parts needed to build the OpenIrisDPI system. After acquiring the requisite parts and tools, follow the instructions on the following wiki pages in order to build the eye tracker and mount it to a Christ Primate Chair:
+
+1) [Assembling the FLIR Cameras](Assembling-the-Cameras.md)
+2) [Assembling the FLIR Synchronization Cable](Assembling-FLIR-Sync-Cable.md)
+3) [Assembling the Illuminator](Assembling-the-Illuminator.md)
+4) [Assembling the Frame](Assembling-the-Frame.md)
+5) [Final Eye Tracker Assembly](Final-Eye-Tracker-Assembly.md)
+6) [Crist Primate Chair Mounting System](Crist-Chair-Mounting.md)
+
 # Complete Parts List
 
 Below is a complete list of all parts and tools needed to set up the dDPI system. Depending on your system, you may already have some of the tools or parts and will not need to order them. The following sections of this wiki go over assembling these parts into the functional system. We recommend reviewing these pages before placing orders in case you have parts on hand or want to make modifications to accomidate your specific needs. These instructions were also written to avoid necessitating soldering. If you have experience soldering, you may not need the levered quick connects and can instead electrically connect everything how you see fit. If you have any questions or issues finding parts, please contact us.
@@ -52,14 +63,4 @@ Below is a complete list of all parts and tools needed to set up the dDPI system
 |1|Allen Wrenches||Everything|
 |1|Small Phillips-Head Screwdriver||FLIR IR filter modification|
 
-# Assembly Introduction
-
-After you have your parts and tools, follow the instructions on the following wiki pages in order to build the eye tracker and attach it to a Christ Primate Chair:
-
-1) [Assembling the FLIR Cameras](Assembling-the-Cameras.md)
-2) [Assembling the FLIR Synchronization Cable](Assembling-FLIR-Sync-Cable.md)
-3) [Assembling the Illuminator](Assembling-the-Illuminator.md)
-4) [Assembling the Frame](Assembling-the-Frame.md)
-5) [Final Eye Tracker Assembly](Final-Eye-Tracker-Assembly.md)
-6) [Crist Primate Chair Mounting System](Crist-Chair-Mounting.md)
 

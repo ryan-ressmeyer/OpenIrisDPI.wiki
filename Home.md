@@ -1,6 +1,6 @@
 # Welcome to the OpenIrisDPI wiki!
 
-The goal of this Github project is to provide visual neuroscientists with an easy-to-use and setup digital dual-Purkinje-Image (dDPI) eye tracker. To do this, we have developed a plugin for the open-source eye-tracking software, OpenIris, along with a method for easily and cheaply imaging the Purkinje reflections in head-fixed primates. dDPI eye trackers are more accurate than other video eye trackers which use the pupil and corneal reflection. For a review on why that is, check out [Introduction to dDPI](Introduction-to-dDPI). 
+The goal of this Github project is to provide visual neuroscientists with an easy-to-use and setup digital dual-Purkinje-Image (dDPI) eye tracker. To do this, we have developed a plugin for the open-source eye-tracking software, OpenIris, along with a method for easily and cheaply imaging the Purkinje reflections in head-fixed primates. dDPI eye trackers are more accurate than other video eye trackers which use the pupil and corneal reflection. For a review on why that is, check out [Introduction to dDPI](Introduction-to-dDPI.md). 
 
 For information on how to build your own system, go to [Assembly Introduction](Assembly-Introduction.md)
 
