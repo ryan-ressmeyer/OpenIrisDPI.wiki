@@ -1,3 +1,5 @@
+# Assembling the Illuminator
+
 ### Parts:
 1) 4 8020 screws and slide in t nuts
 2) 1 1/4" x 7/8" screw
@@ -28,7 +30,7 @@ Not pictures: solder, safety glasses, wire stripper
 
 ### Instructions:
 1) Prepare the Flashlight. Note: this is technically optional as you could use batteries in your flashlight. However, using batteries is not recommended as the intensity of the LED will change as the batteries drain.
-	1) Unscrew the battery cap and drill two holes in it to allow the barrel connector wire to pass into the interior of the flashlight. Be sure to wear eye protection and be careful as the battery cap will be hot after drilling. Clean any metal shavings from the inside of the cap after drilling.
+	1) Unscrew the battery cap and drill two holes in it to allow the barrel connector wire to pass into the interior of the flashlight. Be sure to wear eye protection and be careful as the battery cap will be hot after drilling. Alternatively, if you have access to a machinist you can ask them to do this. Clean any metal shavings from the inside of the cap after drilling.
     <img src="assets/illuminator-2.jpg" width="400">
     <img src="assets/illuminator-3.jpg" width="400">
 	2) Take the female barrel jack connector and split the red and black wires down 5". Then, cut 2 1/2" off of the black wire. Strip 1" of insulation off of the red wire and a little less than 1/2" off the black wire. Pass these wires through the holes you just made in the bottom of the flashlight. 
