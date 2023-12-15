@@ -1,4 +1,4 @@
-# Assembling the Cameras
+# Assembling the FLIR Cameras
 
 ### Parts:
 1) 2 FLIR cameras
@@ -33,7 +33,7 @@
 	4) Reattach the front cover. 
 
     <img src="assets/camera-7.jpg" width="400">
-    
+
 2) Screw on 3 extension tubes and a 35mm lens to the front of the camera
 
 <img src="assets/camera-8.jpg" width="400">
@@ -43,3 +43,6 @@
 <img src="assets/camera-9.jpg" width="400">
 
 4) Repeat these steps for the other camera
+
+### Next page: [Assembling the FLIR Synchronization Cable](Assembling-FLIR-Sync-Cable)
+### Previous page: [Assembly Introduction](Assembly-Introduction)

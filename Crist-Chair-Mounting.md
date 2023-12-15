@@ -34,3 +34,5 @@
 <img src="assets/crist-5.jpg" width="400">
 <img src="assets/crist-6.jpg" width="400">
 <img src="assets/crist-7.jpg" width="400">
+
+### Previous page: [Final Eye Tracker Assembly](Final-Eye-Tracker-Assembly)

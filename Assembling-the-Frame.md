@@ -59,3 +59,6 @@
 
     <img src="assets/frame-9.jpg" width="400">
     <img src="assets/frame-10.jpg" width="400">
+
+### Next page: [Final Eye Tracker Assembly](Final-Eye-Tracker-Assembly)
+### Previous page: [Assembling the Illuminator](Assembling-the-Illuminator)

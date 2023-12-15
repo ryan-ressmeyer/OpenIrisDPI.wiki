@@ -2,12 +2,12 @@
 
 Below this section is a list of all the parts needed to build the OpenIrisDPI system. After acquiring the requisite parts and tools, follow the instructions on the following wiki pages in order to build the eye tracker and mount it to a Christ Primate Chair:
 
-1) [Assembling the FLIR Cameras](Assembling-the-Cameras.md)
-2) [Assembling the FLIR Synchronization Cable](Assembling-FLIR-Sync-Cable.md)
-3) [Assembling the Illuminator](Assembling-the-Illuminator.md)
-4) [Assembling the Frame](Assembling-the-Frame.md)
-5) [Final Eye Tracker Assembly](Final-Eye-Tracker-Assembly.md)
-6) [Crist Primate Chair Mounting System](Crist-Chair-Mounting.md)
+1) [Assembling the FLIR Cameras](Assembling-the-Cameras)
+2) [Assembling the FLIR Synchronization Cable](Assembling-FLIR-Sync-Cable)
+3) [Assembling the Illuminator](Assembling-the-Illuminator)
+4) [Assembling the Frame](Assembling-the-Frame)
+5) [Final Eye Tracker Assembly](Final-Eye-Tracker-Assembly)
+6) [Crist Primate Chair Mounting System](Crist-Chair-Mounting)
 
 # Complete Parts List
 

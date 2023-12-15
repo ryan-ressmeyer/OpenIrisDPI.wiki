@@ -41,3 +41,6 @@ The wires should be connected together like this:
 5) Finally, connect all of the **Black** wires together using a 3 wire connector. The spare wire port on this connector should be used for the signal wire of the digital input line.
 
 <img src="assets/sync-3.jpg" width="400">
+
+### Next page: [Assembling the Illuminator](Assembling-the-Illuminator)
+### Previous page: [Assembling the FLIR Cameras](Assembling-the-Cameras)

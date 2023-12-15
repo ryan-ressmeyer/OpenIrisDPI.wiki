@@ -37,3 +37,6 @@
 5) The eye tracker is now complete!
 
 <img src="assets/final-7.jpg" width="600">
+
+### Next page: [Crist Primate Chair Mounting System](Crist-Chair-Mounting)
+### Previous page: [Assembling the Frame](Assembling-the-Frame)
