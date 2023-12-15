@@ -6,8 +6,8 @@
 3) 2 9 1/4"x1"x1" 8020 rail (cross struts)
 4) 1 5"x1"x1" 8020 rail (illuminator strut)
 5) 2 Tee flat plate camera mount
-6) 4 2 hole corner bracket
-7) 2 4 hole corner bracket
+6) 2 2 hole corner bracket
+7) 3 4 hole corner bracket
 8) 30 slide-in t nuts
 9) 4 3d printed screw sleeves
 10) 4x M4 nuts

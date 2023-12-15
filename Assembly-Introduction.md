@@ -28,8 +28,8 @@ Below is a complete list of all parts and tools needed to set up the dDPI system
 |2|8020 Linear Bearing Brake Kit|[link](https://8020.net/6850.html)|Crist chair mounting system|
 |2|8020 Tee Flat Plate|[link](https://8020.net/4341.html)|Frame - camera mount|
 |2|8020 5 Hole L Flat Plate|[link](https://8020.net/4081.html)|Frame assembly|
-|3|8020 2 Hole Corner Bracket|[link](https://8020.net/4119.html)|Frame assembly|
-|2|8020 4 Hole Corner Bracket|[link](https://8020.net/4115.html)|Frame assembly|
+|2|8020 2 Hole Corner Bracket|[link](https://8020.net/4119.html)|Frame assembly|
+|3|8020 4 Hole Corner Bracket|[link](https://8020.net/4115.html)|Frame assembly|
 |2|8020 Nuts & T Nuts (25 pcs)|[link](https://a.co/d/20nil2f)|Frame assembly|
 |1|Longpass Filters|[link](https://www.edmundoptics.com/p/2quot-x-2quot-optical-cast-plastic-ir-longpass-filter/5422/)|Eliminates image noise from visible light|
 |2|Hot Mirrors|[link](https://www.edmundoptics.com/p/1016-x-127mm-45deg-aoi-hot-mirror/5427/)|Splits optical path|
