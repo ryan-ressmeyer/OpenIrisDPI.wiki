@@ -1,19 +1,22 @@
 # Assembling the Frame
 
 ### Parts:
-1) 2 16"x1"x1" 8020 rail (vertical struts)
-2) 2 6"x1"x1" 8020 rail (mounting struts)
-3) 2 9 1/4"x1"x1" 8020 rail (cross struts)
-4) 1 5"x1"x1" 8020 rail (illuminator strut)
-5) 2 Tee flat plate camera mount
-6) 2 2 hole corner bracket
-7) 3 4 hole corner bracket
-8) 30 slide-in t nuts
-9) 4 3d printed screw sleeves
-10) 4x M4 nuts
-11) 4x M4x10 screws
-12) 2x Thorlabs mirror holders
-13) Mirror adapter 3d prints
+|Quantity|Description|
+|---|---|
+|2|16" Length 1"x1" 8020 rail (vertical struts)|
+|2|6" Length 1"x1" 8020 rail (mounting struts)|
+|2|9 1/4" Length 1"x1" 8020 rail (cross struts)|
+|1|5" Length 1"x1" 8020 rail (illuminator strut)|
+|2|Tee flat Plate|
+|2|5 Hole L Flat Plate|
+|2|2 Hole Corner Bracket|
+|3|4 Hole Corner Bracket|
+|30|8020 Screws & T Nuts|
+|4|M4 nuts|
+|4|M4x10 screws|
+|2|Thorlabs mirror holders|
+|4|3D printed screw sleeves|
+|1|3D Printed 8020 Mirror Mounts|
 
 ### Tools:
 1) Allen Wrenches

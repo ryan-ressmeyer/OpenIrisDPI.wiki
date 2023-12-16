@@ -1,16 +1,19 @@
 # Assembling the FLIR Cameras
 
 ### Parts:
-1) 2 FLIR cameras
-2) 2 35mm cmount camera
-3) 6 extension tubes
-4) 2 1/4" FLIR mount
-5) 2"x2" Edmunds Optics IR lowpass filter
+
+|Quantity|Description|
+|---|---|
+|2|FLIR Blackfly S USB|
+|2|FLIR Blackfly Tripod Mount|
+|2|35mm Lens C Mount|
+|6|Extension Tubes|
+|1|Longpass Filter|
 
 ### Tools:
-1) small philips head screwdriver
-2) box cutter or other knife
-3) 3d printed cutting guide
+1) Small philips head screwdriver
+2) Box cutter or other knife
+3) 3D printed cutting guide
 
 <img src="assets/camera-1.jpg" width="600">
 

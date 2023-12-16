@@ -1,7 +1,7 @@
 # Assembling the FLIR Synchronization Cable
 
 ### Background : 
-It is straightforward, no extra circuitry or resistors or anything is required, and ALL cameras are wired the same (no "special wiring" for the "Master" camera -- because of the way things are wired, the software is free to pick _any_ camera as the master). I'm including the wire color/function table here for the GPIO cable. Note that the numbers are the internal "Line"/bit numbers as used by the software. These are NOT the physical connector pin numbers (which we don't care about, since we have the nice colored wires to work with).
+It is necessary to connect the two FLIR Blackfly Cameras together in order to both synchronize frame acquisition and expose a digital input which can be used to synchronize data streams. To do this, we have to connect the colored wires from the FLIR GPIO cables in such a way that, no matter which camera is selected as the master, the other camera can be set to trigger its shutter in response. Below is a description of the GPIO cable's function, and below that is an explanation for the connections we will be making.
 
 |Color|I/O Line|Function|Description|
 |---|---|---|---|
@@ -17,13 +17,15 @@ The wires should be connected together like this:
 - **GROUND:** ALL the **Blue**  and  **Brown**  wires from ALL cameras should be connected together as a single circuit. This will connect the isolated and non-isolated grounds together. We don't need the isolation, and for the Strobe signal, we need to use an isolated I/O line together with a non-isolated one, so the grounds must be together.
 - **TRIGGER:** The  **Red**  wires of all cameras should be connected together. This will be the shared Trigger line. It is nice that the RED line can be either an Input or an Output, so that the software can arbitrarily pick one camera to be the Master, and set its line to Output, and set all the other cameras to Input. The Master does not require special/different wiring from the rest of the cameras. Keeps things simple and flexible.
 - **STROBE:** ALL of the **White** and  **Green** wires from ALL cameras should be connected together as a single circuit. The Green line is a non-isolated input, which conveniently has an internal "pull up" resistor, so that it will normally "float high" at 3.3V. This works perfectly with the White "isolated" Output line, which is not capable of driving a voltage high, but it _can_ pull a voltage low (it has a so-called "**[Open Collector](https://en.wikipedia.org/wiki/Open_collector)**" output). The software then picks any camera to be the Master, to use its White output line to drive the Strobe signal low on all of the Green lines.
-- **Synchronized Digital Input:** Both of the **Black** wires from both cameras should be connected to form a single digital input line for both cameras. This line can be used to synchronize the eye tracker data with other data screams offline.
+- **Synchronized Digital Input:** Both of the **Black** wires from both cameras should be connected to form a single digital input line for both cameras. This line can be used to synchronize the eye tracker data with other data streams offline.
 
 ### Parts: 
-1) 2x FLIR GPIO cables
-2) 2x 5 port wire lever wire connectors (note that you can also solder)
-3) 1x 2 port wire lever connector
-4) 1x 3 port wire lever connectors
+|Quantity|Description|
+|---|---|
+|2|FLIR Blackfly GPIO Connector|
+|2|5 port wire lever wire connectors|
+|1|2 port wire lever connector|
+|1|3 port wire lever connectors|
 
 ### Tools:
 1) Wire strippers

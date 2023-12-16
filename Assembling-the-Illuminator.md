@@ -1,19 +1,21 @@
 # Assembling the Illuminator
 
 ### Parts:
-1) 4 8020 screws and slide in t nuts
-2) 1 1/4" x 7/8" screw
-3) 1 1/4" nut
-4) 1 1/4" washer
-5) 1 1/4" lock washer
-6) 2 M4x12mm screws
-7) 1 M4x10mm screw
-8) 3 M4 washer 
-9) 940nm IR Flashlight
-10) 1 Female Barrel Jack 
-11) 3D printed flashlight holder
-12) 3D printed flashlight aperture and shroud
-13) 3D printed 8020 adapter
+|Quantity|Description|
+|---|---|
+|4|8020 Screws & T Nuts|
+|1|1/4"-20 x 7/8" Screw|
+|1|1/4"-20 Nut|
+|1|1/4" Washer|
+|1|1/4" Lock Washer|
+|2|M4x12mm Screws|
+|1|M4x10mm Screw|
+|3|M4 Washer |
+|1|940nm IR Flashlight|
+|1|Female Barrel Jack |
+|1|3D Printed Flashlight Holder|
+|1|3D Printed Flashlight Aperture and Shroud|
+|1|3D Printed Illuminator 8020 Mount|
 
 ### Tools:
 1) Allen wrenches

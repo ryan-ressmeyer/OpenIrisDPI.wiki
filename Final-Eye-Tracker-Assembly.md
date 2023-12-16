@@ -1,15 +1,17 @@
 # Final Eye Tracker Assembly
 
 ### Parts:
-1) 2x Assembled Flir Cameras
-2) FLIR Synchronization Cable
-3) 2x USB-B to USB right angle adapters
-4) 2x 1/4"x5/8" screws
-5) 2x 3D printed screw spacers
-6) 2x lock washers
-7) Assembled illuminator
-8) Assembled Frame
-9) 2x hot mirrors
+|Quantity|Description|
+|---|---|
+|1|Assembled Flir Cameras|
+|1|Assembled FLIR Synchronization Cable|
+|1|USB Right Angle Adapter|
+|2|1/4"-20 x 5/8" Screws|
+|2|3D printed screw spacers|
+|2|1/4 Lock Washers|
+|1|Assembled Illuminator|
+|1|Assembled Frame|
+|2|Hot Mirrors|
 
 ### Tools:
 1) Allen wrench

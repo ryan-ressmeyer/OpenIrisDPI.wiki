@@ -11,9 +11,8 @@ Below this section is a list of all the parts needed to build the OpenIrisDPI sy
 
 # Complete Parts List
 
-Below is a complete list of all parts and tools needed to set up the dDPI system. Depending on your system, you may already have some of the tools or parts and will not need to order them. The following sections of this wiki go over assembling these parts into the functional system. We recommend reviewing these pages before placing orders in case you have parts on hand or want to make modifications to accomidate your specific needs. These instructions were also written to avoid necessitating soldering. If you have experience soldering, you may not need the levered quick connects and can instead electrically connect everything how you see fit. If you have any questions or issues finding parts, please contact us.
+We recommend reviewing the assembly instructions before placing orders in case you have parts on hand or want to make modifications to accomidate your specific needs. If you have any questions or issues finding parts, please contact us.
 
-## Parts
 
 |Quantity|Description|Link|Usage|
 |---|---|---|---|
@@ -30,13 +29,13 @@ Below is a complete list of all parts and tools needed to set up the dDPI system
 |2|8020 5 Hole L Flat Plate|[link](https://8020.net/4081.html)|Frame assembly|
 |2|8020 2 Hole Corner Bracket|[link](https://8020.net/4119.html)|Frame assembly|
 |3|8020 4 Hole Corner Bracket|[link](https://8020.net/4115.html)|Frame assembly|
-|2|8020 Nuts & T Nuts (25 pcs)|[link](https://a.co/d/20nil2f)|Frame assembly|
+|2|8020 Screws & T Nuts (25 pcs)|[link](https://a.co/d/20nil2f)|Frame assembly|
 |1|Longpass Filters|[link](https://www.edmundoptics.com/p/2quot-x-2quot-optical-cast-plastic-ir-longpass-filter/5422/)|Eliminates image noise from visible light|
 |2|Hot Mirrors|[link](https://www.edmundoptics.com/p/1016-x-127mm-45deg-aoi-hot-mirror/5427/)|Splits optical path|
 |2|Thorlabs Mirror Holders|[link](https://www.thorlabs.com/thorproduct.cfm?partnumber=FP02#ad-image-5)|Redcues vibration|
-|2|Blackfly S USB|[link](https://www.flir.com/products/blackfly-s-usb3/?model=BFS-U3-16S2M-CS&vertical=machine+vision&segment=iis)|Images the eyes|
-|2|Blackfly Tripod Mount|[link](https://www.flir.com/products/tripod-adapter-for-bfs-30mm-bfly-cmln-cm3-ffmv-fl2-fl3-fmvu/)|Secures camera|
-|2|Blackfly GPIO Connector|[link](https://www.flir.com/products/hirose-hr10-6-pin-circular-connector/)|Synchronizes camera shutters and exposes digital input|
+|2|FLIR Blackfly S USB|[link](https://www.flir.com/products/blackfly-s-usb3/?model=BFS-U3-16S2M-CS&vertical=machine+vision&segment=iis)|Images the eyes|
+|2|FLIR Blackfly Tripod Mount|[link](https://www.flir.com/products/tripod-adapter-for-bfs-30mm-bfly-cmln-cm3-ffmv-fl2-fl3-fmvu/)|Secures camera|
+|2|FLIR Blackfly GPIO Connector|[link](https://www.flir.com/products/hirose-hr10-6-pin-circular-connector/)|Synchronizes camera shutters and exposes digital input|
 |1|Levered Wire Connector Kit|[link](https://a.co/d/5dhFvdU)|FLIR synchronization cable connections|
 |2|35mm Lens C Mount|[link](https://a.co/d/2ZpaNmz)|Forms image on camera sensor|
 |2|Extension Tubes (4pc)|[link](https://a.co/d/fj7VnwL)|Reduces lens' working distance|

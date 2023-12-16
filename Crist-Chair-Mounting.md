@@ -1,11 +1,14 @@
 # Crist Primate Chair Mounting System
 
 ### Parts:
-1) Crist Chair Cross beam
-2) 2x Linear Bearings with Brakes
-3) 2x 1/4"-20 x 1 1/4" screws
-4) 2x 1/4" washers
-5) 2x 1/4" lock washers
+|Quantity|Description|
+|---|---|
+|1|Crist Chair Cross Beam|
+|2|8020 Linear Bearing with Brake Holes|
+|2|8020 Linear Bearing Brake Kit|
+|2|1/4"-20 x 1 1/4" Screws|
+|2|1/4" Washers|
+|2|1/4" Lock Washers|
 
 ### Tools:
 1) Allen wrench
