@@ -28,7 +28,8 @@
 9) Wire strippers
 
 <img src="assets/illuminator-1.jpg" width="600">
-Not pictures: solder, safety glasses, wire stripper
+
+Not pictured: solder, safety glasses, wire stripper
 
 ### Instructions:
 1) Prepare the Flashlight. Note: this is technically optional as you could use batteries to power the flashlight. However, using batteries is not recommended as the intensity of the LED will change as the batteries drain.
@@ -41,7 +42,7 @@ Not pictures: solder, safety glasses, wire stripper
 
     <img src="assets/illuminator-4.jpg" width="400">
 
-	3) Take the battery holder and solder the red wire to the brass tip on the positive end, and the black wire to the brass battery spring connected to the brass pad on the negative end. This step can be challenging, so I recommend using aligator clips or tape to hold everything steady as you solder.
+	3) Take the battery holder and solder the red wire to the brass tip on the positive end, and the black wire to the brass battery spring connected to the brass pad on the negative end. This step can be challenging, so I recommend using alligator clips or tape to hold everything steady as you solder.
 
     <img src="assets/illuminator-5.jpg" width="400">
 
@@ -63,13 +64,13 @@ Not pictures: solder, safety glasses, wire stripper
 
     <img src="assets/illuminator-10.jpg" width="400">
 
-	4) Pre-place the 8020 screws and t-nuts on the 3D printed 8020 adapter. 
+	4) Pre-place the 8020 screws and t-nuts on the 3D-printed 8020 adapter. 
 
 	5) Attach the illuminator clamp to the 8020 adapter using a 1/2"x7/8" screw, washer, and lock washer.
 
     <img src="assets/illuminator-11.jpg" width="400">
 
-	6) Prepare the illuminator aperture and shroud by placing and M4 washer in the recessed hole, then threading an M4x10mm screw through the side wall. 
+	6) Prepare the illuminator aperture and shroud by placing an M4 washer in the recessed hole, then threading an M4x10mm screw through the side wall. 
 
     <img src="assets/illuminator-12.jpg" width="400">
 
