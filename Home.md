@@ -4,6 +4,10 @@ The goal of this project is to provide visual neuroscientists with a low-cost, e
 
 For information on how to build your own system, go to [Assembly Introduction](Assembly-Introduction).
 
+Once you've assembled the hardware, follow the instructions on [Installing OpenIris](Installing-OpenIris) to setup the software (WIP). 
+
+Finally, check out the debugging tips on the [Debugging](Debugging) page.
+
 To contact the maintainer, email [ryanress@uw.edu](ryanress@uw.edu).
 
 If you find issues with the documentation or software, or if you figure out ways to improve the system please let us know so that we can integrate your feedback into the repository.
