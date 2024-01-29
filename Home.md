@@ -15,7 +15,9 @@ If you find issues with the documentation or software, or if you figure out ways
 The OpenIrisDPI system has been used by:
 
 Horwitz Lab (UW)
+
 Nienborg Lab (NIH)
+
 Conway Lab (NIH)
 
 If you setup the system yourself, please let us know to be added to the list!  
