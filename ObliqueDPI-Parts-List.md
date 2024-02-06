@@ -1,5 +1,5 @@
 
-# Parts List
+# Required / Specialized Parts List
 
 |Quantity|Description|Link|Usage|
 |---|---|---|---|
@@ -8,7 +8,6 @@
 |1|Longpass Filters|[link](https://www.edmundoptics.com/p/2quot-x-2quot-optical-cast-plastic-ir-longpass-filter/5422/)|Eliminates image noise from visible light|
 |2|FLIR Blackfly S USB|[link](https://www.flir.com/products/blackfly-s-usb3/?model=BFS-U3-16S2M-CS&vertical=machine+vision&segment=iis)|Images the eyes|
 |2|FLIR Blackfly GPIO Connector|[link](https://www.flir.com/products/hirose-hr10-6-pin-circular-connector/)|Synchronizes camera shutters and exposes digital input|
-|1|Levered Wire Connector Kit|[link](https://a.co/d/5dhFvdU)|FLIR synchronization cable connections|
 |2|50mm Lens C Mount|[link](https://a.co/d/bKjr9XG)|Forms image on camera sensor|
 |1|Extension Tubes (4pc)|[link](https://a.co/d/fj7VnwL)|Reduces lens' working distance|
 |2|15ft USB3.0 Micro-B to Type-A|[link](https://a.co/d/iP5HVrX)|Connects computer to cameras|
@@ -17,10 +16,11 @@
 |1|Barrel Connectors|[link](https://a.co/d/95Fivsz)|Illuminator modifiation to use wall power instead of batteries|
 |1|Barrel Jack Extension Cable (10ft)|[link](https://a.co/d/ctDDqpe)|Extends 5V power to the illuminator|
 
-## Tools and Misc Parts
+## Tools and General Parts
 
 |Quantity|Description|Link|Usage|
 |---|---|---|---|
+|1|Levered Wire Connector Kit|[link](https://a.co/d/5dhFvdU)|FLIR synchronization cable connections|
 |1|M4 screw kit|[link](https://a.co/d/1ZCXkP1)|Various fastening|
 |1|1/4" Lock Washers|[link](https://a.co/d/6Xs9XUK)|Various fastening|
 |1|1/4"-20 screw kit|[link](https://a.co/d/hvCcie7)|Various fastening|
