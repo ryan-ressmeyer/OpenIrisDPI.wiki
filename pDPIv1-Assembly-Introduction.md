@@ -37,7 +37,7 @@ We recommend reviewing the assembly instructions before placing orders in case y
 |2|FLIR Blackfly Tripod Mount|[link](https://www.flir.com/products/tripod-adapter-for-bfs-30mm-bfly-cmln-cm3-ffmv-fl2-fl3-fmvu/)|Secures camera|
 |2|FLIR Blackfly GPIO Connector|[link](https://www.flir.com/products/hirose-hr10-6-pin-circular-connector/)|Synchronizes camera shutters and exposes digital input|
 |1|Levered Wire Connector Kit|[link](https://a.co/d/5dhFvdU)|FLIR synchronization cable connections|
-|2|35mm Lens C Mount|[link](https://a.co/d/2ZpaNmz)|Forms image on camera sensor|
+|2|8-50mm Lens C Mount|[link](https://a.co/d/fQB3ITj)|Forms image on camera sensor|
 |2|Extension Tubes (4pc)|[link](https://a.co/d/fj7VnwL)|Reduces lens' working distance|
 |2|15ft USB3.0 Extension|[link](https://a.co/d/feAaOPV)|Connects computer to cameras|
 |1|USB Right Angle Adapter|[link](https://a.co/d/9cWPgZL)|Connects computer to cameras|
