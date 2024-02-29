@@ -1,12 +1,19 @@
 # Welcome to the OpenIrisDPI wiki!
 
-The goal of this project is to provide visual neuroscientists with a low-cost, easy-to-use digital dual-Purkinje-Image (dDPI) eye tracker. To this end, we have developed a plugin for the open-source eye-tracking software, OpenIris, along with a method for easily and cheaply imaging the Purkinje reflections in head-fixed primates. dDPI eye trackers are more accurate than other video eye trackers which use the pupil and corneal reflection. Read [Introduction to dDPI](Introduction-to-dDPI) for a review of why that is. 
+The goal of this project is to provide visual neuroscientists with a low-cost, easy-to-use digital dual-Purkinje-Image (dDPI) eye tracker. To this end, we have developed a plugin for the open-source eye-tracking framework, OpenIris, along with a method for easily and cheaply imaging the Purkinje reflections in head-fixed primates. dDPI eye trackers are more accurate than other video eye trackers which use the pupil and corneal reflection. Read [Introduction to dDPI](Introduction-to-dDPI) for a review of why that is. 
 
-For information on how to build your own system, go to [Assembly Introduction](Assembly-Introduction).
+As a part of this project, we provide two hardware configurations for imaging the purkinje reflections. The first follows the optical path outlined by the initial DPI eye tracking paper (Cornsweet & Crane 1973). We dub this method *Paraxial DPI* (pDPI), as it uses a hot mirror to approximately align the camera and eye's optical axes. The second method follows the design of many desktop mounted commercial eye trackers, and instead places the camera and illuminator off-axis--typically below the optical axis of the eye. We term this method *Oblique DPI* (oDPI). There are tradeoffs to using either method (see [pDPI-oDPI Comparison](pDPI-oDPI-Comparison) for a discussion). In general, oDPI is easier to setup and gives valid signals over a larger range of eye orientations, so we recommend that as a starting place for most applications. pDPI can be prefered if highly precise tracking of fixation in NHPs is desired.
+
+For information on how to build each of the systems, see:
+* Paraxial DPI v1: [pDPIv1 Assembly Introduction](pDPIv1-Assembly-Introduction)
+* Oblique DPI v1: 
+* Oblique DPI v2:
 
 Once you've assembled the hardware, follow the instructions on [Installing OpenIris](Installing-OpenIris) to setup the software (WIP). 
 
-Finally, check out the debugging tips on the [Debugging](Debugging) page.
+For a guide on how to use OpenIris and run experiments, see [Running OpenIris Experiments](Running-OpenIris-Experiments) (WIP).
+
+Finally, check out the debugging tips on the [Debugging](Debugging) page (WIP).
 
 To contact the maintainer, email [ryanress@uw.edu](ryanress@uw.edu).
 

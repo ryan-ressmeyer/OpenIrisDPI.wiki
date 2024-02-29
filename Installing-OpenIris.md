@@ -1,19 +1,34 @@
-## This is WIP. Email ryanress@uw.edu if you get to this step and want help.
+# Installation Instructions
 
-1) Follow the instructions on the [OpenIris User Manual](https://omlab.notion.site/OpenIris-user-manual-1c8bb12892924385bffbc0d69397ec7b)
+All downloads are hosted in this Google Drive folder: [link](https://drive.google.com/drive/folders/1_FvEztKJajYbMAfjA-fZi6L3wr1QvoW3?usp=drive_link).
 
-2) Download spinview: [link](https://www.flir.com/support-center/iis/machine-vision/downloads/spinnaker-sdk-download/?pn=Spinnaker+SDK&vn=Spinnaker_SDK)
-    Select "Application Development" so that the SDK is installed
-    Uncheck "I will use GigE Cameras." as the FLIR cameras use USB3.0
-    Install
+## Installing OpenIrisDPI
 
-3) Update Spinnaker Camera Firmware
+1) Download SpinnakerSDK_FULL_3.2.0.57_x64.exe
+2) Install the SpinnakerSDK 3.2.0.57, using defaults except for selecting "Application Development" and unchecking "I will use GigE Cameras". 
+3) Download OpenIrisDPI.zip from the latest release. Unzip onto the desktop or wherever you'd like to keep the folder.
+4) Go into the "Plugins" folder and unblock each .dll file
+    * Right click a .dll file
+    * Select "Properties"
+    * Click Unblock at the bottom
+    * Click apply
+    * TIP: This can also be done faster by sorting by file type, selecting a .dll, pressing alt+enter, then "k", then finally "a".
+5) Download SampleVideos.zip, and move the .avi files into the OpenIrisDPI folder (which contains the OpenIris.exe file).
+6) (Optional) Make a shortcut to the OpenIris.exe file in the folder and put it on the desktop.
 
-Download OpenIrisDPI: [link](https://drive.google.com/file/d/1nANZGnofSTeSCxHjXlYLli4hczCb8M8N/view?usp=drive_link)
+OpenIris with the OpenIrisDPI plugin is now installed! To test that everything is working properly, run the OpenIris.exe program, make sure "Simulation" is selected for the Eyetracking System, and press the "Start Tracking" button. You should be greeted by the OpenIris GUI showing a sample video of a macaque fixating recorded using the pDPI hardware configuration.
 
-4) Unzip on desktop
 
-5) Go into plugin folders, right click each .dll file, select properties, then uncheck "Unblock" on the bottom.
+<img src="assets/OpenIrisSimulation.png" width="800">
 
-6) Start up OpenIris.exe and select "SpinnakerDualCam"
+## Installing OpenIrisDAC
+
+OpenIrisDAC is a python interface used to capture samples from OpenIris and export them as analog voltage signals using an ACCES USB-AO16-8E 8 Channel Analog Output [link](https://accesio.com/product/usb-ao16-16a/?attribute_pa_outputs=8&attribute_pa_res=16&attribute_pa_inputs=0). Note that this process has a frame to voltage lag of ~10ms, which is longer than many other commercial eye trackers, but is sufficient for most online experimental paradigms. Using OpenIris' UDP or TCP interface may reduce latency, but hasn't been tested. For analysis, it is recommended to synchronize OpenIris data with other experimental data post-hoc. See [OpenIris Synchronization](OpenIris-Synchronization) for an overview and instructions.
+
+To install OpenIrisDAC, follow these instructions:
+
+1) Download and install "USB-AO16-16A Install.exe" to get the drivers for the ACCES USB-AO16-8E
+2) Download OpenIrisDAC.zip from the latest release and unzip it onto the desktop or wherever you like
+
+<img src="assets/OpenIrisSimulation.png" width="800">
 

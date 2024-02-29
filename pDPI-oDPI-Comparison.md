@@ -1,0 +1,5 @@
+## Work In Progress!
+
+1) Paraxial DPI: uses a hot mirror to make the camera on the optical axis of the eye. This requires mirrors and an overhead mounting system. It has lower frame-to-frame noise (higher precision), but the DPI signal is stable over a smaller range of eye orientations (+-5 deg in any direction) due to other reflections in the eye. I recommend this system if your monkeys are only doing fixation or tasks requiring small eye movements and are OK with a more involved setup process.
+
+2) Oblique DPI: removes the hot mirror and places the camera and flashlight off the optical axis (typically ~10deg below). As the cameras are typically farther away, the frame-to-frame noise is typically higher, but empirically the DPI signal is more stable (+- ~10 degrees in any direction). I recommend this system if you want to do tasks with larger eye movements, like freeviewing. 
