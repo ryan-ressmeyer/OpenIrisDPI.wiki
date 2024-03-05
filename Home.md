@@ -5,7 +5,7 @@ The goal of this project is to provide visual neuroscientists with a low-cost, e
 As a part of this project, we provide two hardware configurations for imaging the purkinje reflections. The first follows the optical path outlined by the initial DPI eye tracking paper (Cornsweet & Crane 1973). We dub this method *Paraxial DPI* (pDPI), as it uses a hot mirror to approximately align the camera and eye's optical axes. The second method follows the design of many desktop mounted commercial eye trackers, and instead places the camera and illuminator off-axis--typically below the optical axis of the eye. We term this method *Oblique DPI* (oDPI). There are tradeoffs to using either method (see [pDPI-oDPI Comparison](pDPI-oDPI-Comparison) for a discussion). In general, oDPI is easier to setup and gives valid signals over a larger range of eye orientations, so we recommend that as a starting place for most applications. pDPI can be prefered if highly precise tracking of fixation in NHPs is desired.
 
 For information on how to build each of the systems, see:
-* Paraxial DPI v1: [pDPIv1 Assembly Introduction](pDPIv1-Assembly-Introduction)
+* Paraxial DPI v1: [pDPIv1 Assembly Introduction](pDPI-Assembly-Introduction)
 * Oblique DPI v1: 
 * Oblique DPI v2:
 
