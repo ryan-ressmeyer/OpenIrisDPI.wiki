@@ -80,5 +80,5 @@ Not pictured: solder, safety glasses, wire stripper
     <img src="assets/illuminator-14.jpg" width="400">
     <img src="assets/illuminator-15.jpg" width="400">
 
-### Next page: [Assembling the Frame](Assembling-the-Frame)
-### Previous page: [Assembling the FLIR Synchronization Cable](Assembling-FLIR-Sync-Cable)
+### Next page: [Assembling the Frame](pDPI-Assembling-the-Frame)
+### Previous page: [Assembling the FLIR Synchronization Cable](pDPI-Assembling-FLIR-Sync-Cable)

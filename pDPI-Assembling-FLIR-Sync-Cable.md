@@ -44,5 +44,5 @@ The wires should be connected together like this:
 
 <img src="assets/sync-3.jpg" width="400">
 
-### Next page: [Assembling the Illuminator](Assembling-the-Illuminator)
-### Previous page: [Assembling the FLIR Cameras](Assembling-the-Cameras)
+### Next page: [Assembling the Illuminator](pDPI-Assembling-the-Illuminator)
+### Previous page: [Assembling the FLIR Cameras](pDPI-Assembling-the-Cameras)

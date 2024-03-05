@@ -40,5 +40,5 @@
 
 <img src="assets/final-7.jpg" width="600">
 
-### Next page: [Crist Primate Chair Mounting System](Crist-Chair-Mounting)
-### Previous page: [Assembling the Frame](Assembling-the-Frame)
+### Next page: [Crist Primate Chair Mounting System](pDPI-Crist-Chair-Mounting)
+### Previous page: [Assembling the Frame](pDPI-Assembling-the-Frame)

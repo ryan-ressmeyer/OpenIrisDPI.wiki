@@ -47,5 +47,5 @@
 
 4) Repeat these steps for the other camera
 
-### Next page: [Assembling the FLIR Synchronization Cable](Assembling-FLIR-Sync-Cable)
-### Previous page: [Assembly Introduction](Assembly-Introduction)
+### Next page: [Assembling the FLIR Synchronization Cable](pDPI-Assembling-FLIR-Sync-Cable)
+### Previous page: [Assembly Introduction](pDPI-Assembly-Introduction)
