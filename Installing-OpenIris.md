@@ -23,7 +23,7 @@ OpenIris with the OpenIrisDPI plugin is now installed! To test that everything i
 
 ## Installing OpenIrisDAC
 
-OpenIrisDAC is a python interface used to capture samples from OpenIris and export them as analog voltage signals using an ACCES USB-AO16-8E 8 Channel Analog Output [link](https://accesio.com/product/usb-ao16-16a/?attribute_pa_outputs=8&attribute_pa_res=16&attribute_pa_inputs=0). Note that this process has a frame to voltage lag of ~10ms, which is longer than many other commercial eye trackers, but is sufficient for most online experimental paradigms. Using OpenIris' UDP or TCP interface may reduce latency, but hasn't been tested. For analysis, it is recommended to synchronize OpenIris data with other experimental data post-hoc. See [OpenIris Synchronization](OpenIris-Synchronization) for an overview and instructions.
+OpenIrisDAC is a python interface used to capture samples from OpenIris and export them as analog voltage signals using an ACCES USB-AO16-8E 8 Channel Analog Output [link](https://accesio.com/product/usb-ao16-16a/?attribute_pa_outputs=8&attribute_pa_res=16&attribute_pa_inputs=0). Note that this process has a frame to voltage lag of ~10ms, which is longer than some commercial eye trackers, but is sufficient for most online experimental paradigms. Using OpenIris' UDP or TCP interface may reduce latency, but hasn't been tested. For analysis, it is recommended to synchronize OpenIris data with other experimental data post-hoc. See [OpenIris Synchronization](OpenIris-Synchronization) for an overview and instructions.
 
 To install OpenIrisDAC, follow these instructions:
 

@@ -5,26 +5,28 @@ The goal of this project is to provide visual neuroscientists with a low-cost, e
 As a part of this project, we provide two hardware configurations for imaging the purkinje reflections. The first follows the optical path outlined by the initial DPI eye tracking paper (Cornsweet & Crane 1973). We dub this method *Paraxial DPI* (pDPI), as it uses a hot mirror to approximately align the camera and eye's optical axes. The second method follows the design of many desktop mounted commercial eye trackers, and instead places the camera and illuminator off-axis--typically below the optical axis of the eye. We term this method *Oblique DPI* (oDPI). There are tradeoffs to using either method (see [pDPI-oDPI Comparison](pDPI-oDPI-Comparison) for a discussion). In general, oDPI is easier to setup and gives valid signals over a larger range of eye orientations, so we recommend that as a starting place for most applications. pDPI can be prefered if highly precise tracking of fixation in NHPs is desired.
 
 For information on how to build each of the systems, see:
-* Paraxial DPI v1: [pDPIv1 Assembly Introduction](pDPI-Assembly-Introduction)
-* Oblique DPI v1: 
-* Oblique DPI v2:
+* Paraxial DPI v1: [pDPI Assembly Introduction](pDPI-Assembly-Introduction) (COMPLETE)
+* Oblique DPI v1: [oDPI Parts List](ObliqueDPI-Parts-List) (Note: Still under construction, just parts list for now)
+* Oblique DPI v2: (WIP)
 
-Once you've assembled the hardware, follow the instructions on [Installing OpenIris](Installing-OpenIris) to setup the software (WIP). 
+Once you've assembled the hardware, follow the instructions on [Installing OpenIris](Installing-OpenIris) to setup the software. 
 
-For a guide on how to use OpenIris and run experiments, see [Running OpenIris Experiments](Running-OpenIris-Experiments) (WIP).
+To gain an understanding of how the DPI algorithm works, which will help you to set parameters, check out [Algorithm and Parameters](Algorithm-and-Parameters) (WIP).
+
+For a guide on how to use OpenIris and run electrophysical or psychophysical experiments, see [Running OpenIris Experiments](Running-OpenIris-Experiments) (WIP).
 
 Finally, check out the debugging tips on the [Debugging](Debugging) page (WIP).
 
 To contact the maintainer, email [ryanress@uw.edu](ryanress@uw.edu).
 
-If you find issues with the documentation or software, or if you figure out ways to improve the system please let us know so that we can integrate your feedback into the repository.
+If you find issues with the documentation or software, or if you figure out ways to improve the system please let us know so that we can integrate your feedback into the repository (well-documented pull requests welcome)!
 
-The OpenIrisDPI system has been used by:
+The OpenIrisDPI has been used by:
 
-Horwitz Lab (UW)
-
-Nienborg Lab (NIH)
-
-Conway Lab (NIH)
+* Horwitz Lab (UW)
+* Ocular-Motor Lab (Berkeley)
+* Nienborg Lab (NIH)
+* Conway Lab (NIH)
+* Huk Lab (UCLA)
 
 If you setup the system yourself, please let us know to be added to the list!  
