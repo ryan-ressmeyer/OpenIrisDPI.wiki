@@ -29,6 +29,9 @@ To install OpenIrisDAC, follow these instructions:
 
 1) Download and install "USB-AO16-16A Install.exe" to get the drivers for the ACCES USB-AO16-8E
 2) Download OpenIrisDAC.zip from the latest release and unzip it onto the desktop or wherever you like
+3) (Optional) Make a shortcut to OpenIrisDAC.exe and put it on the desktop.
 
-<img src="assets/OpenIrisSimulation.png" width="800">
+When you open OpenIrisDAC, you should see the following GUI. OpenIrisDAC automatically detects any ACCES IO boards and assigns output channels to them. You can manually adjust the algorithm (DPI vs. Pupil-Corneal Reflection), bias, gain, and rotation for each eye independently. The radius of the pupil can also be exported to an analog signal. 
+
+<img src="assets/OpenIrisDAC.png" width="800">
 
