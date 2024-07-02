@@ -81,7 +81,7 @@ The dDPI algorithm processes an eye image to find the locations of specific feat
 **OpenIris Parameters**
 
 * **P1Threshold:** This threshold value is used to binarize the image after masking and downsampling during P1 localization.
-* **P1RoiRadius:** This parameter defines the radius of a circular ROI used for refining the estimated P1 location.
+* **P1RoiRadius:** This parameter defines the radius of a rectangular ROI used for refining the estimated P1 location.
 
 **Algorithm**
 
@@ -96,8 +96,8 @@ The dDPI algorithm processes an eye image to find the locations of specific feat
 
 **OpenIris Parameters**
 
-* PupilMaskErodeRadius
-* P4RoiRadius
+* **PupilMaskErodeRadius:** This parameter controls the amount to which the pupil mask is eroded in order to exclude bight pixels which may be mistaken for P4.
+* **P4RoiRadius:** This parameter defines the radius of a rectangular ROI used for refining the estimated P4 location.
 
 **Algorithm**
 

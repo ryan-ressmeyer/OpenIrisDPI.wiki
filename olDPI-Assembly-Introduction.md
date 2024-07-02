@@ -8,7 +8,7 @@ Below this section is a list of all the parts needed to build the low magnificat
 4) [Assembling the Frame](olDPI-Assembling-the-Frame)
 5) [Final Eye Tracker Assembly](olDPI-Final-Eye-Tracker-Assembly)
 
-<img src="assets/olDPI-complete.jpg" width="800">
+<img src="assets/olDPI-complete.jpg" width="600">
 
 # Complete Parts List
 
