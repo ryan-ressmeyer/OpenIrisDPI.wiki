@@ -6,9 +6,9 @@ As a part of this project, we provide two hardware configurations for imaging th
 
 For information on how to build each of the systems, see:
 
-* Paraxial DPI v1: [pDPI Assembly Introduction](pDPI-Assembly-Introduction) (COMPLETE)
-* Oblique DPI v1: [oDPI Parts List](ObliqueDPI-Parts-List) (Note: Still under construction, just parts list for now)
-* Oblique DPI v2: (WIP)
+* Paraxial DPI (pDPI): [pDPI Assembly Introduction](pDPI-Assembly-Introduction) (COMPLETE)
+* Oblique Low Magnification DPI (olDPI): [olDPI Assembly Introduction](olDPI-Assembly-Introduction) (COMPLETE)
+* Oblique High Magnification DPI (ohDPI): [ohDPI Assembly Introduction](ohDPI-Assembly-Introduction) (WIP)
 
 Once you've assembled the hardware, follow the instructions on [Installing OpenIris](Installing-OpenIris) to setup the software.
 
