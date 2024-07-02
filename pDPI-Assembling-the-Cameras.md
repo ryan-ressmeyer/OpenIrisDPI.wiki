@@ -18,7 +18,9 @@
 <img src="assets/camera-1.jpg" width="600">
 
 ### Instructions:
-1) Replace the FLIR glass cover with a lowpass filter. Note that this proceedure is technically optional, but highly recommended. Without a lowpass filter we have seen cross-talk between eye traces and projection monitor, so proceed at your own risk. 
+
+1) Replace the FLIR glass cover with a lowpass filter. Note that this proceedure is technically optional, but highly recommended. Without a lowpass filter we have seen cross-talk between eye traces and projection monitor, so proceed at your own risk.
+
 	1) Cut the plastic lowpass filter into 2 15 x 15 mm squares using the cutting guide your blade as you first score, then snap the plastic filter
 
     <img src="assets/camera-2.jpg" width="400">
