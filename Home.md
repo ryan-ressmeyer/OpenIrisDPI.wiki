@@ -6,15 +6,15 @@ As a part of this project, we provide two hardware configurations for imaging th
 
 For information on how to build each of the systems, see:
 
-* Paraxial DPI (pDPI): [pDPI Assembly Introduction](pDPI-Assembly-Introduction) (COMPLETE)
 * Oblique Low Magnification DPI (olDPI): [olDPI Assembly Introduction](olDPI-Assembly-Introduction) (COMPLETE)
 * Oblique High Magnification DPI (ohDPI): [ohDPI Assembly Introduction](ohDPI-Assembly-Introduction) (WIP)
+* Paraxial DPI (pDPI): [pDPI Assembly Introduction](pDPI-Assembly-Introduction) (COMPLETE)
 
 Once you've assembled the hardware, follow the instructions on [Installing OpenIris](Installing-OpenIris) to setup the software.
 
-To gain an understanding of how the DPI algorithm works, which will help you to set parameters, check out [Algorithm and Parameters](Algorithm-and-Parameters) (WIP).
+To gain an understanding of how the DPI algorithm works, which will help you to set parameters, check out [Algorithm and Parameters](Algorithm-and-Parameters)
 
-For a guide on how to use OpenIris and run electrophysical or psychophysical experiments, see [Running OpenIris Experiments](Running-OpenIris-Experiments) (WIP).
+For a quick guide on how to use OpenIris and run electrophysical or psychophysical experiments, see [Running OpenIris Experiments](Running-OpenIris-Experiments) (WIP). For some tips on how to synchronize, calibrate, and interpret OpenIrisDPI data, see [Analysing DPI Data](Analysing-DPI-Data) (WIP).
 
 Finally, check out the debugging tips on the [Debugging](Debugging) page (WIP).
 
@@ -30,4 +30,4 @@ The OpenIrisDPI has been used by:
 * Conway Lab (NIH)
 * Huk Lab (UCLA)
 
-If you setup the system yourself, please let us know to be added to the list!  
+If you setup the system yourself, please let us know to be added to the list!
