@@ -1,6 +1,6 @@
 # Assembly Introduction
 
-Below this section is a list of all the parts needed to build the low magnification OpenIrisDPI Oblique DPI (oDPI) system. After acquiring the requisite parts and tools, follow the instructions on the following wiki pages in order to build the eye tracker:
+Below this section is a list of all the parts needed to build the low magnification OpenIrisDPI Oblique DPI (olDPI) system. After acquiring the requisite parts and tools, follow the instructions on the following wiki pages in order to build the eye tracker:
 
 1) [Assembling the FLIR Cameras](olDPI-Assembling-the-Cameras)
 2) [Assembling the FLIR Synchronization Cable](olDPI-Assembling-FLIR-Sync-Cable)
@@ -45,10 +45,11 @@ We recommend reviewing the assembly instructions before placing orders in case y
 |2|4 Hole Corner Bracket|[Link](https://8020.net/4115.html)|Structural|
 |1|90 Degree Right Hand Pivot Bracket Assembly with "L" Handle|[Link](https://8020.net/4148.html)|Vertical Adjustment|
 |1|90 Degree Left Hand Pivot Bracket Assembly with "L" Handle|[Link](https://8020.net/4139.html)|Vertical Adjustment|
-|24|8020 nuts & bolts|[Link](https://a.co/d/20nil2f)|Structural|
+|1|25 pack of 8020 nuts & bolts|[Link](https://a.co/d/20nil2f)|Structural (24 used)|
 |2|1/4" Lock Washers|[Link](https://a.co/d/6Xs9XUK)|Structural|
 |1|1/4"-20 screw kit|[Link](https://a.co/d/gTptAmu)|Structural|
 |1|1/4"-20 Tap|[Link](https://a.co/d/0estmlxl)|Tool|
 |1|Tap Wrench|[Link](https://a.co/d/05lE496q)|Tool|
 |1|Cutting Fluid|[Link](https://a.co/d/0cUealss)|Tool|
+|1|Lever Wire Connector Kit|[Link](https://a.co/d/00c3WVFj)|GPIO Connections|
 |1|ACCESIO USB-AO16-8A|[Link](https://accesio.com/product/usb-ao16-16a/?attribute_pa_outputs=8&attribute_pa_res=16&attribute_pa_inputs=0)|Analog output (optional)|

@@ -3,31 +3,29 @@
 ### Parts:
 |Quantity|Description|
 |---|---|
-|4|8020 Screws & T Nuts|
-|1|1/4"-20 x 7/8" Screw|
-|1|1/4"-20 Nut|
-|1|1/4" Washer|
-|1|1/4" Lock Washer|
-|2|M4x12mm Screws|
-|1|M4x10mm Screw|
-|3|M4 Washer |
-|1|940nm IR Flashlight|
-|1|Female Barrel Jack |
-|1|3D Printed Flashlight Holder|
-|1|3D Printed Flashlight Aperture and Shroud|
-|1|3D Printed Illuminator 8020 Mount|
+|1|M940L3 940nm LED|
+|1|SM2F Collimator Body|
+|1|ACL50832U Aspheric Condenser Lens|
+|1|LEDD1B LED Driver (Not pictured, for use)|
+|1|KPS201 Power Supply (Not pictured, for use)|
 
-### Tools:
-1) Allen wrenches
-2) Soldering Iron
-3) Solder
-5) Dremel or Drill
-6) 1/8" drill bit
-7) Vice
-8) Safety glasses
-9) Wire strippers
+<img src="assets/olDPI-illuminator-1.jpg" width="600">
 
 ### Instructions:
 
-### Next page: [Assembling the Frame](pDPI-Assembling-the-Frame)
-### Previous page: [Assembling the FLIR Synchronization Cable](pDPI-Assembling-FLIR-Sync-Cable)
+1) Assemble the collimator by removing inner ring from the SM2F body (not the ring that says SM2 INT), inserting the condenser lens with the flat side facing towards the base, then screwing the inner ring back on to secure the condenser lens.
+
+<img src="assets/olDPI-illuminator-2.jpg" width="400">
+
+<img src="assets/olDPI-illuminator-3.jpg" width="400">
+
+2) Attach the 940nm LED to the collimator body by screwing it into the base
+
+<img src="assets/olDPI-illuminator-4.jpg" width="400">
+
+3) Focus the collimator by rotating the outer focusing ring until just 4 lines show on the body. Note that you may need to adjust the spread of the illuminator by slighly defocusing the collimator to properly illuminate both eyes during use. 
+
+<img src="assets/olDPI-illuminator-5.jpg" width="400">
+
+### Next page: [Assembling the Frame](ohDPI-Assembling-the-Frame)
+### Previous page: [Assembling the FLIR Synchronization Cable](ohDPI-Assembling-FLIR-Sync-Cable)

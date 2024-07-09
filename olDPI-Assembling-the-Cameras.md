@@ -13,7 +13,7 @@
 ### Tools:
 1) Small philips head screwdriver
 2) Box cutter or other knife
-3) 3D printed cutting guide
+3) (Optional) 3D printed cutting guide ([.stl link](https://drive.google.com/file/d/1NNOL8Zo-sgYM6DBsF2TtwvrNiNL0qylB/view?usp=drive_link))
 
 <img src="assets/camera-1.jpg" width="600">
 

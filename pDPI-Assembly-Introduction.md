@@ -18,7 +18,7 @@ We recommend reviewing the assembly instructions before placing orders in case y
 |---|---|---|---|
 |1|Windows Computer with 12th gen i9 CPU and ddr5 ram|TODO: include specific computer parts|Runs eye-tracking software|
 |1|ACCES USB-AO16-8E 8 Channel Analog Output|[link](https://accesio.com/product/usb-ao16-16a/?attribute_pa_outputs=8&attribute_pa_res=16&attribute_pa_inputs=0)|Interfaces with experimental rigs|
-|1|3D Prints|[link](https://drive.google.com/drive/folders/1h3r0mA-001qgomGiAkDU8G-ZmSyHkhCA?usp=drive_link)|Various|
+|1|3D Prints|[link](https://drive.google.com/drive/folders/12Q9yt9V07V7cexgMeP2D33EJ1jCRZ160?usp=drive_link)|Various|
 |2|16" Length 1"x1" 8020 Rail|[link](https://8020.net/1010.html)|Frame - vertical struts|
 |2|6" Length 1"x1" 8020 Rail|[link](https://8020.net/1010.html)|Frame - mounting struts|
 |2|9 1/4" Length 1"x1" 8020 Rail|[link](https://8020.net/1010.html)|Frame - cross struts|
@@ -36,7 +36,7 @@ We recommend reviewing the assembly instructions before placing orders in case y
 |2|FLIR Blackfly S USB|[link](https://www.flir.com/products/blackfly-s-usb3/?model=BFS-U3-16S2M-CS&vertical=machine+vision&segment=iis)|Images the eyes|
 |2|FLIR Blackfly Tripod Mount|[link](https://www.flir.com/products/tripod-adapter-for-bfs-30mm-bfly-cmln-cm3-ffmv-fl2-fl3-fmvu/)|Secures camera|
 |2|FLIR Blackfly GPIO Connector|[link](https://www.flir.com/products/hirose-hr10-6-pin-circular-connector/)|Synchronizes camera shutters and exposes digital input|
-|1|Levered Wire Connector Kit|[link](https://a.co/d/5dhFvdU)|FLIR synchronization cable connections|
+|1|Levered Wire Connector Kit|[link](https://a.co/d/00c3WVFj)|FLIR synchronization cable connections|
 |2|8-50mm Lens C Mount|[link](https://a.co/d/fQB3ITj)|Forms image on camera sensor|
 |2|Extension Tubes (4pc)|[link](https://a.co/d/fj7VnwL)|Reduces lens' working distance|
 |2|15ft USB3.0 Extension|[link](https://a.co/d/feAaOPV)|Connects computer to cameras|

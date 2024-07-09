@@ -13,11 +13,9 @@
 |1|90 Degree Right Hand Pivot Bracket Assembly with "L" Handle|
 |1|90 Degree Left Hand Pivot Bracket Assembly with "L" Handle|
 |24|8020 nuts & bolts|
-|2|1/4" Lock Washers|
-|1|1/4"-20 screw kit|
 
 ### Tools:
-1) Allen Wrenches
+1) Allen Wrench
 2) 1/4"-20 tap, tap wrench, and cutting fluid
 
 <img src="assets/olDPI-frame-1.jpg" width="600">

@@ -6,16 +6,19 @@
 |---|---|
 |2|FLIR Blackfly S USB|
 |2|FLIR Blackfly Tripod Mount|
-|2|50mm Lens C Mount|
-|6|Extension Tubes|
+|2|100mm Laowa Macro Lens|
+|2|Canon EF to C mount Adapters|
 |1|Longpass Filter|
+|2|5/8" 1/4"-20 screw|
+|2|Lock washer|
+|1|3 Hole Flat Plate|
 
 ### Tools:
 1) Small philips head screwdriver
 2) Box cutter or other knife
-3) 3D printed cutting guide
+3) (Optional) 3D printed cutting guide ([.stl link](https://drive.google.com/file/d/1NNOL8Zo-sgYM6DBsF2TtwvrNiNL0qylB/view?usp=drive_link))
 
-<img src="assets/camera-1.jpg" width="600">
+<img src="assets/ohDPI-camera-1.jpg" width="600">
 
 ### Instructions:
 1) Replace the FLIR glass cover with a lowpass filter. Note that this proceedure is technically optional, but highly recommended. Without a lowpass filter we have seen cross-talk between eye traces and projection monitor, so proceed at your own risk. 
@@ -37,15 +40,21 @@
 
     <img src="assets/camera-7.jpg" width="400">
 
-2) Screw on 2 extension tubes and a 50mm lens to the front of the camera
+2) Attach the FLIR Tripod Adapter to the bottom of the camera using the black screws
 
-TODO
+<img src="assets/ohDPI-camera-2.jpg" width="400">
 
-3) Attach the FLIR Tripod adapter to the bottom of the camera using the black screws
+3) Mount the 100mm lens to the camera using the EF to C mount adapter.
 
-<img src="assets/camera-9.jpg" width="400">
+<img src="assets/ohDPI-camera-3.jpg" width="400">
 
-4) Repeat these steps for the other camera
+4) Attach the center of the 3 Hole Flat Plate to the FLIR Tripod Adapter using a 5/8" 1/4"-20 screw and lock washer.
 
-### Next page: [Assembling the FLIR Synchronization Cable](pDPI-Assembling-FLIR-Sync-Cable)
-### Previous page: [Assembly Introduction](pDPI-Assembly-Introduction)
+<img src="assets/ohDPI-camera-4.jpg" width="400">
+
+5) Repeat these steps for the other camera
+
+<img src="assets/ohDPI-camera-5.jpg" width="400">
+
+### Next page: [Assembling the FLIR Synchronization Cable](ohDPI-Assembling-FLIR-Sync-Cable)
+### Previous page: [Assembly Introduction](ohDPI-Assembly-Introduction)

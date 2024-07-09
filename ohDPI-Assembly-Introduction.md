@@ -1,18 +1,20 @@
-# UNDER CONSTRUCTION
-
 # Assembly Introduction
 
-Below this section is a list of all the parts needed to build the high magnification OpenIrisDPI Oblique DPI (oDPI) system. After acquiring the requisite parts and tools, follow the instructions on the following wiki pages in order to build the eye tracker:
+Below this section is a list of all the parts needed to build the high magnification OpenIrisDPI Oblique DPI (ohDPI) system. After acquiring the requisite parts and tools, follow the instructions on the following wiki pages in order to build the eye tracker:
 
-1) [Assembling the FLIR Cameras](pDPI-Assembling-the-Cameras)
-2) [Assembling the FLIR Synchronization Cable](pDPI-Assembling-FLIR-Sync-Cable)
-3) [Assembling the Illuminator](pDPI-Assembling-the-Illuminator)
-4) [Assembling the Frame](pDPI-Assembling-the-Frame)
-5) [Final Eye Tracker Assembly](pDPI-Final-Eye-Tracker-Assembly)
+1) [Assembling the FLIR Cameras](ohDPI-Assembling-the-Cameras)
+2) [Assembling the FLIR Synchronization Cable](ohDPI-Assembling-FLIR-Sync-Cable)
+3) [Assembling the Illuminator](ohDPI-Assembling-the-Illuminator)
+4) [Assembling the Frame](ohDPI-Assembling-the-Frame)
+5) [Final Eye Tracker Assembly](ohDPI-Final-Eye-Tracker-Assembly)
+
+<img src="assets/ohDPI-final.jpg" width="600">
 
 # Complete Parts List
 
 We recommend reviewing the assembly instructions before placing orders in case you have parts on hand or want to make modifications to accomidate your specific needs. If you have any questions or issues finding parts, please contact us.
+
+<img src="assets/ohDPI-parts.jpg" width="800">
 
 |Quantity|Description|Link|Use|
 |-|-|-|-|
@@ -30,7 +32,7 @@ We recommend reviewing the assembly instructions before placing orders in case y
 |1|Collimator Body|[Link](https://www.thorlabs.com/thorproduct.cfm?partnumber=SM2F)|Illuminator|
 |1|Collimator Lens|[Link](https://www.thorlabs.com/thorproduct.cfm?partnumber=ACL50832U)|Illuminator|
 |2|VG100 Optics Clamp|[Link](https://www.thorlabs.com/thorproduct.cfm?partnumber=VG100/M)|Lens Support|
-|1|Swivel |[Link](https://a.co/d/el3VV5O)|Illuminator Mounting|
+|1|Swivel|[Link](https://a.co/d/el3VV5O)|Illuminator Mounting|
 |1|Clamp|[Link](https://a.co/d/2cf8W7n)|Illuminator Mounting|
 |2|1/4"-20 Roll in nut|[Link](https://8020.net/3923.html)|Illuminator Mounting|
 |2|6 Hole - Rectangular Flat Plate|[Link](https://8020.net/4166.html)|Illuminator Mounting|
@@ -43,11 +45,11 @@ We recommend reviewing the assembly instructions before placing orders in case y
 |1|90 Degree Left Hand Pivot Bracket Assembly with "L" Handle|[Link](https://8020.net/4139.html)|Vertical Adjustment|
 |2|3 Hole Straight Flat Plate|[Link](https://8020.net/4118.html)|Camera Mount|
 |2|4 Hole - Tee Flat Plate|[Link](https://8020.net/4141.html)|Lens Support|
-|1|M4 to 1/4"-20 Adapter 4 ct.|[Link](https://a.co/d/jdiolly)|Lens Support|
-|2|Aluminum spacers|[Link](https://www.mcmaster.com/92510A489/)|Camera Mounting|
-|1|8020 nuts & bolts|[Link](https://a.co/d/20nil2f)|Structural|
+|1|1/2" tall M4 to 1/4"-20 Adapter 4 ct. (2 used)|[Link](https://a.co/d/jdiolly)|Lens Support|
+|2|1/4" tall Aluminum spacers|[Link](https://www.mcmaster.com/92510A489/)|Camera Mounting|
+|3|12 pack of 8020 nuts & bolts|[Link](https://a.co/d/09UzwgO4)|Structural (26 used)|
 |1|1/4" Lock Washers|[Link](https://a.co/d/6Xs9XUK)|Structural|
-|1|1/4"-20 screw kit|[Link](https://a.co/d/gTptAmu)|Structural|
+|1|1/4"-20 screw kit|[Link](https://a.co/d/gTptAmu)|Structural (4 5/8", 2 7/8", 6 washers used)|
 |1|1/4"-20 Tap|[Link](https://a.co/d/0estmlxl)|Tool|
 |1|Tap Wrench|[Link](https://a.co/d/05lE496q)|Tool|
 |1|Cutting Fluid|[Link](https://a.co/d/0cUealss)|Tool|
