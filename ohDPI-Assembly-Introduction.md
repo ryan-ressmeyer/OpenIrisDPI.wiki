@@ -1,3 +1,6 @@
+
+<img src="assets/ohDPI-final.jpg" width="500">
+
 # Assembly Introduction
 
 Below this section is a list of all the parts needed to build the high magnification OpenIrisDPI Oblique DPI (ohDPI) system. After acquiring the requisite parts and tools, follow the instructions on the following wiki pages in order to build the eye tracker:
@@ -7,8 +10,6 @@ Below this section is a list of all the parts needed to build the high magnifica
 3) [Assembling the Illuminator](ohDPI-Assembling-the-Illuminator)
 4) [Assembling the Frame](ohDPI-Assembling-the-Frame)
 5) [Final Eye Tracker Assembly](ohDPI-Final-Eye-Tracker-Assembly)
-
-<img src="assets/ohDPI-final.jpg" width="600">
 
 # Complete Parts List
 

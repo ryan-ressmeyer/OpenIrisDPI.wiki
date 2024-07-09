@@ -1,3 +1,5 @@
+<img src="assets/final-7.jpg" width="500">
+
 # Assembly Introduction
 
 Below this section is a list of all the parts needed to build the OpenIrisDPI Paraxial DPI (pDPI) system. After acquiring the requisite parts and tools, follow the instructions on the following wiki pages in order to build the eye tracker and mount it to a Christ Primate Chair:

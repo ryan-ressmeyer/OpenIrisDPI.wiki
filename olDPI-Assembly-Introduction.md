@@ -1,3 +1,5 @@
+<img src="assets/olDPI-complete.jpg" width="500">
+
 # Assembly Introduction
 
 Below this section is a list of all the parts needed to build the low magnification OpenIrisDPI Oblique DPI (olDPI) system. After acquiring the requisite parts and tools, follow the instructions on the following wiki pages in order to build the eye tracker:
@@ -7,8 +9,6 @@ Below this section is a list of all the parts needed to build the low magnificat
 3) [Assembling the Illuminator](olDPI-Assembling-the-Illuminator)
 4) [Assembling the Frame](olDPI-Assembling-the-Frame)
 5) [Final Eye Tracker Assembly](olDPI-Final-Eye-Tracker-Assembly)
-
-<img src="assets/olDPI-complete.jpg" width="600">
 
 # Complete Parts List
 
