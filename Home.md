@@ -1,6 +1,6 @@
 <img src="assets/olDPI-complete.jpg" width="200">
-<img src="assets/ohDPI-final.jpg" width="200">
 <img src="assets/final-7.jpg" width="200">
+<img src="assets/ohDPI-final.jpg" width="200">
 
 # Welcome to the OpenIrisDPI wiki!
 
