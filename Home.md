@@ -1,3 +1,7 @@
+<img src="assets/olDPI-complete.jpg" width="200">
+<img src="assets/ohDPI-final.jpg" width="200">
+<img src="assets/final-7.jpg" width="200">
+
 # Welcome to the OpenIrisDPI wiki!
 
 The goal of this project is to provide visual neuroscientists with a low-cost, easy-to-use digital dual-Purkinje-Image (dDPI) eye tracker. To this end, we have developed a plugin for the open-source eye-tracking framework, OpenIris, along with a method for easily and cheaply imaging the Purkinje reflections in head-fixed primates. dDPI eye trackers are more accurate than other video eye trackers which use the pupil and corneal reflection. Read [Introduction to dDPI](Introduction-to-dDPI) for a review of why that is.
