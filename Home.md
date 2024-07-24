@@ -1,6 +1,6 @@
-<img src="assets/olDPI-complete.jpg" width="200">
-<img src="assets/final-7.jpg" width="200">
-<img src="assets/ohDPI-final.jpg" width="200">
+<img src="assets/olDPI-complete.jpg" width="30%">
+<img src="assets/final-7.jpg" width="30%">
+<img src="assets/ohDPI-final.jpg" width="30%">
 
 # Welcome to the OpenIrisDPI wiki!
 
@@ -14,11 +14,13 @@ For information on how to build each of the systems, see:
 * Oblique High Magnification DPI (ohDPI): [ohDPI Assembly Introduction](ohDPI-Assembly-Introduction)
 * Paraxial DPI (pDPI): [pDPI Assembly Introduction](pDPI-Assembly-Introduction)
 
-Once you've assembled the hardware, follow the instructions on [Installing OpenIris](Installing-OpenIris) to setup the software.
+If your existing experimental setup uses an analog eye tracking signal, you should be sure to purchase an [ACCESIO USB-AO16-8E](https://accesio.com/product/usb-ao16-16a/?attribute_pa_outputs=8&attribute_pa_res=16&attribute_pa_inputs=0) analog output module. We provide software named OpenIrisDAC which can output the left and right eyes' orientation and pupil diameter as analog voltage signals using this module. Otherwise, it is easy to communicate with OpenIris over an internet connection.
 
-To gain an understanding of how the DPI algorithm works, which will help you to set parameters, check out [Algorithm and Parameters](Algorithm-and-Parameters)
+Once you've assembled the hardware, follow the instructions on [Installing OpenIris Software](Installing-OpenIris-Software) to install and setup the software on your eye tracking computer. Then, take a look at [Integrating OpenIris System](Integrating-OpenIris-System) for notes on how to integrate the eye tracker and OpenIris system into your experimental setup.
 
-For a quick guide on how to use OpenIris and run electrophysical or psychophysical experiments, see [Running OpenIris Experiments](Running-OpenIris-Experiments) (WIP). For some tips on how to synchronize, calibrate, and interpret OpenIrisDPI data, see [Analysing DPI Data](Analysing-DPI-Data) (WIP).
+Finally, to gain an understanding of how the DPI algorithm works, which will help you to set parameters during experiments, check out [Algorithm and Parameters](Algorithm-and-Parameters). At this point you should be ready to run experiments! 
+
+We also provide guides for precise offline synchronization of eye traces (see [Synchronizing OpenIris Data (WIP)](Synchronizing-OpenIris-Data)), and an introduction to calibration and analysis of OpenIrisDPI data (see [Analysing DPI Data (WIP)](Analysing-DPI-Data).
 
 Finally, check out the debugging tips on the [Debugging](Debugging) page (WIP).
 

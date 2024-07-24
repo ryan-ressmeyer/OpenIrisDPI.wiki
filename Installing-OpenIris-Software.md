@@ -19,7 +19,7 @@ All downloads are hosted in this Google Drive folder: [link](https://drive.googl
 OpenIris with the OpenIrisDPI plugin is now installed! To test that everything is working properly, run the OpenIris.exe program, make sure "Simulation" is selected for the Eyetracking System, and press the "Start Tracking" button. You should be greeted by the OpenIris GUI showing a sample video of a macaque fixating recorded using the pDPI hardware configuration.
 
 
-<img src="assets/OpenIrisSimulation.png" width="800">
+<img src="assets/OpenIrisSimulation.png" width="80%">
 
 ## Installing OpenIrisDAC
 
@@ -31,7 +31,7 @@ To install OpenIrisDAC, follow these instructions:
 2) Download OpenIrisDAC.zip from the latest release and unzip it onto the desktop or wherever you like
 3) (Optional) Make a shortcut to OpenIrisDAC.exe and put it on the desktop.
 
-When you open OpenIrisDAC, you should see the following GUI. OpenIrisDAC automatically detects any ACCES IO boards and assigns output channels to them. You can manually adjust the algorithm (DPI vs. Pupil-Corneal Reflection), bias, gain, and rotation for each eye independently. The radius of the pupil can also be exported to an analog signal. 
+When you open OpenIrisDAC, you should see the following GUI. OpenIrisDAC automatically detects any ACCES IO boards and assigns left eye gaze, right eye gaze, and pupil radius to its analog output channels automatically. You can manually adjust the algorithm (DPI vs. Pupil-Corneal Reflection), bias, gain, and rotation for each eye independently. The bias and gain of the pupil signal can be manually adjusted as well.
 
-<img src="assets/OpenIrisDAC.png" width="800">
+<img src="assets/OpenIrisDAC.png" width="80%">
 
