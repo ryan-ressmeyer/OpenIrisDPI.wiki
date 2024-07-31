@@ -66,7 +66,7 @@ The algorithm for matching pulses is then:
 6) Repeat for the other data stream.
 7) Slide one list of integers along the other, computing the number of matching integers between the two lists for each position of both lists. For each comparison, store the number of comparisons and matches matches. See the table below for a visual description of this algorithm.
 
-$$
+```math
 \begin{array} {|r|r|r|r|r|}
 \hline \text{Displacement} & \text{Sequences} & \text{Matches} & \text{Comparisons} \\ 
 \hline -2 & \begin{matrix}&&&2&5&7\\\&&&\mid&&\\\&5&2&5&&\end{matrix} & 0 & 1\\ 
@@ -76,7 +76,7 @@ $$
 \hline 2 & \begin{matrix}&2&5&7&&\\\&&&\mid&&\\\&&&5&2&5&\end{matrix} & 0 & 1\\ 
 \hline
 \end{array}
-$$
+```
 
 8) Discard any displacements where fewer than 7 integers were compared. This makes the chances of a randomly occuring complete sequence match 1 in 10,000,000.
 9) Find the displacement where all of the integers match. This displacement corresponds to the pulse number which aligns the two recorded pulse trains. If there is no displacment where all integers match, throw an error.
