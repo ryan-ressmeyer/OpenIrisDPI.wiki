@@ -69,11 +69,11 @@ The algorithm for matching pulses is then:
 $$
 \begin{array} {|r|r|r|r|r|}
 \hline \text{Displacement} & \text{Sequences} & \text{Matches} & \text{Comparisons} \\ 
-\hline -2 & \begin{split}&2,5,7\\&\mid\\5,2,&5\end{split} & 0 & 1\\ 
-\hline -1 & \begin{split}&2,5,7\\&\mid\enspace\mid\\5,&2,5\end{split} & 2 & 2\\ 
-\hline 0 & \begin{split}&2,5,7\\&\mid\enspace\mid\enspace\mid\\&5,2,5\end{split} & 0 & 3\\ 
-\hline 1 & \begin{split}2,&5,7\\&\mid\enspace\mid\\&5,2,5\end{split} & 1 & 2\\ 
-\hline 2 & \begin{split}2,5,&7\\&\mid\\&5,2,5\end{split} & 0 & 1\\ 
+\hline -2 & \begin{matrix}&&&2&5&7\\&&&\mid&&\\&5&2&5&&\end{matrix} & 0 & 1\\ 
+\hline -1 & \begin{matrix}&&&2&5&7\\&&&\mid&\mid&\\&&5&2&5&\end{matrix}& 2 & 2\\ 
+\hline 0 & \begin{matrix}&&&2&5&7\\&&&\mid&\mid&\mid\\&&&5&2&5&\end{matrix} & 0 & 3\\ 
+\hline 1 & \begin{matrix}&&2&5&7&\\&&&\mid&\mid&\\&&&5&2&5&\end{matrix} & 1 & 2\\ 
+\hline 2 & \begin{matrix}&2&5&7&&\\&&&\mid&&\\&&&5&2&5&\end{matrix} & 0 & 1\\ 
 \hline
 \end{array}
 $$
