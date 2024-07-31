@@ -22,13 +22,13 @@ We will now walk through one method for synchronizing two digital data streams. 
 
 <img src="figures/pulse_train.svg" width="60%">
 
-These two devices are sampling at different rates (200 Hz and 100 Hz), and were started and stopped at different times. We know we started device B around 2 seconds after device A. When we look at our raw data, we notice a few peculiar things. First, that first pulse that was seen by both devices isn't exactly aligned, so we might have been wrong about the 2 seconds number. Second, we notice that the pulses get ever farther apart as the recordings go on! That means that there is an inconsistency between the reported sampling rate and the actual sampling rate for at least one of the devices. We will need to correct these inconsitencies before doing any further analysis.
+These two devices are sampling at different rates (200 Hz and 100 Hz), and were started and stopped at different times. We know we started device B around 1 second after device A. When we look at our raw data, we notice a few peculiar things. First, that first pulse that was seen by both devices isn't exactly aligned, so we might have been wrong about the 1 seconds number. Second, we notice that the pulses get ever farther apart as the recordings go on! That means that there is an inconsistency between the reported sampling rate and the actual sampling rate for at least one of the devices. We will need to correct these inconsitencies before doing any further analysis.
 
 <img src="figures/sampled_signals.svg" width="60%">
 
 One commonly used method to fix the first problem is to just align the first pulse recorded by both devices. However, given that the sampling period for devices A and B are ~5ms and ~10ms respectively and that we don't know exactly when the pulse arrived between samples, simply aligning the rising edges of the first pulse may misalign the signals by as much as 15ms. This method also doesn't solve the sampling rate skew of the two devices that we observed earlier. So what should we do?
 
-We can start by matching all the edges that were recorded by both devices. For now we'll do this by eye, but I describe give an automated method later. 
+We can start by matching all the edges that were recorded by both devices. For now we'll do this by eye, but I describe give an automated method later.
 
 <img src="figures/sampled_signals_sync.svg" width="60%">
 
@@ -36,38 +36,45 @@ Since both devices recorded the same signal, we know that the timestamps of thes
 
 <img src="figures/synchronization_fit.svg" width="60%">
 
-This linear fit maps the times on the X axis (recording B) to the times on the Y axis (recording A). The offset term corresponds to the time between starting recording A and recording B. The scale term corresponds to the ratio between reported sample times between the two recordings. The actual offset was exactly 2.1 seconds and clock skew was 1.1 seconds per second, so we're only off by 2.5 ms and 1.3 ms/s using this method. If we use this fit to overlay the two recordings we now see that they line up almost perfectly.
+This linear fit maps the times on the X axis (recording B) to the times on the Y axis (recording A). The offset term corresponds to the time between starting recording A and recording B. The scale term corresponds to the ratio between reported sample times between the two recordings. The actual offset was exactly 1.05 seconds and clock skew was 1.1 seconds per second, so we're only off by 1.7 ms and .8 ms/s using this method. If we use this fit to overlay the two recordings we can see that they line up almost perfectly.
 
 <img src="figures/synchronized_signals.svg" width="60%">
 
-One key benefit of using a linear regression for synchronizing recordings is that the synchronization gets more accurate as more timestamps are used in the regression. Below is a log-log plot demonstrating this point where the solid line is the mean error for both skew and offset, and the shaded region marks 1 standard deviation.
+One important benefit of using a linear regression for synchronizing recordings is that the synchronization gets more accurate as more timestamps are used in the regression. Below is a log-log plot demonstrating this point where the solid line is the mean error for both skew and offset, and the shaded region marks 1 standard deviation.
 
 <img src="figures/synchronization_error.svg" width="80%">
 
-That's all there is to synchronizing separate data streams: linear regression. The only part left is to figure out some way of reliably determining which synchronization pulses from one recording correspond to those in the other. This is fundamentally an engineering problem, so there are many potnetial solutions. Here is one that I use.
+That's all there is to synchronizing separate data streams: linear regression. The only part left is to figure out some way of reliably determining which synchronization pulses from one recording correspond to those in the other. This is fundamentally an engineering problem, so there are many possible solutions. Here is one that I use.
 
 ## Pulse Matching Algorithm
 
-Start by defining the duration of the pulses, $\Delta t$. I use 1/8th of a second, but a higher rate will result in more timestamps per unit of time. The synchronization signal is then generated using the following algorithm ([Arduino Code] (TODO)):
+Start by defining the duration of the pulses, $\Delta t$. I use 1/8th of a second, but a higher rate will result in more timestamps and potentially better alignment. The synchronization signal is then generated using the following algorithm ([Arduino Code] (TODO)):
 
 1) Emit a pulse of length $\Delta t$.
-2) Wait $\Delta t$.
-3) Emit another pulse of length $\Delta t$.
-4) Wait $\Delta t * N$, where $N$ is a random integer between 2 and 9, inclusive.
-5) Repeat 1-4.
+2) Wait $\Delta t * N$ where $N$ is an integer between 1 and 10 inclusive.
+3) Repeat 1 and 2.
 
-This signal has some nice properties which makes it easy and efficient to align edges between two data streams. First, the initial pair of pulses is used to define the $\Delta t$, so even it can be determined even if you don't know the sampling rate of your device. Second, the longer delay can be decoded into an integer using the previously determined $\Delta t$. The matching algorithm is then just comparing two strings of integers, which is much faster than, say, computing the cross-correlogram on the raw data streams. 
+This signal has some nice properties which makes it easy and efficient to align edges between two data streams. First, the pulse duration is used to define the $\Delta t$, so even it can be determined even if you don't know the sampling rate of your device. Second, the delay between pulses can be decoded into an integer using the previously determined $\Delta t$. The matching algorithm is then just comparing two arrays of integers, which is much faster than, say, computing the cross-correlogram on the raw data streams.
 
 The algorithm for matching pulses is then:
 
-1) Find the timestamps of all rising edges and compute intervals between pairs of pulses.
-2) Divide pairs of intervals into short and long durations.
-3) Check that intervals always oscillate between short and long, throw an error if not.
-4) Estimate $\Delta t$ as the average of all short intervals.
-5) Divide the long intervals by $\Delta t$ and round to the nearest integer. This will result in a list of integers.
+1) Create two arrays containing the timestamps of the rising and falling edge of each pulse.
+2) Subtract the array of falling edge times from the array of rising edge times. This yields an array of pulse durations.
+3) Take the median of this array to estimate $\Delta t$.
+4) Now subtract the array of rising edge times from the array of *previous* falling edge times. This yields an array of delays between pulses.
+5) This array by the estimated $\Delta t$ and round each element the nearest integer. This will result in a list of integers cooresponding to $N$ for each pulse except for the last.
 6) Repeat for the other data stream.
-7) Slide one list of integers along the other and compute the number of matching integers. For each displacement store the number of integers compared and number of matches.
-8) Discard any displacements where fewer than 8 integers were compared. This makes the chances of a false positive less than 1 in 10,000,000.
-9) Find the displacement where all of the integers match. This is the displacment which aligns the two pulse trains. If there is no displacment where all integers match, throw an error.
+7) Slide one list of integers along the other, computing the number of matching integers between the two lists for each position of both lists. For each comparison, store the number of comparisons and matches matches. See the table below for a visual description of this algorithm.
 
-After running this algorithm you know which pulses from one data stream correspond with the pulses from another. These matched pulses can be used to synchronize the data streams with a linear fit. For an example implementation, checkout the tutorial [jupyter notebook] (TODO).
+|Displacement|Sequences|Matches|Comparison|
+|---|---|---|---|
+|-2|$$\begin{split}&2,5,7\\&\mid\\5,2,&5\end{split}$$|0|1|
+|-1|$$\begin{split}&2,5,7\\&\mid\enspace\mid\\5,&2,5\end{split}$$|2|2|
+|0|$$\begin{split}&2,5,7\\&\mid\enspace\mid\enspace\mid\\&5,2,5\end{split}$$|0|3|
+|1|$$\begin{split}2,&5,7\\&\mid\enspace\mid\\&5,2,5\end{split}$$|1|2|
+|2|$$\begin{split}2,5,&7\\&\mid\\&5,2,5\end{split}$$|0|1|
+
+8) Discard any displacements where fewer than 7 integers were compared. This makes the chances of a randomly occuring complete sequence match 1 in 10,000,000.
+9) Find the displacement where all of the integers match. This displacement corresponds to the pulse number which aligns the two recorded pulse trains. If there is no displacment where all integers match, throw an error.
+
+After running this algorithm you know which pulses from one data stream correspond with the pulses from another. These matched pulses can be used to synchronize the data streams with a linear fit. For an example implementation, checkout the tutorial [jupyter notebook] (TODO). 

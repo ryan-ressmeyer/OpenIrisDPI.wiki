@@ -10,21 +10,17 @@ src_amp = 5
 src_t = np.arange(src_dur*src_fs) / src_fs
 src_y = np.zeros(len(src_t))
 
-pulse_dur = .248 / 2
-set_int_dur = pulse_dur*2
-rand_int_durs = pulse_dur * 2 * np.arange(2, 10)
-jitter = 1e-3
+pulse_dur = 1/8
+rand_int_durs = pulse_dur * np.arange(1, 11)
+jitter = 0#5e-3
 
-next_rand = True
-t_gen = -0.11623560204057048
+t_gen = 0
 while t_gen < src_dur:
-    t_step = np.random.choice(rand_int_durs) if next_rand else set_int_dur
-    t_step += np.random.uniform(-jitter, jitter)
-    t_gen += t_step
-    next_rand = not next_rand
+    t_gen += np.random.choice(rand_int_durs) + np.random.uniform(-jitter, jitter)
     src_start = np.searchsorted(src_t, t_gen)
     src_end = np.searchsorted(src_t, t_gen + pulse_dur)
     src_y[src_start:src_end] = src_amp
+    t_gen += pulse_dur
 
 #%%
 
@@ -36,13 +32,13 @@ def sampleSync(start, end, fs, slope):
     t = (t - t[0]) * slope # Skew the clock into sampled time
     return t, sync
 
-a_start = 2.1
-a_end = 10
+a_start = .75
+a_end = 7.5
 t_a, y_a = sampleSync(a_start, a_end, 200, 1)
 y_a = y_a > .5
 
-b_start = 4.2
-b_end = 11.5
+b_start = 1.8
+b_end = 9.5
 t_b, y_b = sampleSync(b_start, b_end, 100, 1/1.1)
 y_b = y_b > .5
 
@@ -62,14 +58,15 @@ plt.xlabel('Time (s)')
 plt.ylabel('Voltage (V)')
 plt.title('Pulse Train')
 plt.yticks([0, 5])
-plt.xlim([2, 12])
+plt.xlim([0, 10])
 plt.savefig('pulse_train.svg')
 plt.show()
 
+#%%
 
 plt.figure(figsize=(8,4))
 plt.plot(t_a, y_a)#, markerfmt='C0o', basefmt='C0-', linefmt='C0-')
-plt.plot(t_b + 2, y_b - 1.5)#, markerfmt='C1o', basefmt='C1-', linefmt='C1-', bottom=-1.5)
+plt.plot(t_b + 1, y_b - 1.5)#, markerfmt='C1o', basefmt='C1-', linefmt='C1-', bottom=-1.5)
 plt.xlabel('Reported Time (s)')
 plt.ylabel('Bit Value')
 plt.title('Sampled Signals')
@@ -78,8 +75,10 @@ plt.yticks([-1.5, -.5, 0, 1], ['0', '1', '0', '1'])
 plt.savefig('sampled_signals.svg')
 plt.show()
 
-y_a_edges = np.nonzero(np.diff(y_a.astype(int))==1)[0][4::2]+1
-y_b_edges = np.nonzero(np.diff(y_b.astype(int))==1)[0][:-4:2]+1
+#%%
+
+y_a_edges = np.nonzero(np.diff(y_a.astype(int))==1)[0][1:]+1
+y_b_edges = np.nonzero(np.diff(y_b.astype(int))==1)[0][:-2]+1
 t_a_edges = (t_a[y_a_edges] + t_a[y_a_edges-1]) / 2 
 t_b_edges = (t_b[y_b_edges] + t_b[y_b_edges-1]) / 2
 
@@ -96,14 +95,17 @@ plt.yticks([-1.5, -.5, 0, 1], ['0', '1', '0', '1'])
 plt.savefig('sampled_signals_sync.svg')
 plt.show()
 
+#%%
 from scipy.stats import linregress
 slope, intercept, r_value, p_value, std_err = linregress(t_b_edges, t_a_edges)
 print(f'Slope: {slope}, Intercept: {intercept}')
+print(f'Skew error: {1000*(slope - 1.1)}ms/s')
+print(f'Offset error: {1000*(intercept - 1.05)}ms')
 
 plt.figure()
 plt.scatter(t_b_edges, t_a_edges, color='r', s=20, label='Matched Timestamps')
 plt.plot(np.arange(0,6), slope*np.arange(0,6) + intercept, 'k--', label='Linear Fit')
-plt.text(.7,6, f't_a = {slope:.4f} * t_b + {intercept:.4f}', fontsize=12)
+plt.text(2,2, f't_a = {slope:.4f} * t_b + {intercept:.4f}', fontsize=12)
 plt.xlabel('Recording B Time (s)')
 plt.ylabel('Recording A Time (s)')
 plt.title('Synchronization Linear Fit')
@@ -125,13 +127,13 @@ plt.show()
 
 #%%
 
-a_start = 2
-a_end = 4990
+a_start = 0
+a_end = 5000
 t_a, y_a = sampleSync(a_start, a_end, 200, 1)
 y_a = y_a > .5
 
-b_start = 2
-b_end = 4990
+b_start = 0
+b_end = 5000
 t_b, y_b = sampleSync(b_start, b_end, 100, 1/1.1)
 y_b = y_b > .5
 
