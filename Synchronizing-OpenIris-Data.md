@@ -70,7 +70,7 @@ The algorithm for matching pulses is then:
 \begin{array} {|r|r|r|r|r|}
 \hline \text{Displacement} & \text{Sequences} & \text{Matches} & \text{Comparisons} \\ 
 \hline -2 & \begin{matrix}&&&2&5&7\\&&&\mid&&\\&5&2&5&&\end{matrix} & 0 & 1\\ 
-\hline -1 & \begin{matrix}&&&2&5&7\\&&&\mid&\mid&\\&&5&2&5&\end{matrix}& 2 & 2\\ 
+\hline -1 & \begin{matrix}&&&2&5&7\\&&&\mid&\mid&\\&&5&2&5&\end{matrix}& \textbf{2} & \textbf{2}\\ 
 \hline 0 & \begin{matrix}&&&2&5&7\\&&&\mid&\mid&\mid\\&&&5&2&5&\end{matrix} & 0 & 3\\ 
 \hline 1 & \begin{matrix}&&2&5&7&\\&&&\mid&\mid&\\&&&5&2&5&\end{matrix} & 1 & 2\\ 
 \hline 2 & \begin{matrix}&2&5&7&&\\&&&\mid&&\\&&&5&2&5&\end{matrix} & 0 & 1\\ 
@@ -79,6 +79,6 @@ The algorithm for matching pulses is then:
 ```
 
 8) Discard any displacements where fewer than 7 integers were compared. This makes the chances of a randomly occuring complete sequence match 1 in 10,000,000.
-9) Find the displacement where all of the integers match. This displacement corresponds to the pulse number which aligns the two recorded pulse trains. If there is no displacment where all integers match, throw an error.
+9) Find the displacement where all of the integers match (displacement -1 for the previous example). This displacement corresponds to the pulse number which aligns the two recorded pulse trains. If there is no displacment where all integers match, throw an error.
 
 After running this algorithm you know which pulses from one data stream correspond with the pulses from another. These matched pulses can be used to synchronize the data streams with a linear fit. For an example implementation, checkout the tutorial [jupyter notebook] (TODO). 
