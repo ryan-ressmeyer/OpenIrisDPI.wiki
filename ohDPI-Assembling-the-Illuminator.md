@@ -23,7 +23,7 @@
 
 <img src="assets/olDPI-illuminator-4.jpg" width="400">
 
-3) Focus the collimator by rotating the outer focusing ring until just 4 lines show on the body. Note that you may need to adjust the spread of the illuminator by slighly defocusing the collimator to properly illuminate both eyes during use. 
+3) Focus the collimator by rotating the outer focusing ring until just 4 lines show on the body. Note that you may need to adjust the spread of the illuminator by slightly defocusing the collimator to properly illuminate both eyes during use. 
 
 <img src="assets/olDPI-illuminator-5.jpg" width="400">
 

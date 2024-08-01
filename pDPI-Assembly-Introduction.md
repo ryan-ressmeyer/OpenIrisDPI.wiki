@@ -13,7 +13,7 @@ Below this section is a list of all the parts needed to build the OpenIrisDPI Pa
 
 # Complete Parts List
 
-We recommend reviewing the assembly instructions before placing orders in case you have parts on hand or want to make modifications to accomidate your specific needs. If you have any questions or issues finding parts, please contact us.
+We recommend reviewing the assembly instructions before placing orders in case you have parts on hand or want to make modifications to accommodate your specific needs. If you have any questions or issues finding parts, please contact us.
 
 
 |Quantity|Description|Link|Usage|
@@ -45,7 +45,7 @@ We recommend reviewing the assembly instructions before placing orders in case y
 |1|USB Right Angle Adapter|[link](https://a.co/d/9cWPgZL)|Connects computer to cameras|
 |1|940nm IR Flashlight|[link](https://a.co/d/2G5jixL)|Illuminates the eyes, creating Purkinje reflections|
 |1|5v Power Supply|[link](https://a.co/d/gwHnhUQ)|Powers the illuminator|
-|1|Barrel Connectors|[link](https://a.co/d/95Fivsz)|Illuminator modifiation to use wall power instead of batteries|
+|1|Barrel Connectors|[link](https://a.co/d/95Fivsz)|Illuminator modification to use wall power instead of batteries|
 |1|Barrel Jack Extension Cable (10ft)|[link](https://a.co/d/ctDDqpe)|Extends 5V power to the illuminator|
 |1|M4 screw kit|[link](https://a.co/d/1ZCXkP1)|Various fastening|
 |1|1/4" Lock Washers|[link](https://a.co/d/6Xs9XUK)|Various fastening|

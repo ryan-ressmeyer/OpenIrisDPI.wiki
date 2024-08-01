@@ -4,19 +4,19 @@
 
 Digital eye trackers inherently report the orientation of the eye with some delay. This end-to-end latency can be broken down into several independent sources including exposure, data transfer, image processing, and inter-computer communication. In this section we will go over why latency can be variable, and how can synchronize OpenIris data with other data streams for zero-latency post-hoc analyses.
 
-While faster, more deterministic algorithms may improve the latency associated with image processing, some overhead and variability is unavoidable when running an eye tracking algorithm. For example, our pupil fitting algorithm computes a convex hull over all non-zero points on the boundary of the thresholded image. The convex hull function takes O(N log N) time, where N is the number of boundary points and may change from frame to frame depending on illumination, noise, and reflections. As N varies, so does the procesing time. Another source of variability is caused by background processes in Windows, which often preempt other programs to run system maintenance. So, although the average latency may be be just a few milliseconds, spikes in latency may be as large as several tens of milliseconds which may effect downsteam analyses.
+While faster, more deterministic algorithms may improve the latency associated with image processing, some overhead and variability is unavoidable when running an eye tracking algorithm. For example, our pupil fitting algorithm computes a convex hull over all non-zero points on the boundary of the thresholded image. The convex hull function takes O(N log N) time, where N is the number of boundary points and may change from frame to frame depending on illumination, noise, and reflections. As N varies, so does the processing time. Another source of variability is caused by background processes in Windows, which often preempt other programs to run system maintenance. So, although the average latency may be be just a few milliseconds, spikes in latency may be as large as several tens of milliseconds which may effect downstream analyses.
 
-Additionally, when frames take longer than the sampling period of the cameras to process, any eye tracker must either skip frames or implement a buffer to process subsequent frames with increased latency. OpenIris implements a variable length buffer, which can be set to 1 if skipping frames is prefered. When frames take longer than the sampling period to process, incoming images get stored in this buffer and processed sequentially as the latency spike subsides. This allows OpenIris to never miss a frame assuming the buffer is sufficiently sized and the average processing time is less than the sampling period of the cameras. In general, we recommend using an image buffer for lossess data collection then synchronizing data streams during analysis to remove the effects of processing and communication latency. The remainder of this page is dedicated to describing how to perform this synchronization.
+Additionally, when frames take longer than the sampling period of the cameras to process, any eye tracker must either skip frames or implement a buffer to process subsequent frames with increased latency. OpenIris implements a variable length buffer, which can be set to 1 if skipping frames is preferred. When frames take longer than the sampling period to process, incoming images get stored in this buffer and processed sequentially as the latency spike subsides. This allows OpenIris to never miss a frame assuming the buffer is sufficiently sized and the average processing time is less than the sampling period of the cameras. In general, we recommend using an image buffer for lossless data collection then synchronizing data streams during analysis to remove the effects of processing and communication latency. The remainder of this page is dedicated to describing how to perform this synchronization.
 
 ## Wiring for Synchronization
 
-Data synchronization requires an arduino or other device to generate a series of digital pulses (5V). These pulses are then sampled by both the FLIR cameras and a data aquisition system and used to synchronize the data streams of these systems. FLIR cameras can sample a digital signal using the positive (black) and negative (blue & brown) wires on the synchronization cables. See the below for wiring diagram:
+Data synchronization requires an arduino or other device to generate a series of digital pulses (5V). These pulses are then sampled by both the FLIR cameras and a data acquisition system and used to synchronize the data streams of these systems. FLIR cameras can sample a digital signal using the positive (black) and negative (blue & brown) wires on the synchronization cables. See the below for wiring diagram:
 
 <img src="assets/OpenIrisDPISync.svg" width="80%">
 
 ## Synchronization Theory
 
-Each digital device--in this case the two cameras, and the aquisition system--has a separate digital clock that is used to determine the timestamps of each sample of data. The period between clock cycles is assumed to be consistent, but the start time of the clocks is unknown and the rate varies between different clocks (i.e. 1 second on one camera may be .99 seconds on another). The goal of synchronization is to align the start times and scale the rates of each data stream so that we know which events were *actually* coincident with one another during an experiment.
+Each digital device--in this case the two cameras, and the acquisition system--has a separate digital clock that is used to determine the timestamps of each sample of data. The period between clock cycles is assumed to be consistent, but the start time of the clocks is unknown and the rate varies between different clocks (i.e. 1 second on one camera may be .99 seconds on another). The goal of synchronization is to align the start times and scale the rates of each data stream so that we know which events were *actually* coincident with one another during an experiment.
 
 We will now walk through one method for synchronizing two digital data streams. We will imagine two devices are simultaneously sampling a signal generated by our arduino. This signal has a particular shape, which I explain the reason for later.
 
@@ -26,7 +26,7 @@ These two devices are sampling at different rates (200 Hz and 100 Hz), and were 
 
 <img src="figures/sampled_signals.svg" width="60%">
 
-One commonly used method to fix the first problem is to just align the first pulse recorded by both devices. However, given that the sampling period for devices A and B are ~5ms and ~10ms respectively and that we don't know exactly when the pulse arrived between samples, simply aligning the rising edges of the first pulse may misalign the signals by as much as 15ms. This method also doesn't solve the sampling rate skew of the two devices that we observed earlier. So what should we do?
+One common method to fix the first problem is to align the first pulse recorded by both devices. However, given that the sampling period for devices A and B are ~5ms and ~10ms respectively and that we don't know exactly when the pulse arrived between samples, simply aligning the rising edges of the first pulse may misalign the signals by as much as 15ms. This method also doesn't solve the sampling rate skew of the two devices that we observed earlier. So what should we do?
 
 We can start by matching all the edges that were recorded by both devices. For now we'll do this by eye, but I describe give an automated method later.
 
@@ -48,7 +48,7 @@ That's all there is to synchronizing separate data streams: linear regression. T
 
 ## Pulse Matching Algorithm
 
-Start by defining the duration of the pulses, $\Delta t$. I use 1/8th of a second, but a higher rate will result in more timestamps and potentially better alignment. The synchronization signal is then generated using the following algorithm ([Arduino Code] (TODO)):
+Start by defining the duration of the pulses, $\Delta t$. I use 1/8th of a second, but a higher rate will result in more timestamps and potentially better alignment. The synchronization signal is then generated using the following algorithm ([Arduino Code](https://drive.google.com/drive/folders/1ez-KxVy88JuVCJKXggxFaPnl7ypR2jOj?usp=drive_link)):
 
 1) Emit a pulse of length $\Delta t$.
 2) Wait $\Delta t * N$ where $N$ is an integer between 1 and 10 inclusive.
@@ -62,7 +62,7 @@ The algorithm for matching pulses is then:
 2) Subtract the array of falling edge times from the array of rising edge times. This yields an array of pulse durations.
 3) Take the median of this array to estimate $\Delta t$.
 4) Now subtract the array of rising edge times from the array of *previous* falling edge times. This yields an array of delays between pulses.
-5) This array by the estimated $\Delta t$ and round each element the nearest integer. This will result in a list of integers cooresponding to $N$ for each pulse except for the last.
+5) This array by the estimated $\Delta t$ and round each element the nearest integer. This will result in a list of integers corresponding to $N$ for each pulse except for the last.
 6) Repeat for the other data stream.
 7) Slide one list of integers along the other, computing the number of matching integers between the two lists for each position of both lists. For each comparison, store the number of comparisons and matches matches. See the table below for a visual description of this algorithm.
 
@@ -70,7 +70,7 @@ The algorithm for matching pulses is then:
 \begin{array} {|r|r|r|r|r|}
 \hline \text{Displacement} & \text{Sequences} & \text{Matches} & \text{Comparisons} \\ 
 \hline -2 & \begin{matrix}&&&2&5&7\\&&&\mid&&\\&5&2&5&&\end{matrix} & 0 & 1\\ 
-\hline -1 & \begin{matrix}&&&2&5&7\\&&&\mid&\mid&\\&&5&2&5&\end{matrix}& \textbf{2} & \textbf{2}\\ 
+\hline -1 & \begin{matrix}&&&2&5&7\\&&&\mid&\mid&\\&&5&2&5&\end{matrix}& \textbf{*2} & \textbf{*2}\\ 
 \hline 0 & \begin{matrix}&&&2&5&7\\&&&\mid&\mid&\mid\\&&&5&2&5&\end{matrix} & 0 & 3\\ 
 \hline 1 & \begin{matrix}&&2&5&7&\\&&&\mid&\mid&\\&&&5&2&5&\end{matrix} & 1 & 2\\ 
 \hline 2 & \begin{matrix}&2&5&7&&\\&&&\mid&&\\&&&5&2&5&\end{matrix} & 0 & 1\\ 
@@ -78,7 +78,7 @@ The algorithm for matching pulses is then:
 \end{array}
 ```
 
-8) Discard any displacements where fewer than 7 integers were compared. This makes the chances of a randomly occuring complete sequence match 1 in 10,000,000.
-9) Find the displacement where all of the integers match (displacement -1 for the previous example). This displacement corresponds to the pulse number which aligns the two recorded pulse trains. If there is no displacment where all integers match, throw an error.
+8) Discard any displacements where fewer than 7 integers were compared. This makes the chances of a randomly occurring complete sequence match 1 in 10,000,000.
+9) Find the displacement where all of the integers match (displacement -1 for the previous example). This displacement corresponds to the pulse number which aligns the two recorded pulse trains. If there is no displacement where all integers match, throw an error.
 
-After running this algorithm you know which pulses from one data stream correspond with the pulses from another. These matched pulses can be used to synchronize the data streams with a linear fit. For an example implementation, checkout the tutorial [jupyter notebook] (TODO). 
+After running this algorithm you know which pulses from one data stream correspond with the pulses from another. These matched pulses can be used to synchronize the data streams with a linear fit. For an example implementation, checkout the tutorial [jupyter notebook](https://drive.google.com/file/d/129-Uc7kWyuYvQJ6NkhJwqvTwVW9s2U0k/view?usp=drive_link). 

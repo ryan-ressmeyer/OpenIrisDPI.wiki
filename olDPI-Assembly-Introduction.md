@@ -12,7 +12,7 @@ Below this section is a list of all the parts needed to build the low magnificat
 
 # Complete Parts List
 
-We recommend reviewing the assembly instructions before placing orders in case you have parts on hand or want to make modifications to accomidate your specific needs. If you have any questions or issues finding parts, please contact us.
+We recommend reviewing the assembly instructions before placing orders in case you have parts on hand or want to make modifications to accommodate your specific needs. If you have any questions or issues finding parts, please contact us.
 
 <img src="assets/olDPI-parts.jpg" width="800">
 
@@ -23,7 +23,7 @@ We recommend reviewing the assembly instructions before placing orders in case y
 |1|Windows computer with Intel i9-14900 (or other modern CPU), >16Gb DDR5 memory, and >512GB SSD or M.2 hard drive. Motherboard must have at least 2 USB 3.1 ports. Purchase a cpu with integrated graphics to avoid purchasing a dedicated graphics card. ||Running OpenIris|
 |2|Blackfly S USB|[Link](https://www.flir.com/products/blackfly-s-usb3/?model=BFS-U3-16S2M-CS&vertical=machine+vision&segment=iis)|Camera|
 |2|Blackfly GPIO Connector|[Link](https://www.flir.com/products/hirose-hr10-6-pin-circular-connector/)|Camera GPIO|
-|1|Longpass Filters|[Link](https://www.edmundoptics.com/p/2quot-x-2quot-optical-cast-plastic-ir-longpass-filter/5422/)|Optics|
+|1|Long-pass Filters|[Link](https://www.edmundoptics.com/p/2quot-x-2quot-optical-cast-plastic-ir-longpass-filter/5422/)|Optics|
 |2|50mm lens|[Link](https://a.co/d/fJFcNPd)|Optics|
 |1|Cmount macro spacers 4ct.|[Link](https://a.co/d/bx4GyEp)|Optics|
 |2|15ft USB3.0 MicroB to A|[Link](https://a.co/d/350B71L)|Data Transfer + Power|

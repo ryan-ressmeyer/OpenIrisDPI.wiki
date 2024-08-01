@@ -12,7 +12,7 @@
 
 ### Tools:
 1) Allen wrench
-2) A machine shop *or* a benchtop drill press, 13/64" bit, and 1/4"-20 tap
+2) A machine shop *or* a bench top drill press, 13/64" bit, and 1/4"-20 tap
 
 <img src="assets/crist-1.jpg" width="600">
 

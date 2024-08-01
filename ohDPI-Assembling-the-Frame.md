@@ -1,6 +1,7 @@
 # Assembling the Frame
 
 ### Parts:
+
 |Quantity|Description|
 |---|---|
 |1|6 Hole - Rectangular Flat Plate|
@@ -20,6 +21,7 @@
 |2|1/4" Lock Washers|
 
 ### Tools:
+
 1) Allen Wrenches
 2) 1/4"-20 tap, tap wrench, and cutting fluid
 
@@ -39,7 +41,7 @@
 
 <img src="assets/olDPI-frame-4.jpg" width="400">
 
-4) Assemble the cross beam as shown below. First secure the 2 2" 8020 rails to the top 2 rows of the 6 hole flat plate, then mount the flat plate assembly in the middle of the 12" rail. Secure the two 4 hole tee plates on the opposite side of the 12" rail with 3" between them (5" center-to-center). The plates should extend opposite the side of the 6 hole flat plate. On the same face as the two 2" pieces, attach a 4 hole corner bracker on each end facing outward.
+4) Assemble the cross beam as shown below. First secure the 2 2" 8020 rails to the top 2 rows of the 6 hole flat plate, then mount the flat plate assembly in the middle of the 12" rail. Secure the two 4 hole tee plates on the opposite side of the 12" rail with 3" between them (5" center-to-center). The plates should extend opposite the side of the 6 hole flat plate. On the same face as the two 2" pieces, attach a 4 hole corner bracket on each end facing outward.
 
 <img src="assets/ohDPI-frame-2.jpg" width="400">
 

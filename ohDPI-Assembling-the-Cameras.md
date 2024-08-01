@@ -8,12 +8,13 @@
 |2|FLIR Blackfly Tripod Mount|
 |2|100mm Laowa Macro Lens|
 |2|Canon EF to C mount Adapters|
-|1|Longpass Filter|
+|1|Long-pass Filter|
 |2|5/8" 1/4"-20 screw|
 |2|Lock washer|
 |1|3 Hole Flat Plate|
 
 ### Tools:
+
 1) Small philips head screwdriver
 2) Box cutter or other knife
 3) (Optional) 3D printed cutting guide ([.stl link](https://drive.google.com/file/d/1NNOL8Zo-sgYM6DBsF2TtwvrNiNL0qylB/view?usp=drive_link))
@@ -21,8 +22,9 @@
 <img src="assets/ohDPI-camera-1.jpg" width="600">
 
 ### Instructions:
-1) Replace the FLIR glass cover with a lowpass filter. Note that this proceedure is technically optional, but highly recommended. Without a lowpass filter we have seen cross-talk between eye traces and projection monitor, so proceed at your own risk. 
-	1) Cut the plastic lowpass filter into 2 15 x 15 mm squares using the cutting guide your blade as you first score, then snap the plastic filter
+
+1) Replace the FLIR glass cover with a long-pass filter. Note that this procedure is technically optional, but highly recommended. Without a long-pass filter we have seen cross-talk between eye traces and projection monitor, so proceed at your own risk. 
+	1) Cut the plastic long-pass filter into 2 15 x 15 mm squares using the cutting guide your blade as you first score, then snap the plastic filter
 
     <img src="assets/camera-2.jpg" width="400">
     <img src="assets/camera-3.jpg" width="400">

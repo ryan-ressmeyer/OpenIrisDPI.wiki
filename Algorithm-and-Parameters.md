@@ -6,7 +6,17 @@ This section provides a detailed description of the dDPI algorithm used in this 
 
 This section is intended to get you started using the dDPI algorithm quickly. It provides a brief overview of the configurable parameters and their roles in the algorithm.
 
-### Parameters:
+### Relevant OpenIris Parameters:
+
+* **EyeTrackerSystem:** This dropdown defines which camera interface OpenIris uses. It should be set to "Spinnaker Dual Camera" for use with two FLIR cameras.
+* **EyeTrackingPipeline:** This dropdown defines which eye tracking algorithm will be applied to images captured by the camera. Set this to "DPI".
+* **BufferSize:** This parameter defines the size of the image buffer. If minimal latency is preferred over lossless acquisition, set this to 1. 
+* **Debug:** If this flag is "True" then OpenIris creates two new tabs to see the intermediate steps of the algorithm and timing information. Make sure it is set to "False" during data collection or else you will experience increased latency.
+* **RecordVideo:** If this flag is "True" then OpenIris will record the frames captured by the cameras to an uncompressed video. Make sure it is off for long recordings or else you may run out of disk space.
+* **Left/RightEyeCameraSerial:** These parameters let OpenIris know which camera is pointed at which eye. If the eyes appear flipped in the GUI, then switch these two numbers so that the eyes appear as they would if you were looking at the subject's face.
+* **FrameRate:** This parameter defines the framerate and exposure time of the cameras. We recommend setting this to 500Hz, but this can be lowered if frames are skipped.
+
+### OpenIrisDPI Parameters:
 
 * **Cropping:** This parameter defines a rectangular region of interest (ROI) within the input image to focus on for eye tracking.
 * **BlurRadius:** This parameter controls the amount of Gaussian blur applied during preprocessing to reduce noise in the image.
@@ -24,11 +34,13 @@ This section is intended to get you started using the dDPI algorithm quickly. It
 ### Setup
 Note: This section assumes you've setup the optics such that P4 is visible in the pupil and that the eye and surrounding area are properly illuminated.
 
-1. Adjust the `PupilThreshold` such that the pupil is below the threshold, but P4 and the iris are above it. The pupil should be blue in the GUI.
-2. Adjust the `PupilSearchRadius` such that it is larger than the largest diameter needed for tracking, but small enough to exclude any dark patches outside the pupil (like eyelashes or tear line). 
-3. Adjust the `P1RoiRadius` such that it is 1.5x larger than the extent of P1. You shouldn't need to adjust `P1Threshold`, and 245 is a good rule of thumb.
-4. Adjust the `P4RoiRadius` such that it is 1.5x larger than P4. 
-5. If the algorithm is misinterpreting pixels on the edge of the pupil border as P4, you can increase the `PupilMaskErodeRadius` to exclude pixels close to the pupil border from the P4 tracking algorithm.
+1. Have the subject fixate a neutral location and press the "Center eyes" button on the GUI to center the area of the camera sensors being used on the pupil.
+2. Adjust the `PupilThreshold` such that the pupil is below the threshold, but P4 and the iris are above it. The pupil should be blue in the GUI.
+3. If necessary, adjust the `Cropping` parameter to remove shadows around the eyes that may bias the rough pupil estimation step.
+4. Adjust the `PupilSearchRadius` such that it is larger than the largest diameter needed for tracking, but small enough to exclude any dark patches outside the pupil (like eyelashes or tear line). 
+5. Adjust the `P1RoiRadius` such that it is 1.5x larger than the extent of P1. You shouldn't need to adjust `P1Threshold`, and 245 is a good rule of thumb.
+6. Adjust the `P4RoiRadius` such that it is 1.5x larger than P4. 
+7. If the algorithm is misinterpreting pixels on the edge of the pupil border as P4, you can increase the `PupilMaskErodeRadius` to exclude pixels close to the pupil border from the P4 tracking algorithm.
 
 ## DPI Algorithm In Depth
 
@@ -107,5 +119,3 @@ The dDPI algorithm processes an eye image to find the locations of specific feat
 5. Refine the estimate of P1's center by finding the center of mass of a native-resolution, thresholded (using `PupilThreshold` to remove background pixels) region of interest (of half-width `P4RoiRadius`).
 
 **Note:** Unlike P1, P4 must be located within the pupil, so the pupil mask is used during P4 localization. Localizing P4 is the most brittle step of this algorithm. If any pixel is brighter than P4 in the mask then that pixel will be mistaken for P4. This is commonly occurs when the `P1RoiRadius` is too small and bright pixels peek out around the edges of the mask, pixels from the iris are mistakenly included in the pupil mask because `PupilMaskErodeRadius` is too low, or there are other specular reflections on from the eye.
-
-*This section was written with help from Google Gemini.*

@@ -25,8 +25,8 @@
 
 ### Instructions:
 1) Assemble the mirror holders
-	1) Attach thorlabs mirror holders to the 3d printed 8020 adapter by holding a nut in the hexagonal groove on the internal face of the 3D print. 
-	2) Hold the thorlabs mirror holder over the holes in the 3D printed adapter with the head of the thumb screws pointed towards the hole on the flat face. 
+	1) Attach Thorlabs mirror holders to the 3d printed 8020 adapter by holding a nut in the hexagonal groove on the internal face of the 3D print. 
+	2) Hold the Thorlabs mirror holder over the holes in the 3D printed adapter with the head of the thumb screws pointed towards the hole on the flat face. 
 	3) Use 2 M4x10 machine screws to secure the mirror holder in place
 	4) Pre-place 3 8020 screws and T-slotted nuts in the holes on the 3d print. At this point the mirror holder is complete and should look like these reference photos:
 
@@ -42,7 +42,7 @@
 
     <img src="assets/frame-5.jpg" width="400">
 
-	2) Use the 1/4" screws with sleeves to attach the Tee plate camera holder to the face of the vertical struts which has the long vertical slot in the 3D printed mirror holder. The long side of the Tee plate should face in the same direction as the thorlabs mirror holder. The top edge of the Tee plate camera holder should be 5 1/2" from the end of the vertical strut. See image as reference:
+	2) Use the 1/4" screws with sleeves to attach the Tee plate camera holder to the face of the vertical struts which has the long vertical slot in the 3D printed mirror holder. The long side of the Tee plate should face in the same direction as the Thorlabs mirror holder. The top edge of the Tee plate camera holder should be 5 1/2" from the end of the vertical strut. See image as reference:
 
     <img src="assets/frame-6.jpg" width="400">
 

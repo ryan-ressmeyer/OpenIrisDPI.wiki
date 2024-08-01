@@ -34,7 +34,7 @@
 
 <img src="assets/olDPI-frame-4.jpg" width="400">
 
-4) Assemble the cross beam as shown below. First secure the 2 2" 8020 rails to the top 2 rows of the 6 hole flat plate, then mount the flat plate assembly in the middle of the 12" rail. Secure the two 4 hole tee plates on either side of the flat plate assembly. The plates should be mounted on the same side as the 2" rails and extend opposite the side of the 6 hole flat plate. On either end of the 12" rail, attach a 4 hole corner bracker facing outward.
+4) Assemble the cross beam as shown below. First secure the 2 2" 8020 rails to the top 2 rows of the 6 hole flat plate, then mount the flat plate assembly in the middle of the 12" rail. Secure the two 4 hole tee plates on either side of the flat plate assembly. The plates should be mounted on the same side as the 2" rails and extend opposite the side of the 6 hole flat plate. On either end of the 12" rail, attach a 4 hole corner bracket facing outward.
 
 <img src="assets/olDPI-frame-5.jpg" width="400">
 

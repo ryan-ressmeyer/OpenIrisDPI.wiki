@@ -8,7 +8,7 @@
 |4|1/4"-20 x 7/8" Screws|
 |4|1/4" Lock Washers|
 |4|Washers|
-|4|1/4" alluminum spacer|
+|4|1/4" aluminum spacer|
 |4|8020 Nuts|
 |1|Assembled Illuminator|
 |1|SmallRig Swivel Mount|

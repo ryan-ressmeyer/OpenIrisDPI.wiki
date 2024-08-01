@@ -6,7 +6,7 @@
 
 The goal of this project is to provide visual neuroscientists with a low-cost, easy-to-use digital dual-Purkinje-Image (dDPI) eye tracker. To this end, we have developed a plugin for the open-source eye-tracking framework, OpenIris, along with a method for easily and cheaply imaging the Purkinje reflections in head-fixed primates. dDPI eye trackers are more accurate than other video eye trackers which use the pupil and corneal reflection. Read [Introduction to dDPI](Introduction-to-dDPI) for a review of why that is.
 
-As a part of this project, we provide two hardware configurations for imaging the purkinje reflections. The first follows the optical path outlined by the initial DPI eye tracking paper (Cornsweet & Crane 1973). We dub this method *Paraxial DPI* (pDPI), as it uses a hot mirror to align the camera and eye's optical axes. The second method follows the design of many desktop mounted commercial eye trackers, and instead places the camera and illuminator off-axis--typically below the optical axis of the eye. We term this method *Oblique DPI* (oDPI). There are tradeoffs to using either method. In general, oDPI is easier to setup and gives valid signals over a larger range of eye orientations, so we recommend the low magnification oblique DPI as a starting place for most applications. You can then upgrade to higher magnificaiton oblique or paraxial DPI as needed. pDPI can be prefered if highly precise tracking of fixation in NHPs is desired or if maximimzing system linearity is desired.
+As a part of this project, we provide two hardware configurations for imaging the Purkinje reflections. The first follows the optical path outlined by the initial DPI eye tracking paper (Cornsweet & Crane 1973). We dub this method *Paraxial DPI* (pDPI), as it uses a hot mirror to align the camera and eye's optical axes. The second method follows the design of many desktop mounted commercial eye trackers, and instead places the camera and illuminator off-axis--typically below the optical axis of the eye. We term this method *Oblique DPI* (oDPI). There are tradeoffs to using either method. In general, oDPI is easier to setup and gives valid signals over a larger range of eye orientations, so we recommend the low magnification oblique DPI as a starting place for most applications. You can then upgrade to higher magnification oblique or paraxial DPI as needed. pDPI can be preferred if highly precise tracking of fixation in NHPs is desired or if minimizing system linearity is desired.
 
 For information on how to build each of the systems, see:
 
@@ -14,15 +14,15 @@ For information on how to build each of the systems, see:
 * Oblique High Magnification DPI (ohDPI): [ohDPI Assembly Introduction](ohDPI-Assembly-Introduction)
 * Paraxial DPI (pDPI): [pDPI Assembly Introduction](pDPI-Assembly-Introduction)
 
-If your existing experimental setup uses an analog eye tracking signal, you should be sure to purchase an [ACCESIO USB-AO16-8E](https://accesio.com/product/usb-ao16-16a/?attribute_pa_outputs=8&attribute_pa_res=16&attribute_pa_inputs=0) analog output module. We provide software named OpenIrisDAC which can output the left and right eyes' orientation and pupil diameter as analog voltage signals using this module. Otherwise, it is easy to communicate with OpenIris over an internet connection.
+If your existing experimental setup uses an analog eye tracking signal, you should be sure to purchase an [ACCESIO USB-AO16-8E](https://accesio.com/product/usb-ao16-16a/?attribute_pa_outputs=8&attribute_pa_res=16&attribute_pa_inputs=0) analog output module. We provide software named OpenIrisDAC which can output the left and right eyes' orientation and pupil diameter as analog voltage signals using this module. Otherwise, it is easy to communicate with OpenIris over an ethernet connection.
 
 Once you've assembled the hardware, follow the instructions on [Installing OpenIris Software](Installing-OpenIris-Software) to install and setup the software on your eye tracking computer. Then, take a look at [Integrating OpenIris System](Integrating-OpenIris-System) for notes on how to integrate the eye tracker and OpenIris system into your experimental setup.
 
 Finally, to gain an understanding of how the DPI algorithm works, which will help you to set parameters during experiments, check out [Algorithm and Parameters](Algorithm-and-Parameters). At this point you should be ready to run experiments! 
 
-We also provide guides for precise offline synchronization of eye traces (see [Synchronizing OpenIris Data](Synchronizing-OpenIris-Data)), and an introduction to calibration and analysis of OpenIrisDPI data (see [Analysing DPI Data (WIP)](Analysing-DPI-Data)).
+We also provide a guide for precise offline synchronization of eye traces (see [Synchronizing OpenIris Data](Synchronizing-OpenIris-Data)), and a Jupyter Notebook which walks common analyses of OpenIrisDPI data including synchronization, calibration, saccade detection, and noise estimation. [You can find the notebook here](https://drive.google.com/file/d/129-Uc7kWyuYvQJ6NkhJwqvTwVW9s2U0k/view?usp=drive_link).
 
-Finally, check out the debugging tips on the [Debugging](Debugging) page (WIP).
+Finally, check out the debugging tips on the [FAQ](FAQ) page.
 
 To contact the maintainer, email [ryanress@uw.edu](ryanress@uw.edu).
 
