@@ -19,11 +19,11 @@ All downloads are hosted in this Google Drive folder: [link](https://drive.googl
 OpenIris with the OpenIrisDPI plugin is now installed! To test that everything is working properly, run the OpenIris.exe program, make sure "Simulation" is selected for the Eye Tracking System, and press the "Start Tracking" button. You should be greeted by the OpenIris GUI showing a sample video of a macaque fixating recorded using the pDPI hardware configuration.
 
 
-<img src="assets/OpenIrisSimulation.png" width="80%">
+<img src="assets/OpenIrisSimulation.png" width="100%">
 
 ## Installing OpenIrisDAC
 
-OpenIrisDAC is a python interface used to capture samples from OpenIris and export them as analog voltage signals using an ACCES USB-AO16-8E 8 Channel Analog Output [link](https://accesio.com/product/usb-ao16-16a/?attribute_pa_outputs=8&attribute_pa_res=16&attribute_pa_inputs=0). Note that this process has a frame to voltage lag of ~10ms, which is longer than some commercial eye trackers, but is sufficient for most online experimental paradigms. Using OpenIris' UDP or TCP interface may reduce latency, but hasn't been tested. For analysis, it is recommended to synchronize OpenIris data with other experimental data post-hoc. See [OpenIris Synchronization](OpenIris-Synchronization) for an overview and instructions.
+OpenIrisDAC is a python interface used to capture samples from OpenIris and export them as analog voltage signals using an ACCES USB-AO16-8E 8 Channel Analog Output [link](https://accesio.com/product/usb-ao16-16a/?attribute_pa_outputs=8&attribute_pa_res=16&attribute_pa_inputs=0). Note that this process has a frame to voltage lag of ~10ms, which is longer than some commercial eye trackers, but is sufficient for most online experimental paradigms. Using OpenIris' UDP or TCP interface will reduce this latency ([python example code](https://github.com/ryan-ressmeyer/OpenIrisDPI/blob/master/PythonUDP/openiris_udp_client.py)). For analysis, it is recommended to synchronize OpenIris data with other experimental data post-hoc. See [Synchronizing OpenIris Data](Synchronizing-OpenIris-Data) for an overview and instructions.
 
 To install OpenIrisDAC, follow these instructions:
 
