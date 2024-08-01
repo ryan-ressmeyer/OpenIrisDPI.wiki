@@ -25,8 +25,8 @@
      inkscape:deskcolor="#d1d1d1"
      inkscape:document-units="mm"
      inkscape:zoom="1.2454125"
-     inkscape:cx="578.1217"
-     inkscape:cy="349.68333"
+     inkscape:cx="578.12171"
+     inkscape:cy="349.68334"
      inkscape:window-width="1920"
      inkscape:window-height="941"
      inkscape:window-x="0"
@@ -585,15 +585,15 @@
              style="font-size:21.3333px;white-space:pre;shape-inside:url(#rect10-2-71);display:inline;fill:#333333;fill-opacity:1;stroke:#333333;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"><tspan
                x="115.67383"
                y="237.26169"
-               id="tspan2"><tspan
+               id="tspan12"><tspan
                  style="-inkscape-font-specification:sans-serif;fill:#ffffff;stroke:#ffffff"
-                 id="tspan1">CMOS
+                 id="tspan11">CMOS
 </tspan></tspan><tspan
                x="115.67383"
                y="263.92831"
-               id="tspan4"><tspan
+               id="tspan14"><tspan
                  style="-inkscape-font-specification:sans-serif;fill:#ffffff;stroke:#ffffff"
-                 id="tspan3">Camera</tspan></tspan></text></g></g><g
+                 id="tspan13">Camera</tspan></tspan></text></g></g><g
          id="g21-0"
          inkscape:label="Camera"
          transform="translate(-24.94167,-26.657689)"><g
@@ -677,15 +677,15 @@
              style="font-size:21.3333px;white-space:pre;shape-inside:url(#rect10-2);display:inline;fill:#333333;fill-opacity:1;stroke:#333333;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"><tspan
                x="115.67383"
                y="237.26169"
-               id="tspan6"><tspan
+               id="tspan16"><tspan
                  style="-inkscape-font-specification:sans-serif;fill:#ffffff;stroke:#ffffff"
-                 id="tspan5">CMOS
+                 id="tspan15">CMOS
 </tspan></tspan><tspan
                x="115.67383"
                y="263.92831"
-               id="tspan9"><tspan
+               id="tspan19"><tspan
                  style="-inkscape-font-specification:sans-serif;fill:#ffffff;stroke:#ffffff"
-                 id="tspan7">Camera</tspan></tspan></text></g></g><g
+                 id="tspan18">Camera</tspan></tspan></text></g></g><g
          id="g24"
          inkscape:label="Illuminator"
          transform="translate(-27.223465,-10.320635)"><path
@@ -839,20 +839,20 @@
          y="105.4231"
          transform="translate(-34.389752,-2.6771559)" /><text
          xml:space="preserve"
-         transform="matrix(0.26458333,0,0,0.26458333,-16.674145,-7.2065346)"
+         transform="matrix(0.26458333,0,0,0.26458333,-16.479126,-5.4862171)"
          id="text1"
-         style="font-size:42.6667px;font-family:sans-serif;-inkscape-font-specification:sans-serif;text-align:center;letter-spacing:0px;white-space:pre;shape-inside:url(#rect2);fill:#000000;stroke:#000000;stroke-width:1.51181;stroke-linecap:round;stroke-linejoin:round"><tspan
-           x="362.22295"
-           y="180.88479"
-           id="tspan10">USB
+         style="font-size:37.3333px;font-family:sans-serif;-inkscape-font-specification:sans-serif;text-align:center;letter-spacing:0px;white-space:pre;shape-inside:url(#rect2);fill:#000000;stroke:#000000;stroke-width:1.51181;stroke-linecap:round;stroke-linejoin:round"><tspan
+           x="367.69697"
+           y="176.16599"
+           id="tspan20">USB
 </tspan><tspan
-           x="332.30626"
-           y="234.21817"
-           id="tspan11">Analog
+           x="341.51991"
+           y="222.83261"
+           id="tspan21">Analog
 </tspan><tspan
-           x="331.91043"
-           y="287.55154"
-           id="tspan12">Output</tspan></text><path
+           x="341.17356"
+           y="269.49924"
+           id="tspan22">Output</tspan></text><path
          style="fill:none;fill-opacity:1;stroke:#e40000;stroke-width:3.0622;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
          d="m 154.48825,46.724364 40.31185,0.281822 -7.59196,-5.896434"
          id="path34-8"
