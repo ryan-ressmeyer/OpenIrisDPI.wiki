@@ -30,7 +30,8 @@ A brief note on a few aspects of DPI signals that are important to keep in mind 
 
 *Something I missed? Send me an email or make a pull request to get more background added to the page!*
 
-## REFERNCES
+## REFERENCES
+
 1) Cornsweet, Tom N., and Hewitt D. Crane. "Accurate two-dimensional eye tracker using first and fourth Purkinje images." _JOSA_ 63.8 (1973): 921-928.
 2) Crane, Hewitt D., and Carroll M. Steele. "Generation-V dual-Purkinje-image eyetracker." _Applied optics_ 24.4 (1985): 527-537.
 3) Wu, Ruei-Jr, et al. "High-resolution eye-tracking via digital imaging of Purkinje reflections." _Journal of Vision_ 23.5 (2023): 4-4.
