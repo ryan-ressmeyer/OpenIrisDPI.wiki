@@ -1,6 +1,6 @@
 # Introduction
 
-At this point you should have an assembled camera system for either oblique or paraxial DPI eye tracking. This sections will cover how to install this eye tracker and integrate OpenIris with an external computer. We recommend running OpenIris on a dedicated computer computer, then communicates with an external computer using either ethernet-based UDP or a USB analog output module ([ACCESIO USB-AO16-8E](https://accesio.com/product/usb-ao16-16a/#tab-order_tab)). Either interface allows for low latency (<10ms) monitoring of gaze which enables closed loop control for potentially complex behavioral or psychophysical experiments.
+At this point you should have an assembled camera system for either oblique or paraxial DPI eye tracking. This section will cover how to install this eye tracker and integrate OpenIris with an external computer. We recommend running OpenIris on a dedicated computer computer that communicates with an external computer using either ethernet-based UDP or a USB analog output module ([ACCESIO USB-AO16-8E](https://accesio.com/product/usb-ao16-16a/#tab-order_tab)). Either interface allows for low latency (<10ms) monitoring of gaze which enables closed loop control for potentially complex behavioral or psychophysical experiments.
 
 After an experiment is complete, data collected by OpenIris can be temporally aligned with experimental data using a shared digital synchronization line for lossless, zero latency data analysis. See [Synchronizing OpenIris Data](Synchronizing-OpenIris-Data) for a tutorial on how to perform this offline synchronization.
 
@@ -10,25 +10,25 @@ After an experiment is complete, data collected by OpenIris can be temporally al
 
 The first task is to install the assembled eye tracker and ensure there is a clear view of the subject's eyes.
 
-The SpinnakerSDK comes with software called SpinView, which makes it easy to visualize the images captured by the camera. The left and right eyes should be centered in the frames of the left and right cameras, respectively. Do not point the cameras across the bridge of the nose. The goal then is to make sure the images captured by the cameras 1) have P4 visible within the pupil and in focus, 2) have the corneal reflection close to or within the pupil, and 3) have no other bright reflections in or near the pupil. Note that it is possible to track the Purkinje reflections through polarizers or lenses. However, care must to be taken to ensure no glints or bright reflections fall within the pupil. Below is an example of the SpinView images from a functional ohDPI system:
+The SpinnakerSDK comes with software called SpinView, that makes it easy to visualize the images captured by the camera. The left and right eyes should be centered in the frames of the left and right cameras, respectively. Do not point the cameras across the bridge of the nose. The goal is to make sure the images captured by the cameras 1) have P4 visible within the pupil and in focus, 2) have the corneal reflection (P1) close to or within the pupil, and 3) have no other bright reflections in or near the pupil. Note that it is possible to track the Purkinje reflections through polarizers or lenses. However, care must to be taken to ensure no glints or bright reflections fall within the pupil. Below is an example of the SpinView images from a functional oDPI system:
 
 <img src="assets/SpinViewohDPI.png" width="80%">
 
-Both high and low magnification oblique systems have been tested with the cameras looking up at a 30 degree angle 18" from the eyes. Other angles and distances may be appropriate for DPI eye tracking as well, so experimentation is encouraged. Moving the cameras closer to the eyes increases magnification, which will reduce the frame-to-frame noise in the system since the Purkinje reflections become larger. Reducing the oblique angle may improve linearity and increase the range of eye orientations for which P4 is visible (i.e. not obscured behind the iris).
+Both high and low magnification oblique systems have been tested with the cameras looking up at a 30 degree angle 18" from the eyes. Other angles and distances may be appropriate for DPI eye tracking as well, so experimentation is encouraged. Moving the cameras closer to the eyes increases magnification, which will reduce the frame-to-frame noise in the system since the Purkinje reflections become larger. Reducing the oblique angle may improve linearity and increase the range of eye positions for which P4 is visible (i.e. not obscured behind the iris).
 
 For the paraxial system, the hot mirror holders will need to be positioned along the rails to center the eyes vertically. The cameras themselves can then be swiveled to adjust the horizontal position of the pupil on the sensors. Finally, the illuminator must be angled such that the direct ray from the flashlight is blocked by the shroud, but the ray bouncing off the hot mirror clearly illuminates the eyes and surrounding area.
 
-At this point you should be able to start OpenIris and track both eyes simultaneously once the tracking parameters have been dialed in. Instructions for how to set the parameters as well as a description of the eye tracking algorithm can be found on the [Algorithm and Parameters](Algorithm-and-Parameters) page. Congratulations, you now have a working dual-Purkinje image eye tracker!
+Now, start OpenIris and dial in the tracking parameters for each eye. Instructions for setting the parameters as well as a description of the eye tracking algorithm can be found on the [Algorithm and Parameters](Algorithm-and-Parameters) page. Congratulations, you now have a working dual-Purkinje image eye tracker!
 
 <img src="assets/OpenIrisSimulation.png" width = "80%">
 
 # Incorporating Openiris Into Gaze-Monitored Experiments
 
-The next task is to establish a connection between the OpenIris and stimulus computers to enable low-latency, gaze-contingent experimental paradigms. This can be achieved using either an ethernet connection or via analog voltage signals.
+The next task is to establish a connection between the OpenIris and stimulus computers to enable low-latency, gaze-contingent experimental paradigms. This can be achieved using either an ethernet connection or analog voltage signals.
 
-To communicate over ethernet, first connect both computers on the same local network. OpenIris exposes port 9003 for UDP communication, and will return a json-formatted string containing the pupil center, pupil diameter, the corneal reflection center, and 4th Purkinje image center upon receiving the command "WAITFORDATA". Take a look at the provided [python example script](https://github.com/ryan-ressmeyer/OpenIrisDPI/blob/master/PythonUDP/openiris_udp_client.py) for implementation details.
+To communicate over ethernet, first connect both computers on the same local network. OpenIris exposes port 9003 for UDP communication and will return a json-formatted string containing the pupil center, pupil diameter, the corneal reflection center, and 4th Purkinje image center upon receiving the command "WAITFORDATA". Take a look at the provided [python example script](https://github.com/ryan-ressmeyer/OpenIrisDPI/blob/master/PythonUDP/openiris_udp_client.py) for implementation details.
 
-To communicate using analog voltage signals, first make sure the USB output module is connected to the computer running OpenIris and powered on. First start OpenIris, then start OpenIrisDAC. It should automatically detect the USB module and assign the analog output channels as follows:
+To communicate using analog voltage signals, first make sure the USB output module is connected to the computer running OpenIris and powered on. First start OpenIris, then start OpenIrisDAC. OpenIrisDAC should automatically detect the USB module and assign the analog output channels as follows:
 
 |Channel|Data|
 |---|---|

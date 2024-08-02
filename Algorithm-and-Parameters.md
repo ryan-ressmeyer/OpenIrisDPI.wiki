@@ -28,21 +28,21 @@ This section is intended to get you started using the dDPI algorithm quickly. It
     * **Ellipse Fitting:** Directly fits an ellipse to the pupil edges.
 * **P1Threshold:** This threshold value is used to binarize the image after masking and downsampling during P1 localization.
 * **P1RoiRadius:** This parameter defines the radius of a circular ROI used for refining the estimated P1 location.
-* **PupilMaskErodeRadius**: This parameter controls the amount of erosion applied to the pupil mask during P4 localization, potentially excluding some pupil pixels which may be incorrectly identified as P4.
+* **PupilMaskErodeRadius**: This parameter controls the number of pixels eroded from the perimeter of the pupil mask during P4 localization. Bright pixels from the iris can often intrude into the pupil mask and be mistaken for P4. Eroding the pupil mask excludes bright pixels that are close to the pupil boarder.
 * **P4RoiRadius:** This parameter defines the radius of a rectangular ROI used for refining the estimated P4 location.
 
 ## Quick Setup
+
 Note: This section assumes you've setup the optics such that P4 is visible in the pupil and that the eye and surrounding area are properly illuminated.
 
 1. Set the `EyeTrackerSystem` to "Spinnaker Dual Camera" and click "Start tracking"
 2. Have the subject fixate a neutral location and press the "Center eyes" button on the GUI to center the area of the camera sensors being used on the pupil.
 3. Adjust the `PupilThreshold` such that the pupil is below the threshold, but P4, the iris, and surrounding area are above it. The pupil should be blue in the GUI.
-4. If necessary, adjust the `Cropping` parameter to remove shadows around the eyes that may bias the rough pupil estimation step.
-5. Adjust the `PupilSearchRadius` such that it is larger than the most dilated you expect the pupil to become, but small enough to exclude any dark patches outside the pupil (like eyelashes or tear line). The pupil search radius can be seen in the GUI as a white circle. Any blue inside the circle is considered to be part of the pupil. If the pupil search circle is not centered on the actual pupil, then you may need to lower the `PupilThreshold`. The center of the pupil search circle is the centroid of all blue pixels.
-6. Adjust the `P1RoiRadius` such that it is 1.5x larger than the extent of P1. You shouldn't need to adjust `P1Threshold`, and 245 is a good rule of thumb. The P1 ROI is displayed as a yellow square by the GUI.
-7. Adjust the `P4RoiRadius` such that it is 1.5x larger than P4. The P4 ROI is displayed as a red square by the GUI.
-8. If the algorithm is misinterpreting pixels on the edge of the pupil border as P4, you can increase the `PupilMaskErodeRadius` to exclude pixels close to the pupil border from the P4 tracking algorithm. `PupilMaskErodeRadius` can be found in the configuration tab File > Configuration > P4 settings.
-9. Click "Start Recording" when you are ready to record data.
+4. Adjust the `PupilSearchRadius` such that it is larger than the most dilated you expect the pupil to become, but small enough to exclude any dark patches outside the pupil (like eyelashes or tear line). The pupil search radius can be seen in the GUI as a white circle. Any blue inside the circle is considered to be part of the pupil. The center of the pupil search circle is the centroid of all blue pixels. If the pupil search circle is not centered on the actual pupil, then you may need to lower the `PupilThreshold` or adjust the `Cropping` parameter to remove dark regions that are below the pupil threshold but not the pupil.
+5. Adjust the `P1RoiRadius` such that it is 1.5x larger than the extent of P1. You shouldn't need to adjust `P1Threshold`, and 245 is a good rule of thumb. The P1 ROI is displayed as a yellow square by the GUI.
+6. Adjust the `P4RoiRadius` such that it is 1.5x larger than P4. The P4 ROI is displayed as a red square by the GUI.
+7. If the algorithm is misinterpreting pixels on the edge of the pupil border as P4, you can increase the `PupilMaskErodeRadius` to exclude pixels close to the pupil border from the P4 tracking algorithm. `PupilMaskErodeRadius` can be found in the configuration tab File > Configuration > P4 settings.
+8. Click "Start Recording" when you are ready to record data.
 
 When you're done, the images displayed by the OpenIris GUI should look similar to the example below. The pupil contour is shown in green, and should outline the edge of the pupil. Note that the example was captured using pDPI, so if you're using an oDPI system the relative position of P1 and P4 will be flipped. Continue reading this section for a detailed description of the algorithm used to track the pupil and Purkinje reflections.
 
@@ -50,14 +50,14 @@ When you're done, the images displayed by the OpenIris GUI should look similar t
 
 # DPI Algorithm In Depth
 
-The dDPI algorithm processes an eye image to find the locations of specific features, namely the pupil center and two corneal reflections (P1 and P4).  These features are then used to estimate gaze direction. Here's a breakdown of the algorithm steps:
+The dDPI algorithm processes an eye image to find the locations of specific features, namely the pupil center, corneal reflection (P1), and reflection from the posterior lens surface (P4).  These features are then used to estimate gaze direction. Here's a breakdown of the algorithm steps:
 
 ## 1. Preprocessing
 
 ### OpenIris Parameters
 
 * **Cropping:** The input image is cropped to a specified rectangular ROI defined by the `Cropping` parameter. This helps focus on the eye region and exclude irrelevant background information.
-* **BlurRadius:** A Gaussian blur is applied to the cropped image using the `BlurRadius` parameter. This helps reduce noise and smoothen the image, making it easier to identify features like the pupil.
+* **BlurRadius:** A Gaussian blur is applied to the cropped image using the `BlurRadius` parameter. This helps reduce noise and smooth the image, making it easier to identify features like the pupil.
 
 ### Algorithm
 
@@ -87,12 +87,12 @@ The dDPI algorithm processes an eye image to find the locations of specific feat
 ### Algorithm
 
   * Mask out all pixels of the thresholded image that are outside of the `PupilSearchRadius`
-  * identify points on the edge of the pupil by first computing the laplacian then taking the convex hull of non-zero points in the resulting image
+  * identify points on the edge of the pupil by first computing the laplacian of the binarized image, then taking the convex hull of all non-zero points in the resulting image
   * Depending on the chosen algorithm (`PupilAlgorithm`), either:
       * **Moments:**
           * Fit an ellipse to edge points by drawing a filled in pupil using the edge points and then downsampling and computing the image moments. This approach has the benefit of being computationally efficient and low-noise when the pupil is cropped.
       * **Ellipse Fitting:**
-          * If there are at least 5 edge points, use OpenCV's `FitEllipse` function to find the pupil ellipse parameters directly. This approach has the benefit of approximating the pupil center location even when the pupil is cropped. However it is non-deterministic in its computational cost (requires an iterative fitting algorithm) and may have noise when parts of the pupil are cropped.
+          * If there are at least 5 edge points, use OpenCV's `FitEllipse` function to find the pupil ellipse parameters directly. This approach has the benefit of approximating the pupil center location even when the pupil is cropped. However it is non-deterministic in its computational cost (requires an iterative fitting algorithm) and may be noisy when parts of the pupil are cropped.
 
 ## 4. Localize the Corneal Reflection (P1)
 
@@ -103,12 +103,12 @@ The dDPI algorithm processes an eye image to find the locations of specific feat
 
 **Algorithm**
 
-1. Create a mask that's an ellipse with the same dimensions and location as the initial pupil search region.
+1. Create an elliptical mask of the same dimensions and location as the initial pupil search region.
 2. Apply the mask to the blurred image to get an image containing only the area around the pupil (where P1 is likely to be located).
 3. Downsample the masked image using the `DsFactor` parameter.
 4. Apply the `P1Threshold` to create a binary image where bright pixels represent potential P1 locations.
 5. Find the center of mass of the thresholded, downsampled image. This is an estimate of P1's location.
-6. Refine the estimate of P1's center by finding the center of mass of a native-resolution, thresholded (using `P1Threshold` to remove background pixels) region of interest (of half-width `P1RoiRadius`).
+6. Refine the estimate of the P1 center by finding the center of mass of a native-resolution, thresholded (using `P1Threshold` to remove background pixels) region of interest (of half-width `P1RoiRadius`).
 
 ## 5. Localize the 4th Purkinje Reflection (P4)
 
@@ -120,8 +120,9 @@ The dDPI algorithm processes an eye image to find the locations of specific feat
 **Algorithm**
 
 1. Block out P1 by setting all pixels in `P1RoiRadius` from the computed P1 location to 0.
-2. Set all pixels outside of the pupil to 0 using a mask created using the pupil edge points found in step 2. Optionally erode this mask by a specified radius (`PupilMaskErodeRadius`) to exclude some iris pixels which may be mistakenly included in the pupil.
+2. Create a mask of the pupil. The border of this mask is defined by the pupil edge points found during the `Find Approximate Pupil Center` step. Optionally erode the mask by a specified radius (`PupilMaskErodeRadius`) to exclude bright pixels which may be mistakenly included in the pupil.
+3. Apply the eroded pupil mask to the image to set all pixels outside of the pupil to 0.
 4. Find the maximum intensity pixel in the masked image. This is an estimate of P4's location.
-5. Refine the estimate of P1's center by finding the center of mass of a native-resolution, thresholded (using `PupilThreshold` to remove background pixels) region of interest (of half-width `P4RoiRadius`).
+5. Refine the estimate of the P4 center by finding the center of mass of a native-resolution, thresholded (using `PupilThreshold` to remove background pixels) region of interest (of half-width `P4RoiRadius`).
 
 **Note:** Unlike P1, P4 must be located within the pupil, so the pupil mask is used during P4 localization. Localizing P4 is the most brittle step of this algorithm. If any pixel is brighter than P4 in the mask then that pixel will be mistaken for P4. This is commonly occurs when the `P1RoiRadius` is too small and bright pixels peek out around the edges of the mask, pixels from the iris are mistakenly included in the pupil mask because `PupilMaskErodeRadius` is too low, or there are other specular reflections on from the eye.

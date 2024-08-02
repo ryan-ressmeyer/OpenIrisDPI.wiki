@@ -14,7 +14,7 @@ For information on how to build each of the systems, see:
 * Oblique High Magnification DPI (ohDPI): [ohDPI Assembly Introduction](ohDPI-Assembly-Introduction)
 * Paraxial DPI (pDPI): [pDPI Assembly Introduction](pDPI-Assembly-Introduction)
 
-If your existing experimental setup uses an analog eye tracking signal, you should purchase an [ACCESIO USB-AO16-8E](https://accesio.com/product/usb-ao16-16a/?attribute_pa_outputs=8&attribute_pa_res=16&attribute_pa_inputs=0) analog output module. We provide software named OpenIrisDAC which can output the left and right eyes' orientation and pupil diameter as analog voltage signals using this module. Otherwise, it is easy to communicate with OpenIris over an ethernet connection.
+If your existing experimental setup uses an analog eye tracking signal, you should purchase an [ACCESIO USB-AO16-8E](https://accesio.com/product/usb-ao16-16a/?attribute_pa_outputs=8&attribute_pa_res=16&attribute_pa_inputs=0) analog output module. We provide software named OpenIrisDAC which can output the left and right eyes' position and pupil diameter as analog voltage signals using this module. Otherwise, it is easy to communicate with OpenIris over an ethernet connection.
 
 Once you've assembled the hardware, follow the instructions on [Installing OpenIris Software](Installing-OpenIris-Software) to install and setup the software on your eye tracking computer. Downloads for installation are hosted in this [Google Drive folder](https://drive.google.com/drive/folders/1_FvEztKJajYbMAfjA-fZi6L3wr1QvoW3?usp=drive_link). After installation, take a look at [Integrating OpenIris System](Integrating-OpenIris-System) for notes on how to integrate the eye tracker and OpenIris system into your experimental setup.
 

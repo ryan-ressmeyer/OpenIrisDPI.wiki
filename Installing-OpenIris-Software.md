@@ -4,16 +4,16 @@ All downloads are hosted in this Google Drive folder: [link](https://drive.googl
 
 ## Installing OpenIrisDPI
 
-1) Download SpinnakerSDK_FULL_3.2.0.57_x64.exe
+1) Download SpinnakerSDK_FULL_3.2.0.57_x64.exe.
 2) Install the SpinnakerSDK 3.2.0.57, using defaults except for selecting "Application Development" and unchecking "I will use GigE Cameras". 
 3) Download OpenIrisDPI.zip from the latest release. Unzip onto the desktop or wherever you'd like to keep the folder.
-4) Go into the "Plugins" folder and unblock each .dll file
-    * Right click a .dll file
-    * Select "Properties"
-    * Click Unblock at the bottom
-    * Click apply
+4) Go into the "Plugins" folder and unblock each .dll file.
+    * Right click a .dll file.
+    * Select "Properties".
+    * Click Unblock at the bottom.
+    * Click apply.
     * TIP: This can also be done faster by sorting by file type, selecting a .dll, pressing alt+enter, then "k", then finally "a".
-5) Download SampleVideos.zip, and move the .avi files into the OpenIrisDPI folder (which contains the OpenIris.exe file).
+5) Download SampleVideos.zip and move the .avi files into the OpenIrisDPI folder (which contains the OpenIris.exe file).
 6) (Optional) Make a shortcut to the OpenIris.exe file in the folder and put it on the desktop.
 
 OpenIris with the OpenIrisDPI plugin is now installed! To test that everything is working properly, run the OpenIris.exe program, make sure "Simulation" is selected for the Eye Tracking System, and press the "Start Tracking" button. You should be greeted by the OpenIris GUI showing a sample video of a macaque fixating recorded using the pDPI hardware configuration.
@@ -27,8 +27,8 @@ OpenIrisDAC is a python interface used to capture samples from OpenIris and expo
 
 To install OpenIrisDAC, follow these instructions:
 
-1) Download and install "USB-AO16-16A Install.exe" to get the drivers for the ACCES USB-AO16-8E
-2) Download OpenIrisDAC.zip from the latest release and unzip it onto the desktop or wherever you like
+1) Download and install "USB-AO16-16A Install.exe" to get the drivers for the ACCES USB-AO16-8E.
+2) Download OpenIrisDAC.zip from the latest release and unzip it onto the desktop or wherever you like.
 3) (Optional) Make a shortcut to OpenIrisDAC.exe and put it on the desktop.
 
 When you open OpenIrisDAC, you should see the following GUI. OpenIrisDAC automatically detects any ACCES IO boards and assigns left eye gaze, right eye gaze, and pupil radius to its analog output channels automatically. You can manually adjust the algorithm (DPI vs. Pupil-Corneal Reflection), bias, gain, and rotation for each eye independently. The bias and gain of the pupil signal can be manually adjusted as well.
