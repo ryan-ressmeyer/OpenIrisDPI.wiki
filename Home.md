@@ -24,8 +24,6 @@ We also provide a guide for precise offline synchronization of data produced by 
 
 Finally, check out the debugging tips on the [FAQ](FAQ) page.
 
-To contact the maintainer, email [ryanress@uw.edu](ryanress@uw.edu).
-
 If you find issues with the documentation or software or figure out ways to improve the system please let us know so that we can integrate your feedback into the repository (well-documented pull requests welcome)!
 
 The OpenIrisDPI has been used by:
@@ -37,3 +35,5 @@ The OpenIrisDPI has been used by:
 * Huk Lab (UCLA)
 
 If you setup the system yourself, please let us know to be added to the list!
+
+This wiki was written by Ryan Ressmeyer. You can reach me by email at [ryanress@uw.edu](ryanress@uw.edu).
