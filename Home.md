@@ -18,7 +18,7 @@ If your existing experimental setup uses an analog eye tracking signal, you shou
 
 Once you've assembled the hardware, follow the instructions on [Installing OpenIris Software](Installing-OpenIris-Software) to install and setup the software on your eye tracking computer. Downloads for installation are hosted in this [Google Drive folder](https://drive.google.com/drive/folders/1_FvEztKJajYbMAfjA-fZi6L3wr1QvoW3?usp=drive_link). After installation, take a look at [Integrating OpenIris System](Integrating-OpenIris-System) for notes on how to integrate the eye tracker and OpenIris system into your experimental setup.
 
-Finally, to gain an understanding of how the DPI algorithm works, which will help you to set parameters during experiments, check out [Algorithm and Parameters](Algorithm-and-Parameters). After that you should be ready to collect dDPI data for your experiments! 
+Finally, to gain an understanding of how the DPI algorithm works, which will help you to set parameters during experiments, check out [Algorithm and Parameters](Algorithm-and-Parameters). After that you should be ready to collect dDPI data for your experiments!
 
 We also provide a guide for precise offline synchronization of data produced by OpenIris (see [Synchronizing OpenIris Data](Synchronizing-OpenIris-Data)), and a Jupyter Notebook which walks through a few common analyses including synchronization, calibration, saccade detection, and noise estimation. [You can find the notebook here](https://drive.google.com/file/d/129-Uc7kWyuYvQJ6NkhJwqvTwVW9s2U0k/view?usp=drive_link).
 

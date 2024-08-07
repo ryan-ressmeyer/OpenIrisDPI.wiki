@@ -24,9 +24,9 @@
 
 	i) Cut the plastic long-pass filter into 2 15 x 15 mm squares using the cutting guide as you first score, then snap the plastic filter.
 
-    <img src="assets/camera-2.jpg" width="33%">
-    <img src="assets/camera-3.jpg" width="33%">
-    <img src="assets/camera-4.jpg" width="33%">
+    <img src="assets/camera-2.jpg" width="30%">
+    <img src="assets/camera-3.jpg" width="30%">
+    <img src="assets/camera-4.jpg" width="30%">
 
 	ii) Using a small Philips head screwdriver, remove the front cover from a FLIR camera making sure not to lose the screws. Be careful to avoid getting dust particles on the exposed sensor.
 
