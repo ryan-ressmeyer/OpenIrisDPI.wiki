@@ -21,7 +21,7 @@
 ### Tools:
 1) Allen Wrenches
 
-<img src="assets/frame-1.jpg" width="%60">
+<img src="assets/frame-1.jpg" width="60%">
 
 ### Instructions:
 1) Assemble the mirror holders
@@ -30,21 +30,21 @@
 	3) Use 2 M4x10 machine screws to secure the mirror holder in place
 	4) Pre-place 3 8020 screws and T-slotted nuts in the holes on the 3d print. At this point the mirror holder is complete and should look like these reference photos:
 
-    <img src="assets/frame-2.jpg" width="%40">
-    <img src="assets/frame-3.jpg" width="%40">
+    <img src="assets/frame-2.jpg" width="40%">
+    <img src="assets/frame-3.jpg" width="40%">
 
 	6) Repeat with the other mirror holder, and slide both onto the 16" vertical struts
 
-    <img src="assets/frame-4.jpg" width="%40">
+    <img src="assets/frame-4.jpg" width="40%">
 
 2) Attach the Tee flat plate camera holders to the vertical struts
 	1) Slide screw sleeves onto 4 8020 1/4" screws
 
-    <img src="assets/frame-5.jpg" width="%40">
+    <img src="assets/frame-5.jpg" width="40%">
 
 	2) Use the 1/4" screws with sleeves to attach the Tee plate camera holder to the face of the vertical struts which has the long vertical slot in the 3D printed mirror holder. The long side of the Tee plate should face in the same direction as the Thorlabs mirror holder. The top edge of the Tee plate camera holder should be 5 1/2" from the end of the vertical strut. See image as reference:
 
-    <img src="assets/frame-6.jpg" width="%40">
+    <img src="assets/frame-6.jpg" width="40%">
 
 3) Assemble the top cross strut
 	1) Using the 5 hole L plates, attach the both mounting struts to one of the cross struts such that both mounting struts protrude from the same face of the cross strut. The long side of the L brackets should be oriented towards the middle of the cross strut, and the outside edge of the mounting struts should be ~1/4" from the end of the cross strut. This spacing can be adjusted to allow the frame to easily slide onto the linear bearings on top of the primate chair.
@@ -52,16 +52,16 @@
 	3) Attach two 4 hole L brackets flush to the outside faces of the cross strut on the opposite face from the 5 hole L plates. These will later be used to mount to the vertical struts.
 	4) Here is what the finished strut should look like:
 
-    <img src="assets/frame-7.jpg" width="%40">
-    <img src="assets/frame-8.jpg" width="%40">
+    <img src="assets/frame-7.jpg" width="40%">
+    <img src="assets/frame-8.jpg" width="40%">
 
 4) Final assembly
 	1) Connect the two vertical struts using the cross strut you just assembled. The L brackets should face the top edge of the vertical struts and the mounting struts should protrude in the same direction as the camera mounting plate. The top of the L brackets should be ~1" from the end of the vertical struts, although this distance can vary depending on your primate chair. 
 	2) Attach the second, non-assembled cross strut using a pair of 2 hole L brackets. The L bracket should face towards the top cross strut and the bottom of the strut should be flush with the end of the vertical struts. 
 	3) The frame is now complete!
 
-    <img src="assets/frame-9.jpg" width="%40">
-    <img src="assets/frame-10.jpg" width="%40">
+    <img src="assets/frame-9.jpg" width="40%">
+    <img src="assets/frame-10.jpg" width="40%">
 
 ### Next page: [Final Eye Tracker Assembly](pDPI-Final-Eye-Tracker-Assembly)
 ### Previous page: [Assembling the Illuminator](pDPI-Assembling-the-Illuminator)

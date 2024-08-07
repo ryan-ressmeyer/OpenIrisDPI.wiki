@@ -16,26 +16,26 @@
 ### Tools:
 1) Allen wrench
 
-<img src="assets/olDPI-assembly-1.jpg" width="%60">
+<img src="assets/olDPI-assembly-1.jpg" width="60%">
 
 ### Instructions:
 
 1) Attach camera assembly to the 4 hole tee plates on the frame using the 5/8" screw, washer, and lock washer. During use, the lock washers allow the cameras to be swiveled to center the eyes and then tightened down to reduce unwanted motion.
 
-<img src="assets/olDPI-assembly-2.jpg" width="%60">
+<img src="assets/olDPI-assembly-2.jpg" width="60%">
 
 2) Assemble the illuminator mount by screwing the two roll in nuts to the bottom of the swivel mount. Attach the SmallRig clamp to the top of the swivel mount.
 
-<img src="assets/olDPI-assembly-3.jpg" width="%60">
+<img src="assets/olDPI-assembly-3.jpg" width="60%">
 
 3) Secure the illuminator mount to the top of the two 2" 8020 rails on top of the frame. 
 
-<img src="assets/olDPI-assembly-4.jpg" width="%60">
+<img src="assets/olDPI-assembly-4.jpg" width="60%">
 
 4) Use the clamp to secure the illuminator to the frame. Attach the synchronization cables to the back of the FLIR cameras. The olDPI system is now complete!
 
-<img src="assets/olDPI-assembly-5.jpg" width="%60">
+<img src="assets/olDPI-assembly-5.jpg" width="60%">
 
-<img src="assets/olDPI-complete.jpg" width="%60">
+<img src="assets/olDPI-complete.jpg" width="60%">
 
 ### Previous page: [Assembling the Frame](olDPI-Assembling-the-Frame)
