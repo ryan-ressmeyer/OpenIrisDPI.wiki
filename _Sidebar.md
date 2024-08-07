@@ -1,3 +1,5 @@
+<img src="assets/OpenIrisDPILogo-ghwhite.svg" width="100%">
+
 ## Directory
 
 * [**Home**](Home)
