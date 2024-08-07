@@ -24,6 +24,7 @@
 * [**Installing OpenIris Software**](Installing-OpenIris-Software)
 * [**Integrating OpenIris System**](Integrating-OpenIris-System)
 * [**Algorithm and Parameters**](Algorithm-and-Parameters)
+* [**Synchronizing OpenIris Data**](Synchronizing-OpenIris-Data)
 * [**Tutorial Jupyter Notebook**](https://drive.google.com/file/d/129-Uc7kWyuYvQJ6NkhJwqvTwVW9s2U0k/view?usp=drive_link)
 * [**FAQ**](FAQ)
 
