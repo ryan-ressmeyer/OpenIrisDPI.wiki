@@ -25,21 +25,21 @@
 
 1) Replace the FLIR glass cover with a long-pass filter. This proceedure is optional but highly recommended. Without a long-pass filter we have seen cross-talk between eye traces and projection monitor, so proceed at your own risk. 
 
-	i) Cut the plastic long-pass filter into 2 15 x 15 mm squares using the cutting guide as you first score, then snap the plastic filter.
+	1) Cut the plastic long-pass filter into 2 15 x 15 mm squares using the cutting guide as you first score, then snap the plastic filter.
 
     <img src="assets/camera-2.jpg" width="30%">
     <img src="assets/camera-3.jpg" width="30%">
     <img src="assets/camera-4.jpg" width="30%">
 
-	ii) Using a small Philips head screwdriver, remove the front cover from a FLIR camera making sure not to lose the screws. Be careful to avoid getting dust particles on the exposed sensor.
+	2) Using a small Philips head screwdriver, remove the front cover from a FLIR camera making sure not to lose the screws. Be careful to avoid getting dust particles on the exposed sensor.
 
     <img src="assets/camera-5.jpg" width="40%">
 
-	iii) Pry free the glass cover slip and replace it with the square plastic filter.
+	3) Pry free the glass cover slip and replace it with the square plastic filter.
 
     <img src="assets/camera-6.jpg" width="40%">
 
-	iv) Reattach the front cover using the screws saved from step ii.
+	4) Reattach the front cover using the screws saved from step ii.
 
     <img src="assets/camera-7.jpg" width="40%">
 
