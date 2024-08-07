@@ -33,20 +33,20 @@ The wires should be connected together like this:
 
 1) Wire strippers
 
-<img src="assets/sync-1.jpg" width="600">
+<img src="assets/sync-1.jpg" width="%60">
 
 ## Instructions
 
 1) Cut the GPIO wires down to 8" in total length. Remove the outer shielding to reveal 1.5" of the thin colored cables inside. Finally, strip ~1/4" off of the end of each of the colored wires.
 
-<img src="assets/sync-2.jpg" width="400">
+<img src="assets/sync-2.jpg" width="%40">
 
 2) Connect all of the **Red** wires together using a 2 wire connector. 
 3) Connect all of the **White** and **Green** wires together using a 5 wire connector. There will be one unused wire port because there are no 4 wire connectors included in the recommended kit.
 4) Connect all of the **Blue**  and  **Brown** wires together using a 5 wire connector. The spare wire port on this connector should be used for the ground of the digital input line. 
 5) Finally, connect all of the **Black** wires together using a 3 wire connector. The spare wire port on this connector should be used for the signal wire of the digital input line.
 
-<img src="assets/sync-3.jpg" width="400">
+<img src="assets/sync-3.jpg" width="%40">
 
 ### Next page: [Assembling the Illuminator](ohDPI-Assembling-the-Illuminator)
 ### Previous page: [Assembling the FLIR Cameras](ohDPI-Assembling-the-Cameras)

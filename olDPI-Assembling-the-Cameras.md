@@ -16,7 +16,7 @@
 2) Box cutter or other knife
 3) (Optional) 3D printed cutting guide ([.stl link](https://drive.google.com/file/d/1NNOL8Zo-sgYM6DBsF2TtwvrNiNL0qylB/view?usp=drive_link))
 
-<img src="assets/camera-1.jpg" width="600">
+<img src="assets/camera-1.jpg" width="%60">
 
 ## Instructions
 
@@ -24,29 +24,29 @@
 
 	i) Cut the plastic long-pass filter into 2 15 x 15 mm squares using the cutting guide as you first score, then snap the plastic filter.
 
-    <img src="assets/camera-2.jpg" width="400">
-    <img src="assets/camera-3.jpg" width="400">
-    <img src="assets/camera-4.jpg" width="400">
+    <img src="assets/camera-2.jpg" width="%33">
+    <img src="assets/camera-3.jpg" width="%33">
+    <img src="assets/camera-4.jpg" width="%33">
 
 	ii) Using a small Philips head screwdriver, remove the front cover from a FLIR camera making sure not to lose the screws. Be careful to avoid getting dust particles on the exposed sensor.
 
-    <img src="assets/camera-5.jpg" width="400">
+    <img src="assets/camera-5.jpg" width="%40">
 
 	iii) Pry free the glass cover slip and replace it with the square plastic filter.
 
-    <img src="assets/camera-6.jpg" width="400">
+    <img src="assets/camera-6.jpg" width="%40">
 
 	iv) Reattach the front cover using the screws saved from step ii.
 
-    <img src="assets/camera-7.jpg" width="400">
+    <img src="assets/camera-7.jpg" width="%40">
 
 2) Attach the FLIR Tripod Adapter to the bottom of the camera using the provided screws.
 
-<img src="assets/ohDPI-camera-2.jpg" width="400">
+<img src="assets/ohDPI-camera-2.jpg" width="%40">
 
 3) Screw on 2 extension tubes and a 50mm lens to the front of the camera
 
-<img src="assets/olDPI-camera.jpg" width="400">
+<img src="assets/olDPI-camera.jpg" width="%40">
 
 4) Repeat these steps for the other camera
 
