@@ -25,10 +25,10 @@
 * [**Integrating OpenIris System**](Integrating-OpenIris-System)
 * [**Algorithm and Parameters**](Algorithm-and-Parameters)
 * [**Synchronizing OpenIris Data**](Synchronizing-OpenIris-Data)
-* [**Tutorial Jupyter Notebook**](https://drive.google.com/file/d/129-Uc7kWyuYvQJ6NkhJwqvTwVW9s2U0k/view?usp=drive_link)
 * [**FAQ**](FAQ)
 
 ## Links
 
+* [Tutorial Jupyter Notebook](https://drive.google.com/file/d/129-Uc7kWyuYvQJ6NkhJwqvTwVW9s2U0k/view?usp=drive_link)
 * [Google Drive folder](https://drive.google.com/drive/folders/1_FvEztKJajYbMAfjA-fZi6L3wr1QvoW3?usp=drive_link)
 * [OpenIris](https://github.com/ocular-motor-lab/OpenIris)
