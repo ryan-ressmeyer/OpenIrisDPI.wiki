@@ -7,8 +7,35 @@
    viewBox="0 0 230 80"
    version="1.1"
    id="svg1"
+   sodipodi:docname="OpenIrisDPILogo-ghwhite.svg"
+   inkscape:version="1.3.2 (091e20e, 2023-11-25)"
+   inkscape:export-filename="OpenIrisDPILogo-ghwhite-e.svg"
+   inkscape:export-xdpi="96"
+   inkscape:export-ydpi="96"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns="http://www.w3.org/2000/svg"
    xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#999999"
+     borderopacity="1"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="0.62270623"
+     inkscape:cx="325.99642"
+     inkscape:cy="468.11801"
+     inkscape:window-width="1920"
+     inkscape:window-height="941"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1"
+     showgrid="false" />
   <defs
      id="defs1">
     <rect
@@ -19,9 +46,12 @@
        id="rect1" />
   </defs>
   <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
      id="layer1">
     <g
        id="g5"
+       inkscape:label="Logo"
        transform="translate(1.4642674,-0.86222374)">
       <text
          xml:space="preserve"
@@ -30,11 +60,12 @@
          style="font-size:120px;font-family:sans-serif;-inkscape-font-specification:sans-serif;text-align:center;letter-spacing:0px;white-space:pre;shape-inside:url(#rect1);display:inline;fill:#e6edf3;fill-opacity:1;stroke:#e6edf3;stroke-width:2.64567;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"><tspan
            x="261.07227"
            y="313.60156"
-           id="tspan4"><tspan
-             style="font-family:Navilu;-inkscape-font-specification:Navilu"
+           id="tspan2"><tspan
+             style="font-family:'DejaVu Sans';-inkscape-font-specification:'DejaVu Sans'"
              id="tspan1">penIrisDPI</tspan></tspan></text>
       <g
          id="g3"
+         inkscape:label="O"
          transform="translate(-32.159067,-118.28449)">
         <ellipse
            style="fill:none;fill-opacity:1;stroke:#e6edf3;stroke-width:4.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
@@ -44,10 +75,22 @@
            rx="18.5"
            ry="19" />
         <path
+           sodipodi:type="star"
            style="fill:none;fill-opacity:1;stroke:#e6edf3;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
            id="path2"
+           inkscape:flatsided="false"
+           sodipodi:sides="9"
+           sodipodi:cx="58.887123"
+           sodipodi:cy="145.33005"
+           sodipodi:r1="8.1977425"
+           sodipodi:r2="6.4516234"
+           sodipodi:arg1="0.46079852"
+           sodipodi:arg2="0.80986437"
+           inkscape:rounded="0"
+           inkscape:randomized="0"
            d="m 66.229822,148.97528 -2.893681,1.02699 -1.167297,2.83999 -2.876824,-1.07331 -2.719708,1.42523 -1.513868,-2.67138 -2.999538,-0.65641 0.557443,-3.01949 -1.87585,-2.4309 2.36792,-1.95475 0.125568,-3.06796 3.070422,0.0246 2.068232,-2.26947 2.336238,1.9925 3.043148,-0.40908 0.508903,3.02805 2.59414,1.64272 -1.556553,2.64675 z"
-           transform="matrix(0.8189264,0,0,0.8189264,23.216177,46.484839)" />
+           transform="matrix(0.8189264,0,0,0.8189264,23.216177,46.484839)"
+           inkscape:transform-center-y="-2.0567196e-06" />
         <circle
            style="fill:none;fill-opacity:1;stroke:#e6edf3;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
            id="path3"
