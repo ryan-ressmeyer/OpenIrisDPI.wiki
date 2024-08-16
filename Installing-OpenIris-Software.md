@@ -1,6 +1,8 @@
-# Installation Instructions
+**All downloads are hosted in this Google Drive folder: [link]**(https://drive.google.com/drive/folders/1_FvEztKJajYbMAfjA-fZi6L3wr1QvoW3?usp=drive_link).
 
-All downloads are hosted in this Google Drive folder: [link](https://drive.google.com/drive/folders/1_FvEztKJajYbMAfjA-fZi6L3wr1QvoW3?usp=drive_link).
+## Hardware Requirements
+
+We have found that OpenIris running the OpenIrisDPI plugin can stably process images at a sampling rate of 500 Hz when running on a Windows 10 or 11 computer with an i9-12900K 12th generation Intel CPU and 16GB of DDR4 RAM memory (3600MHz). CPUs with more cores and higher clock speeds or RAM with higher speeds (DDR5) may further improve performance. A minimum of 512 GB of solid state drive storage is recommended to save video data from recording sessions if needed. Additionally, 2 USB 3.1 Gen ports are required to interface with the FLIR cameras. Most motherboards typically meet this specification.
 
 ## Installing OpenIrisDPI
 
@@ -17,7 +19,6 @@ All downloads are hosted in this Google Drive folder: [link](https://drive.googl
 6) (Optional) Make a shortcut to the OpenIris.exe file in the folder and put it on the desktop.
 
 OpenIris with the OpenIrisDPI plugin is now installed! To test that everything is working properly, run the OpenIris.exe program, make sure "Simulation" is selected for the Eye Tracking System, and press the "Start Tracking" button. You should be greeted by the OpenIris GUI showing a sample video of a macaque fixating recorded using the pDPI hardware configuration.
-
 
 <img src="assets/OpenIrisSimulation.png" width="100%">
 

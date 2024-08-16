@@ -18,7 +18,7 @@ We recommend reviewing the assembly instructions before placing orders in case y
 
 |Quantity|Description|Link|Usage|
 |---|---|---|---|
-|1|Windows Computer with 12th gen i9 CPU and ddr5 ram|TODO: include specific computer parts|Runs eye-tracking software|
+|1|Windows computer with Intel i9-12900K (or other modern CPU), >= 16Gb DDR4/5 memory, and hard drive. Purchase a cpu with integrated graphics to avoid needed a dedicated graphics card. Motherboard must have at least 2 USB 3.1 ports.|TODO: include specific computer parts|Runs eye-tracking software|
 |1|ACCES USB-AO16-8E 8 Channel Analog Output|[link](https://accesio.com/product/usb-ao16-16a/?attribute_pa_outputs=8&attribute_pa_res=16&attribute_pa_inputs=0)|Interfaces with experimental rigs|
 |1|3D Prints|[link](https://drive.google.com/drive/folders/12Q9yt9V07V7cexgMeP2D33EJ1jCRZ160?usp=drive_link)|Various|
 |2|16" Length 1"x1" 8020 Rail|[link](https://8020.net/1010.html)|Frame - vertical struts|
