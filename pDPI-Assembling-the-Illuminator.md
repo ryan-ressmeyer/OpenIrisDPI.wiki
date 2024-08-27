@@ -10,16 +10,16 @@
 |1|1/4" Lock Washer|
 |2|M4x12mm Screws|
 |1|M4x10mm Screw|
-|3|M4 Washer |
+|3|M4 Washer|
 |1|940nm IR Flashlight|
-|1|Female Barrel Jack |
+|1|Female Barrel Jack|
 |1|3D Printed Flashlight Holder|
-|1|3D Printed Flashlight Aperture and Shroud|
+|1|3D Printed Shroud|
 |1|3D Printed Illuminator 8020 Mount|
 
 ### Tools:
 1) Allen wrenches
-2) Soldering Iron
+2) Soldering iron
 3) Solder
 5) Dremel or Drill
 6) 1/8" drill bit
@@ -46,7 +46,7 @@ Not pictured: solder, safety glasses, wire stripper
 
     <img src="assets/illuminator-5.jpg" width="40%">
 
-	4) Reassemble the flashlight by inserting the battery holder and screwing the battery cap back on the flashlight. If it is too tight you may need to use the drill to cut channels in the battery holder for the wires. Test that the modification worked by plugging the barrel connector into a 5v power supply. You should be able to barely see the LED illuminate, and it should be obvious that the LED is on when viewed through a smartphone camera sensor (which has better IR sensitivity than our eyes).
+	4) Reassemble the flashlight by inserting the battery holder and screwing the battery cap back on the flashlight. If it is too tight you may need to use the drill to cut channels in the battery holder for the wires. Test that the modification worked by plugging the barrel connector into a 5V power supply. You should be able to barely see the LED illuminate, and it should be obvious that the LED is on when viewed through a smartphone camera sensor (which has better IR sensitivity than our eyes).
 
     <img src="assets/illuminator-6.jpg" width="40%">
     <img src="assets/illuminator-7.jpg" width="40%">
@@ -70,7 +70,7 @@ Not pictured: solder, safety glasses, wire stripper
 
     <img src="assets/illuminator-11.jpg" width="40%">
 
-	6) Prepare the illuminator aperture and shroud by placing an M4 washer in the recessed hole, then threading an M4x10mm screw through the side wall. 
+	6) Prepare the 3D printed shroud by placing an M4 washer in the recessed hole, then threading an M4x10mm screw through the side wall. 
 
     <img src="assets/illuminator-12.jpg" width="40%">
 

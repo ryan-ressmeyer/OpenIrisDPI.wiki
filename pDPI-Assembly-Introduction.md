@@ -2,7 +2,7 @@
 
 # Assembly Introduction
 
-Below this section is a list of all the parts needed to build the OpenIrisDPI Paraxial DPI (pDPI) system. After acquiring the requisite parts and tools, follow the instructions on the following wiki pages in order to build the eye tracker and mount it to a Christ Primate Chair:
+Below this section is a list of all the parts needed to build the OpenIrisDPI Paraxial DPI (pDPI) system. After acquiring the requisite parts and tools, follow the instructions on the following wiki pages in order to build the eye tracker and mount it to a Crist Primate Chair:
 
 1) [Assembling the FLIR Cameras](pDPI-Assembling-the-Cameras)
 2) [Assembling the FLIR Synchronization Cable](pDPI-Assembling-FLIR-Sync-Cable)
@@ -18,7 +18,7 @@ We recommend reviewing the assembly instructions before placing orders in case y
 
 |Quantity|Description|Link|Usage|
 |---|---|---|---|
-|1|Windows computer with Intel i9-12900K (or other modern CPU), >= 16Gb DDR4/5 memory, and hard drive. Purchase a cpu with integrated graphics to avoid needed a dedicated graphics card. Motherboard must have at least 2 USB 3.1 ports.|TODO: include specific computer parts|Runs eye-tracking software|
+|1|Windows computer with Intel i9-12900K (or other modern CPU), >= 16Gb DDR4/5 memory, and hard drive. Purchase a cpu with integrated graphics to avoid the need for a dedicated graphics card. Motherboard must have at least 2 USB 3.1 ports.||Runs eye-tracking software|
 |1|ACCES USB-AO16-8E 8 Channel Analog Output|[link](https://accesio.com/product/usb-ao16-16a/?attribute_pa_outputs=8&attribute_pa_res=16&attribute_pa_inputs=0)|Interfaces with experimental rigs|
 |1|3D Prints|[link](https://drive.google.com/drive/folders/12Q9yt9V07V7cexgMeP2D33EJ1jCRZ160?usp=drive_link)|Various|
 |2|16" Length 1"x1" 8020 Rail|[link](https://8020.net/1010.html)|Frame - vertical struts|
@@ -34,7 +34,7 @@ We recommend reviewing the assembly instructions before placing orders in case y
 |2|8020 Screws & T Nuts (25 pcs)|[link](https://a.co/d/20nil2f)|Frame assembly|
 |1|Longpass Filters|[link](https://www.edmundoptics.com/p/2quot-x-2quot-optical-cast-plastic-ir-longpass-filter/5422/)|Eliminates image noise from visible light|
 |2|Hot Mirrors|[link](https://www.edmundoptics.com/p/1016-x-127mm-45deg-aoi-hot-mirror/5427/)|Splits optical path|
-|2|Thorlabs Mirror Holders|[link](https://www.thorlabs.com/thorproduct.cfm?partnumber=FP02#ad-image-5)|Redcues vibration|
+|2|Thorlabs Mirror Holders|[link](https://www.thorlabs.com/thorproduct.cfm?partnumber=FP02#ad-image-5)|Reduces vibration|
 |2|FLIR Blackfly S USB|[link](https://www.flir.com/products/blackfly-s-usb3/?model=BFS-U3-16S2M-CS&vertical=machine+vision&segment=iis)|Images the eyes|
 |2|FLIR Blackfly Tripod Mount|[link](https://www.flir.com/products/tripod-adapter-for-bfs-30mm-bfly-cmln-cm3-ffmv-fl2-fl3-fmvu/)|Secures camera|
 |2|FLIR Blackfly GPIO Connector|[link](https://www.flir.com/products/hirose-hr10-6-pin-circular-connector/)|Synchronizes camera shutters and exposes digital input|

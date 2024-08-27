@@ -23,7 +23,7 @@
 
 ## Instructions
 
-1) Replace the FLIR glass cover with a long-pass filter. This proceedure is optional but highly recommended. Without a long-pass filter we have seen cross-talk between eye traces and projection monitor, so proceed at your own risk. 
+1) Replace the FLIR glass cover with a long-pass filter. This proceedure is optional but highly recommended. Without a long-pass filter we have seen reflections from a digital stimulus monitor affect the localization of the Purkinje reflections, so proceed at your own risk.
 
 	1) Cut the plastic long-pass filter into 2 15 x 15 mm squares using the cutting guide as you first score, then snap the plastic filter.
 

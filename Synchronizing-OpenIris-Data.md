@@ -1,6 +1,6 @@
 # Synchronizing OpenIris Data
 
-Digital eye trackers inherently report the orientation of the eye with some delay. This end-to-end latency can be broken down into several independent sources including exposure, data transfer, image processing, and inter-computer communication. In this section we will go over why latency can be variable, and how can synchronize OpenIris data with other data streams for zero-latency post-hoc analyses.
+Digital eye trackers inherently report the orientation of the eye with some delay. This end-to-end latency can be broken down into several independent sources including exposure, data transfer, image processing, and inter-computer communication. In this section we will go over why latency can be variable and how to synchronize OpenIris data with other data streams for zero-latency post-hoc analyses.
 
 ## Introduction to Latency
 

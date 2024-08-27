@@ -25,15 +25,15 @@
 
 ### Instructions:
 1) Assemble the mirror holders
-	1) Attach Thorlabs mirror holders to the 3d printed 8020 adapter by holding a nut in the hexagonal groove on the internal face of the 3D print. 
+	1) Attach Thorlabs mirror holders to the Dd printed 8020 adapter by holding a nut in the hexagonal groove on the internal face of the 3D print. 
 	2) Hold the Thorlabs mirror holder over the holes in the 3D printed adapter with the head of the thumb screws pointed towards the hole on the flat face. 
 	3) Use 2 M4x10 machine screws to secure the mirror holder in place
-	4) Pre-place 3 8020 screws and T-slotted nuts in the holes on the 3d print. At this point the mirror holder is complete and should look like these reference photos:
+	4) Pre-place 3 8020 screws and T-slotted nuts in the holes on the 3D print. At this point the mirror holder is complete and should look like these reference photos:
 
     <img src="assets/frame-2.jpg" width="40%">
     <img src="assets/frame-3.jpg" width="40%">
 
-	6) Repeat with the other mirror holder, and slide both onto the 16" vertical struts
+	5) Repeat with the other mirror holder, and slide both onto the 16" vertical struts
 
     <img src="assets/frame-4.jpg" width="40%">
 
@@ -47,7 +47,7 @@
     <img src="assets/frame-6.jpg" width="40%">
 
 3) Assemble the top cross strut
-	1) Using the 5 hole L plates, attach the both mounting struts to one of the cross struts such that both mounting struts protrude from the same face of the cross strut. The long side of the L brackets should be oriented towards the middle of the cross strut, and the outside edge of the mounting struts should be ~1/4" from the end of the cross strut. This spacing can be adjusted to allow the frame to easily slide onto the linear bearings on top of the primate chair.
+	1) Using the 5 hole L plates, attach both mounting struts to one of the cross struts such that both mounting struts protrude from the same face of the cross strut. The long side of the L brackets should be oriented towards the middle of the cross strut, and the outside edge of the mounting struts should be ~1/4" from the end of the cross strut. This spacing can be adjusted to allow the frame to easily slide onto the linear bearings on top of the primate chair (see [Crist Chair Mounting](pDPI-Crist-Chair-Mounting) step 3).
 	2) Using a 4 hole L bracket, attach the illuminator strut to the cross strut face opposite the face from which the mounting struts protrude. The illuminator strut should be offset, with the L bracket oriented towards the center of the cross strut.
 	3) Attach two 4 hole L brackets flush to the outside faces of the cross strut on the opposite face from the 5 hole L plates. These will later be used to mount to the vertical struts.
 	4) Here is what the finished strut should look like:

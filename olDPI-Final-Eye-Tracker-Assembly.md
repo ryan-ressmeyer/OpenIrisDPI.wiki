@@ -3,7 +3,7 @@
 ### Parts:
 |Quantity|Description|
 |---|---|
-|1|Assembled Flir Cameras|
+|1|Assembled FLIR Cameras|
 |1|Assembled FLIR Synchronization Cable|
 |2|1/4"-20 x 5/8" Screws|
 |2|1/4" Lock Washers|

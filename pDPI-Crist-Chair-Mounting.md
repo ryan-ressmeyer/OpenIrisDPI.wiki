@@ -26,7 +26,7 @@
 <img src="assets/crist-3.jpg" width="40%">
 
 3) Fit the Eye tracker to the rails.
-	1) Loosen the 6 screws of the 5 hole L plates on the cross rail to allow the mounting rails to slide horizontally.
+	1) Loosen the 6 screws of the 5 hole L plates on the cross rail (attached during step 3.i of [Assembling the Frame](pDPI-Assembling-the-Frame)) to allow the mounting rails to slide horizontally.
 	2) Adjust the lateral distance between the mounting rails so that the the linear rails on the Crist crossbar can slide on easily.
 	3) Tighten the 6 screws loosened in step 1.
 
