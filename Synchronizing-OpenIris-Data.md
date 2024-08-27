@@ -28,7 +28,7 @@ These two devices sample at different rates (nominally 200 Hz and 100 Hz), and w
 
 A common method to address the first issue is to align the first pulse recorded by both devices. However, given the sampling periods of devices A (~5ms) and B (~10ms), and the uncertainty of the exact arrival time of the pulse between samples, simply aligning the rising edges of the first pulse could misalign the signals by up to 15ms. This method also does not address the sampling rate skew observed between the two devices. So, what should we do?
 
-We can begin by matching all the edges recorded by both devices manually. While we will do this by eye for now, but an automated method will be described later.
+We can begin by matching all the edges recorded by both devices manually. For now we'll do this by eye, but an automated method will be described later.
 
 <img src="figures/sampled_signals_sync.svg" width="60%">
 
@@ -38,7 +38,7 @@ Next, we can plot the pairs of times reported by devices A and B. By fitting a l
 
 <img src="figures/synchronization_fit.svg" width="60%">
 
-This linear fit maps the times on the X axis (recording B) to the times on the Y axis (recording A). The offset term corresponds to the time between starting recording A and recording B. The scale term corresponds to the ratio between reported sample times between the two recordings. The actual offset was exactly 1.05 seconds and clock skew was 1.1 seconds per second, so we're only off by 1.7 ms and .8 ms/s using this method. Using this fit to overlay the two recordings, we see that the synchronizatin pulses align almost perfectly.
+This linear fit maps the times on the X axis (recording B) to the times on the Y axis (recording A). The offset term corresponds to the time between starting recording A and recording B. The scale term corresponds to the ratio between reported sample times between the two recordings. The actual offset was exactly 1.05 seconds and clock skew was 1.1 seconds per second, so we're only off by 1.7 ms and .8 ms/s using this method. Using this fit to overlay the two recordings, we see that the synchronization pulses align almost perfectly.
 
 <img src="figures/synchronized_signals.svg" width="60%">
 
@@ -46,17 +46,17 @@ One important benefit of using a linear regression for synchronizing recordings 
 
 <img src="figures/synchronization_error.svg" width="80%">
 
-That's all there is to synchronizing two simultaneously recorded data streams: linear regression. However, this method will fail if the pulses recorded by one device are improperly matched to the pulses recorded by another. Importantly, if a pulse train is completely regular then there is no way to unambiguously match the pulses recorded by two devices. However, there are many ways to randomly generate pulses such that coincident pulses can be robustly matched. The next section will cover the pulse generation and matching algorithms used in the Horwitz Lab.
+That's all there is to synchronizing two simultaneously recorded data streams: linear regression. However, this method will fail if the pulses recorded by one device are improperly matched to the pulses recorded by another. Notice that if a pulse train is completely regular then there is no way to unambiguously match the pulses recorded by two devices. Luckily, there are many ways to non-uniformly generate pulses such that coincident pulses can be robustly matched. The next section will cover the pulse generation and matching algorithms used in the Horwitz Lab.
 
 ## A Pulse Matching Algorithm
 
 Start by defining the duration of the synchronization pulses, $\Delta t$. I use 1/8th of a second, but a higher rate will result in more timestamps and potentially better alignment. The synchronization signal is then generated using the following algorithm ([Arduino Code](https://drive.google.com/drive/folders/1ez-KxVy88JuVCJKXggxFaPnl7ypR2jOj?usp=drive_link)):
 
 1) Emit a pulse of length $\Delta t$.
-2) Wait $\Delta t * N$ where $N$ is an integer between 1 and 10 inclusive.
+2) Wait $\Delta t * N$ where $N$ is an integer between 1 and 10, inclusive.
 3) Repeat 1 and 2.
 
-This signal has some nice properties which makes it easy and efficient to align edges between two data streams. First, the pulse duration can be used to recover $\Delta t$ even if the sampling rate of your device is unknown. Second, the delay between pulses can be decoded into an integer using the previously determined $\Delta t$. The matching algorithm is then just comparing two arrays of integers, which is much faster than, say, computing the cross-correlogram on the raw data streams.
+This signal has some nice properties which makes it easy and efficient to align edges between two data streams. First, the pulse duration can be used to recover $\Delta t$ even if the sampling rate of your device is unknown. Second, the delay between pulses can be decoded to an integer using the previously determined $\Delta t$. The matching algorithm is then just comparing two arrays of integers, which is much faster than, say, computing the cross-correlogram on the raw data streams.
 
 Below is a step-by-step walk-through of the matching algorithm:
 
