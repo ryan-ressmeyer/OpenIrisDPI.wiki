@@ -28,8 +28,10 @@ This section is intended to get you started using the dDPI algorithm quickly. It
     * **Ellipse Fitting:** Directly fits an ellipse to the pupil edges.
 * **P1Threshold:** This threshold value is used to binarize the image after masking and downsampling during P1 localization.
 * **P1RoiRadius:** This parameter defines the radius of a circular ROI used for refining the estimated P1 location.
+* **P1MinDiameter:** This parameter sets the minimum diameter for P1. If the diamter is below this threshold, P1 is marked as not found by setting the X and Y coordinates to -100. Set to 0 to disable.
 * **PupilMaskErodeRadius**: This parameter controls the number of pixels eroded from the perimeter of the pupil mask during P4 localization. Bright pixels from the iris can often intrude into the pupil mask and be mistaken for P4. Eroding the pupil mask excludes bright pixels that are close to the pupil border.
 * **P4RoiRadius:** This parameter defines the radius of a rectangular ROI used for refining the estimated P4 location.
+* **P4MinDiameter:** This parameter sets the minimum diameter for P4. If the diamter is below this threshold, P4 is marked as not found by setting the X coordinate to -100 and Y coordinate to +100 greater than the image width. Set to 0 to disable.
 
 ## Quick Setup
 
@@ -100,6 +102,7 @@ The dDPI algorithm processes an eye image to find the locations of specific feat
 
 * **P1Threshold:** This threshold value is used to binarize the image after masking and downsampling during P1 localization.
 * **P1RoiRadius:** This parameter defines the half-width of a square ROI used for refining the estimated P1 location.
+* **P1MinDiameter:** The minimum diameter for P1.
 
 **Algorithm**
 
@@ -109,6 +112,7 @@ The dDPI algorithm processes an eye image to find the locations of specific feat
 4. Apply the `P1Threshold` to create a binary image where bright pixels represent potential P1 locations.
 5. Find the center of mass of the thresholded, downsampled image. This is an estimate of P1's location.
 6. Refine the estimate of the P1 center by finding the center of mass of a native-resolution, thresholded (using `P1Threshold` to remove background pixels) region of interest (of half-width `P1RoiRadius`).
+7. If the diamter of the P1 found in the previous step is less than `P1MinDiameter`, set X and Y coordinates to -100 to signal P1 was not found.
 
 ## 5. Localize the 4th Purkinje Reflection (P4)
 
@@ -116,6 +120,7 @@ The dDPI algorithm processes an eye image to find the locations of specific feat
 
 * **PupilMaskErodeRadius:** This parameter controls the number of pixels by which the pupil mask is eroded in order to exclude bright pixels which may be mistaken for P4.
 * **P4RoiRadius:** This parameter defines the radius of a rectangular ROI used for refining the estimated P4 location.
+* **P4MinDiameter:** The minimum diameter for P4.
 
 **Algorithm**
 
@@ -124,5 +129,6 @@ The dDPI algorithm processes an eye image to find the locations of specific feat
 3. Apply the eroded pupil mask to the image to set all pixels outside of the pupil to 0.
 4. Find the maximum intensity pixel in the masked image. This is an estimate of P4's location.
 5. Refine the estimate of the P4 center by finding the center of mass of a native-resolution, thresholded (using `PupilThreshold` to remove background pixels) region of interest (of half-width `P4RoiRadius`).
+7. If the diamter of the P4 found in the previous step is less than `P4MinDiameter`, or P1 was not found during he previous section, set P4's Y coordinates to -100 and X coordinate to +100 greater than the width of the image to signal P4 was not found.
 
 **Note:** Unlike P1, P4 must be located within the pupil, so the pupil mask is used during P4 localization. Localizing P4 is the most brittle step of this algorithm. If any pixel is brighter than P4 in the mask then that pixel will be mistaken for P4. This is commonly occurs when the `P1RoiRadius` is too small and bright pixels peek out around the edges of the mask, pixels from the iris are mistakenly included in the pupil mask because `PupilMaskErodeRadius` is too low, or there are other specular reflections from the eye.
