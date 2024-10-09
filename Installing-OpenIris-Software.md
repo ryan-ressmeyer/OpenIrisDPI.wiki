@@ -15,12 +15,12 @@ We have found that OpenIris running the OpenIrisDPI plugin can stably process im
     * Click Unblock at the bottom.
     * Click apply.
     * TIP: This can also be done faster by sorting by file type, selecting a .dll, pressing alt+enter, then "k", then finally "a".
-5) Download SampleVideos.zip and move the .avi files into the OpenIrisDPI folder (which contains the OpenIris.exe file).
+5) Download SampleVideos-ohDPI.zip and move the .avi files into the OpenIrisDPI folder (which contains the OpenIris.exe file).
 6) (Optional) Make a shortcut to the OpenIris.exe file in the folder and put it on the desktop.
 
-OpenIris with the OpenIrisDPI plugin is now installed! To test that everything is working properly, run the OpenIris.exe program, make sure "Simulation" is selected for the Eye Tracking System, and press the "Start Tracking" button. You should be greeted by the OpenIris GUI showing a sample video of a macaque fixating recorded using the pDPI hardware configuration.
+OpenIris with the OpenIrisDPI plugin is now installed! To test that everything is working properly, run the OpenIris.exe program, make sure "Simulation" is selected for the Eye Tracking System, and press the "Start Tracking" button. You should be greeted by the OpenIris GUI showing a sample video of a macaque fixating recorded using the ohDPI hardware configuration.
 
-<img src="assets/OpenIrisSimulation.png" width="100%">
+<img src="assets/OpenIrisSimulation-ohDPI.png" width="100%">
 
 ## Installing OpenIrisDAC
 

@@ -48,7 +48,7 @@ Note: This section assumes you've setup the optics such that P4 is visible in th
 
 When you're done, the images displayed by the OpenIris GUI should look like the example below. The pupil contour is shown in green, and should follow the edge of the pupil. Note that the example was captured using pDPI, so if you're using an oDPI system the relative position of P1 and P4 will be flipped. Continue reading this section for a detailed description of the algorithm used to track the pupil and Purkinje reflections.
 
-<img src="assets/OpenIrisSimulation.png" width="100%">
+<img src="assets/OpenIrisSimulation-ohDPI.png" width="100%">
 
 # DPI Algorithm In Depth
 

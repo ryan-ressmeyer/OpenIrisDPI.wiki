@@ -20,7 +20,7 @@ For the paraxial system, the hot mirror holders will need to be positioned along
 
 Now, start OpenIris and dial in the tracking parameters for each eye. Instructions for setting the parameters as well as a description of the eye tracking algorithm can be found on the [Algorithm and Parameters](Algorithm-and-Parameters) page. Congratulations, you now have a working dual-Purkinje image eye tracker!
 
-<img src="assets/OpenIrisSimulation.png" width = "80%">
+<img src="assets/OpenIrisSimulation-ohDPI.png" width = "80%">
 
 # Incorporating Openiris Into Gaze-Monitored Experiments
 
