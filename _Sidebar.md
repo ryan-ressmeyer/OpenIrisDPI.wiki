@@ -1,8 +1,8 @@
 
 <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/OpenIrisDPILogo-ghwhite.svg" width="100%">
-    <source media="(prefers-color-scheme: light)" srcset="assets/OpenIrisDPILogo.svg" width="100%">
-    <img alt="OpenIrisDPI Logo" src="assets/OpenIrisDPILogo-ghwhite.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/OpenIrisDPILogo-ghwhite.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/OpenIrisDPILogo.svg">
+    <img alt="OpenIrisDPI Logo" src="assets/OpenIrisDPILogo-ghwhite.svg" width="100%">
 </picture>
 
 ## Directory
