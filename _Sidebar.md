@@ -1,8 +1,8 @@
 
 <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/OpenIrisDPILogo-ghwhite.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/OpenIrisDPILogo.svg">
-    <img alt="OpenIrisDPI Logo" src="assets/OpenIrisDPILogo-ghwhite.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/ryan-ressmeyer/OpenIrisDPI/wiki/assets/OpenIrisDPILogo-ghwhite.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://github.com/ryan-ressmeyer/OpenIrisDPI/wiki/assets/OpenIrisDPILogo.svg">
+    <img alt="OpenIrisDPI Logo" src="https://github.com/ryan-ressmeyer/OpenIrisDPI/wiki/assets/OpenIrisDPILogo-ghwhite.svg" width="100%">
 </picture>
 
 ## Directory
