@@ -22,6 +22,19 @@ OpenIris with the OpenIrisDPI plugin is now installed! To test that everything i
 
 <img src="assets/OpenIrisSimulation-ohDPI.png" width="100%">
 
+## Upgrading FLIR Camera Firmware
+
+A recent firmware version is required for OpenIris to be able to retrieve the level of the digital input line from the FLIR cameras. Legacy firmware versions may result in the digital inputs (Int0 and Int1) being stuck low even if synchronization signals are being sent correctly. BFS-U3-16S2M-CS cameras often ship without this firmware version, so you probably have to install a new version. To do this, complete the folling steps:
+
+1) If using BFS-U3-16S2M-CS cameras, download the 2307.0.177.0 firmware ([download link](assets/BFS-U3-16S2_2307.0.177.0.ez2)). Otherwise contact Teledyne for the most recent firmware version of your camera.
+2) Connect a camera via usb to a computer with both the firmware and SpinView downloaded. Note that SpinView is automatically installed with the SpinnakerSDK.
+3) Open SpinView. You should see a single camera detected in the "Devices" panel.
+4) Right-click on the camera and select "Update Device Firmware".
+<img src="assets/Firmware-menu.png" width="50%">
+5) If the firmware version of the camera out of date (< 2306.0.653.0 for BFS-U3-16S2M-CS cameras), click on “Browse”, then select the downloaded firmware file, then press "Start".
+<img src="assets/Firmware-update.png" width="50%">
+6) Repeat steps 2-5 with the second FLIR camera.
+
 ## Installing OpenIrisDAC
 
 OpenIrisDAC is a Python interface used to capture samples from OpenIris and export them as analog voltage signals using an ACCES USB-AO16-8E 8 Channel Analog Output [link](https://accesio.com/product/usb-ao16-16a/?attribute_pa_outputs=8&attribute_pa_res=16&attribute_pa_inputs=0). Note that this process has a frame to voltage lag of ~10ms, which is longer than some commercial eye trackers, but is sufficient for most online experimental paradigms. Using OpenIris' UDP or TCP interface will reduce this latency ([Python example code](https://github.com/ryan-ressmeyer/OpenIrisDPI/blob/master/PythonUDP/openiris_udp_client.py)). For analysis, it is recommended to synchronize OpenIris data with other experimental data post-hoc. See [Synchronizing OpenIris Data](Synchronizing-OpenIris-Data) for an overview and instructions.
@@ -35,4 +48,3 @@ To install OpenIrisDAC, follow these instructions:
 When you open OpenIrisDAC, you should see the following GUI. OpenIrisDAC automatically detects any ACCES IO boards and assigns left eye gaze, right eye gaze, and pupil radius to its analog output channels automatically. You can manually adjust the algorithm (DPI vs. Pupil-Corneal Reflection), bias, gain, and rotation for each eye independently. The bias and gain of the pupil signal can be manually adjusted as well.
 
 <img src="assets/OpenIrisDAC.png" width="80%">
-

@@ -21,7 +21,7 @@ We recommend reviewing the assembly instructions before placing orders in case y
 |Quantity|Description|Link|Use|
 |-|-|-|-|
 |1|Windows computer with Intel i9-12900K (or other modern CPU), >= 16Gb DDR4/5 memory, and hard drive. Purchase a cpu with integrated graphics to avoid needed a dedicated graphics card. Motherboard must have at least 2 USB 3.1 ports.||Running OpenIris|
-|2|Blackfly S USB|[Link](https://www.flir.com/products/blackfly-s-usb3/?model=BFS-U3-16S2M-CS&vertical=machine+vision&segment=iis)|Camera|
+|2|FLIR BFS-U3-16S2M-CS|[Link](https://www.teledynevisionsolutions.com/products/blackfly-s-usb3/?model=BFS-U3-16S2M-CS&vertical=machine%20vision&segment=iis)|Camera|
 |2|Blackfly GPIO Connector|[Link](https://www.flir.com/products/hirose-hr10-6-pin-circular-connector/)|Camera GPIO|
 |1|Long-pass Filters|[Link](https://www.edmundoptics.com/p/2quot-x-2quot-optical-cast-plastic-ir-longpass-filter/5422/)|Optics|
 |2|50mm lens|[Link](https://a.co/d/fJFcNPd)|Optics|
