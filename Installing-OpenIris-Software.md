@@ -43,7 +43,13 @@ A recent firmware version is required for OpenIris to be able to retrieve the le
     <img src="assets/Firmware-update.png" width="60%">
 </p>
 
-6) Repeat steps 2-5 with the second FLIR camera.
+6) Wait for the firmware update to complete, then check to be sure the device is running the correct firmware version.
+
+<p align="center">
+    <img src="assets/Firmware-version.png" width="60%">
+</p>
+
+7) Repeat steps 2-6 with the second FLIR camera.
 
 ## Installing OpenIrisDAC
 
