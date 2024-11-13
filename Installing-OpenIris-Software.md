@@ -20,7 +20,9 @@ We have found that OpenIris running the OpenIrisDPI plugin can stably process im
 
 OpenIris with the OpenIrisDPI plugin is now installed! To test that everything is working properly, run the OpenIris.exe program, make sure "Simulation" is selected for the Eye Tracking System, and press the "Start Tracking" button. You should be greeted by the OpenIris GUI showing a sample video of a macaque fixating recorded using the ohDPI hardware configuration.
 
-<img src="assets/OpenIrisSimulation-ohDPI.png" width="100%">
+<p align="center">
+    <img src="assets/OpenIrisSimulation-ohDPI.png" width="100%">
+</p>
 
 ## Upgrading FLIR Camera Firmware
 
@@ -30,9 +32,17 @@ A recent firmware version is required for OpenIris to be able to retrieve the le
 2) Connect a camera via usb to a computer with both the firmware and SpinView downloaded. Note that SpinView is automatically installed with the SpinnakerSDK.
 3) Open SpinView. You should see a single camera detected in the "Devices" panel.
 4) Right-click on the camera and select "Update Device Firmware".
-<img src="assets/Firmware-menu.png" width="50%">
+
+<p align="center">
+    <img src="assets/Firmware-menu.png" width="60%">
+</p>
+
 5) If the firmware version of the camera out of date (< 2306.0.653.0 for BFS-U3-16S2M-CS cameras), click on “Browse”, then select the downloaded firmware file, then press "Start".
-<img src="assets/Firmware-update.png" width="50%">
+
+<p align="center">
+    <img src="assets/Firmware-update.png" width="60%">
+</p>
+
 6) Repeat steps 2-5 with the second FLIR camera.
 
 ## Installing OpenIrisDAC
@@ -47,4 +57,6 @@ To install OpenIrisDAC, follow these instructions:
 
 When you open OpenIrisDAC, you should see the following GUI. OpenIrisDAC automatically detects any ACCES IO boards and assigns left eye gaze, right eye gaze, and pupil radius to its analog output channels automatically. You can manually adjust the algorithm (DPI vs. Pupil-Corneal Reflection), bias, gain, and rotation for each eye independently. The bias and gain of the pupil signal can be manually adjusted as well.
 
-<img src="assets/OpenIrisDAC.png" width="80%">
+<p align="center">
+    <img src="assets/OpenIrisDAC.png" width="80%">
+</p>
