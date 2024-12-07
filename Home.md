@@ -28,7 +28,7 @@ If you find issues with the documentation or software or figure out ways to impr
 
 The OpenIrisDPI has been used by:
 
-* Horwitz Lab (University of Washington - Developed)
+* Horwitz Lab (University of Washington - *Developed*)
 * Ocular-Motor Lab (UC Berkeley)
 * Nienborg Lab & Conway Lab (Laboratory of Sensorimotor Research, NEI)
 * Huk Lab (UCLA)
