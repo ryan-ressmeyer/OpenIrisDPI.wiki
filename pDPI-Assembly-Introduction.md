@@ -37,7 +37,7 @@ We recommend reviewing the assembly instructions before placing orders in case y
 |2|Thorlabs Mirror Holders|[link](https://www.thorlabs.com/thorproduct.cfm?partnumber=FP02#ad-image-5)|Reduces vibration|
 |2|FLIR BFS-U3-16S2M-CS|[Link](https://www.teledynevisionsolutions.com/products/blackfly-s-usb3/?model=BFS-U3-16S2M-CS&vertical=machine%20vision&segment=iis)|Images the eyes|
 |2|FLIR Blackfly Tripod Mount|[link](https://www.flir.com/products/tripod-adapter-for-bfs-30mm-bfly-cmln-cm3-ffmv-fl2-fl3-fmvu/)|Secures camera|
-|2|FLIR Blackfly GPIO Connector|[link](https://www.flir.com/products/hirose-hr10-6-pin-circular-connector/)|Synchronizes camera shutters and exposes digital input|
+|2|FLIR Blackfly GPIO Connector|[link](https://www.teledynevisionsolutions.com/products/hirose-hr10-6-pin-circular-connector/?model=ACC-01-3009&vertical=machine%20vision&segment=iis)|Synchronizes camera shutters and exposes digital input|
 |1|Levered Wire Connector Kit|[link](https://a.co/d/00c3WVFj)|FLIR synchronization cable connections|
 |2|8-50mm Lens C Mount|[link](https://a.co/d/fQB3ITj)|Forms image on camera sensor|
 |2|Extension Tubes (4pc)|[link](https://a.co/d/fj7VnwL)|Reduces lens' working distance|
