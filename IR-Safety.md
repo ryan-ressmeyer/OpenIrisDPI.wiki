@@ -38,15 +38,11 @@ This result is well below the 100 W/m² limit. However, since our illuminator ha
 
 For a broadband source, the power measured by the sensor is the integral of the illuminator's spectral irradiance, $E(\lambda)$, weighted by the sensor's wavelength-dependent responsivity, $S(\lambda)$. The sensor's responsivity is calibrated to provide accurate power measurements at 940 nm, but varies across the near-infrared spectrum, as seen below.
 
-<div style="text-align: center;">
-    <img src="assets/sensor_responsivity.jpg" width="70%">
-</div>
+<img src="assets/sensor_responsivity.jpg" width="100%">
 
 We can model the illuminator's spectral irradiance as $E(\lambda) = I \cdot E_{\text{rel}}(\lambda)$, where $E_{\text{rel}}(\lambda)$ is the normalized spectrum provided by Thorlabs and _I_ is the scaling factor we need to find. 
 
-<div style="text-align: center;">
-    <img src="assets/M940L3_Relative_Spectral_Intensity.png" width="33%">
-</div>
+<img src="assets/M940L3_Relative_Spectral_Intensity.png" width="50%">
 
 We can solve for _I_ using the measured power, _P_, and the sensor area, _A_:
 
@@ -54,9 +50,7 @@ $$I = \frac{P}{\sum_{\lambda} E_{\text{rel}}(\lambda) \cdot S(\lambda) \cdot A \
 
 Plugging in the known values yields a scaling factor of **I = 0.67 W/m²/nm**. This allows us to reconstruct the complete spectral irradiance of the illuminator.
 
-<div style="text-align: center;">
-    <img src="assets/spectral_irradiance.jpg" width="33%">
-</div>
+<img src="assets/spectral_irradiance.jpg" width="50%">
 
 Integrating this full spectrum gives a total irradiance of **48.8 W/m²**. This is less than half the indefinite exposure limit of 100 W/m², indicating the system is safe for continuous operation when properly aimed.
 
@@ -79,9 +73,8 @@ To assess compliance, we first calculate the geometric parameters for our setup 
 
 Next, we apply the retinal burn hazard weighting function, $R(\lambda)$, to our source's spectral radiance and integrate across the relevant wavelengths (780 nm to 1400 nm).
 
-<div style="text-align: center;">
-    <img src="assets/spectral_radiance_hazard_function.jpg" width="50%">
-</div>
+<img src="assets/spectral_radiance_hazard_function.jpg" width="100%">
+
 
 The weighted integral yields a weighted radiance of **2208 W/m²/sr**. The safety limit for our setup is $6000 / 0.1 = \text{60,000 W/m²/sr}$. Thus, the radiance we calculated is more than **27 times lower** than the safety limit for retinal thermal hazard. This provides a significant safety margin, even if the peak of the illumination were centered directly on the eye.
 
