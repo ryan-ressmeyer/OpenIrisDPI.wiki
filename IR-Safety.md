@@ -24,7 +24,7 @@ Measurements were taken at a working distance of 50 cm from the front of the len
 
 The relevant standard is **IEC 62471:2006, Section 4.3.7**, which specifies limitations on the total infrared irradiance to which the eye is exposd. For indefinite exposure, the limit is **100 W/m²**. For shorter durations, the maximum exposure is governed by the formula:
 
-$$E_{IR} = \sum_{\lambda=780\text{nm}}^{3000\text{nm}} E_{\lambda} \cdot \Delta\lambda \le 18000 \cdot t^{-0.75} \quad [W/m^2]$$
+$$ E_{IR} = \sum_{\lambda=780\text{nm}}^{3000\text{nm}} E_{\lambda} \cdot \Delta\lambda \le 18000 \cdot t^{-0.75} \quad [W/m^2] $$
 
 where _t_ is the exposure time in seconds.
 
