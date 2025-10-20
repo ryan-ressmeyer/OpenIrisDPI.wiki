@@ -1,25 +1,24 @@
 # Infrared Illuminator Safety
 
-This page provides guidance on the photobiological safety of the M940L3 infrared illuminator used in this project. We have based our analysis on established international standards to ensure the system is safe under the specified operating conditions.
+This page provides guidance on the photobiological safety of the M940L3 infrared illuminator used in this project. We have based our analysis on established international standards (**IEC 62471:2006, "Photobiological safety of lamps and lamp systems."**) to ensure the system is safe under the specified operating conditions. 
 
-**Disclaimer:** While we have performed safety measurements on our equipment, the safe operation of an OpenIrisDPI system is ultimately the responsibility of the user. This guide is for informational purposes. If you modify the illuminator, its power settings, or its operating distance, it is recommended to perform your own safety assessment.
-
+**Disclaimer:** While we have performed safety measurements on our equipment, the safe operation of an OpenIrisDPI system is ultimately the responsibility of the user. This guide is for informational purposes. Before use with human participants, users should conduct their own safety measurements and secure IRB approval as necessary.
 
 ## Relevant Safety Standards
 
-Our analysis is based on the international standard **IEC 62471:2006, "Photobiological safety of lamps and lamp systems."** This document outlines exposure limits for various biological effects from optical radiation. For an infrared eye-tracker, two potential hazards are most relevant.
+Our analysis is based on the IEC 62471 international standard for photobiological safety of lamps and lamp systems. This document outlines exposure limits for various biological effects from optical radiation. For an infrared eye-tracker, two potential hazards are most relevant.
 
 The first is a chronic hazard to the lens, where prolonged or repeated exposure to infrared radiation can gradually raise the temperature of the crystalline lens. Over long periods, this thermal stress is a known risk factor for the formation of cataracts, also known as lenticular opacities. The second is an acute thermal hazard to the retina. This occurs when the infrared radiation is focused on the retina is capable of causing an immediate thermal burn. The exposure limits for this acute damage are evaluated over much shorter time scales than the chronic hazard to the lens.
 
 Below, we detail our measurement setup and walk through the calculations for each of these potential hazards. The code to reproduce these calculations is available in the [IR Safety Python Script](https://github.com/ryan-ressmeyer/OpenIrisDPI/blob/master/IR-Safety/safety-check.py).
 
+## Test Setup
 
-## Our Test Setup
+The illumination source was a Thorlabs M940L3 LED (940 nm wavelength) powered by a Thorlabs LEDD1B driver. The driver's current limit was set to its maximum of 5.5 A to represent a worst-case operational scenario.
 
-The illuminator was a Thorlabs M940L3 LED (940 nm) driven by an LEDD1B power supply with the current limit set to of **5.5A**. The collimation lens was set to [_User to specify distance, e.g., "the 50 cm focus setting"_], and measurements were taken at a distance of **50 cm** from the collimator's front surface. We used a Thorlabs PM100D power meter with a Thorlabs S121C sensor (active area: 73.9 mm²), calibrated for 940 nm light.
+The LED's output was focused using a Thorlabs ACL50832U aspheric condenser lens, which was mounted in a Thorlabs SM2F adjustable lens tube. The lens position was set to the 10th mark (~12 mm) on the tube. Optical power was measured using a Thorlabs PM100D power meter with an S121C photodiode sensor (active area: 73.9 mm²), which was calibrated for the 940 nm wavelength.
 
-Under these conditions, we measured a power of **3.5 mW** at the position of the eye and a peak power of **8.5 mW** in the center of the illumination plane, which typically fell on the monkey's nose.
-
+Measurements were taken at a working distance of 50 cm from the front of the lens tube, simulating the typical distance to a subject's eye. Under these conditions, we measured a power of **3.5 mW** at the position of the eye and a peak power of **8.5 mW** in the center of the illumination plane, which typically fell on the monkey's nose.
 
 ## Hazard Assessment 1: Infrared Hazard to the Lens (Cataract Risk)
 
