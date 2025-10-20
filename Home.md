@@ -22,6 +22,8 @@ Finally, to gain an understanding of how the DPI algorithm works, which will hel
 
 We also provide a guide for precise offline synchronization of data produced by OpenIris (see [Synchronizing OpenIris Data](Synchronizing-OpenIris-Data)), and a Jupyter Notebook which walks through a few common analyses including synchronization, calibration, saccade detection, and noise estimation. [You can find the notebook here](https://drive.google.com/file/d/129-Uc7kWyuYvQJ6NkhJwqvTwVW9s2U0k/view?usp=drive_link).
 
+For a guide on infrared safety, which is relevant if you plan to use OpenIris with human participants, see [IR Safety](IR-Safety).
+
 Finally, check out the debugging tips on the [FAQ](FAQ) page.
 
 If you find issues with the documentation or software or figure out ways to improve the system please let us know so that we can integrate your feedback into the repository (well-documented pull requests welcome)!

@@ -32,6 +32,7 @@
 * [**Integrating OpenIris System**](Integrating-OpenIris-System)
 * [**Algorithm and Parameters**](Algorithm-and-Parameters)
 * [**Synchronizing OpenIris Data**](Synchronizing-OpenIris-Data)
+* [**IR Safety**](IR-Safety)
 * [**FAQ**](FAQ)
 
 ## Links
