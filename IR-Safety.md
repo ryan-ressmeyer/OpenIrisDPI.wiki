@@ -14,7 +14,7 @@ Below, we detail our measurement setup and walk through the calculations for eac
 
 ## Test Setup
 
-The illumination source was a Thorlabs M940L3 LED (940 nm wavelength) powered by a Thorlabs LEDD1B driver. The driver's current limit was set to 5.5 A.
+The illumination source was a Thorlabs M940L3 LED (940 nm wavelength) powered by a Thorlabs LEDD1B driver. The driver's current limit was set to 0.5 A.
 
 The LED's output was focused using a Thorlabs ACL50832U aspheric condenser lens, which was mounted in a Thorlabs SM2F adjustable lens tube. The lens position was set to the 10th mark (~12 mm) on the tube. Optical power was measured using a Thorlabs PM100D power meter with an S121C photodiode sensor (active area: 73.9 mm²), which was set to the 940 nm wavelength calibration.
 
