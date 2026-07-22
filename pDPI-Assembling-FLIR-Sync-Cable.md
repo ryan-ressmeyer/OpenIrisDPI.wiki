@@ -43,8 +43,9 @@ The wires should be connected together like this:
 
 2) Connect all of the **Red** wires together using a 2 wire connector. 
 3) Connect all of the **White** and **Green** wires together using a 5 wire connector. There will be one unused wire port because there are no 4 wire connectors included in the recommended kit.
-4) Connect all of the **Blue** and **Brown** wires together using a 5 wire connector. The spare wire port on this connector should be used for the ground of the digital input line.
-5) Finally, connect all of the **Black** wires together using a 3 wire connector. The spare wire port on this connector should be used for the signal wire of the digital input line.
+4) Connect all of the **Blue** and **Brown** wires together using a 5 wire connector. If you are using external synchronization, connect the ground wire from the external pulse source to the spare port. Otherwise, leave it unused.
+5) Finally, connect all of the **Black** wires together using a 3 wire connector. If you are using external synchronization, connect the signal wire from the same pulse source to the spare port. Otherwise, leave it unused. See [Synchronizing OpenIris Data](Synchronizing-OpenIris-Data) for details.
+
 
 <img src="assets/sync-3.jpg" width="40%">
 
